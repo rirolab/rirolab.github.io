@@ -15,6 +15,41 @@ If you want to change the style of the table, please look at the publication tag
 <!------------------- Journal Articles --------------------->
 <div class="pub-title"> Journal Articles </div>
 
+<!-- 2027 TRO RegionalRelaxation -->
+<div class="pub-container">
+    <div class="img-column">
+        <img style="width: 85%" src="/assets/research/2027_TRO_RegionalRelaxation.gif">
+     </div>
+     <div class="exp-column">
+          <div class="title">
+               Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation
+          </div>
+          <div class="authors">
+               Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, Daehyung Park
+          </div>
+          <div class="publisher">
+               under review
+          </div>
+          <div class="btn-links">
+               <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 disabled"
+                  href=""
+                  target="_blank" rel="noopener">
+                  <i class="ion-ios-document mr-2"></i><span>Paper</span>
+               </a>
+               <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 disabled"
+                  href="" target="_blank" rel="noopener">
+                  <i class="ion-ios-document mr-2"></i><span>ePrint</span>
+               </a>
+               <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 disabled"
+                  href="" target="_blank" rel="noopener">
+                  <i class="ion-ios-globe mr-2"></i><span>Site</span>
+               </a>
+          </div>
+     </div>
+</div>
+
+<div class="boundary-line" ></div>
+
 <!-- 2026 IROS ForeSight -->
 <div class="pub-container">
     <div class="img-column">
