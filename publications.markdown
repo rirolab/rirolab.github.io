@@ -15,14 +15,14 @@ If you want to change the style of the table, please look at the publication tag
 <!------------------- Journal Articles --------------------->
 <div class="pub-title"> Journal Articles </div>
 
-<!-- 2027 TRO RegionalRelaxation -->
+<!-- 2027 TRO HumanLikeNav -->
 <div class="pub-container">
     <div class="img-column">
-        <img style="width: 85%" src="/assets/research/2027_TRO_RegionalRelaxation.gif">
+        <img style="width: 85%" src="/assets/research/2027_TRO_HumanLikeNav.gif">
      </div>
      <div class="exp-column">
           <div class="title">
-               Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation
+               Human-Like Robot Navigation in Changing Environments with Preference-Aware Region Relaxation
           </div>
           <div class="authors">
                Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, Daehyung Park
@@ -477,14 +477,14 @@ If you want to change the style of the table, please look at the publication tag
 <!------------------- International Conference Articles --------------------->
 <div class="pub-title"> International Conference Articles </div>
 
-<!-- 2027 RSS MultiPinch -->
+<!-- 2027 RSS HandTeaching -->
 <div class="pub-container">
     <div class="img-column">
-        <img style="width: 85%" src="/assets/research/2027_RSS_MultiPinch.gif">
+        <img style="width: 85%" src="/assets/research/2027_RSS_HandTeaching.gif">
      </div>
      <div class="exp-column">
           <div class="title">
-               XR-Based Multi-Pinch Kinesthetic Teaching for Human-In-The-Loop Learning
+               Hand Kinesthetic Teaching for Human-in-the-Loop RFT
           </div>
           <div class="authors">
                Minseok Song, Geonwoo Kim, Yungeun Song, Jaewon Jeon, Daehyung Park
