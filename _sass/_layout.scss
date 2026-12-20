@@ -230,15 +230,21 @@ pre code.hljs {
     }
 
     .navigation-menu-button {
-      display: block !important;
+      display: flex !important;
+      align-items: center;
       float: right;
-      font-size: 1.5em;
-      padding-top: 0.5em;
+      height: 4em;
+
+      .fa-bars {
+        font-size: 1.5em;
+        line-height: 1;
+      }
     }
 
     ul.navigation-menu {
       display: none;
       max-height: calc(100vh - 4em);
+      max-height: calc(100dvh - 4em);
       overflow-y: auto;
 
       &.show {
@@ -259,8 +265,26 @@ pre code.hljs {
 
           > a {
             display: block;
-            padding: 0.75rem 1rem;
+            padding: 0.625rem 1rem;
+            font-size: 1.25rem;
+            line-height: 1.5rem;
             white-space: nowrap;
+          }
+
+          > .dropdown-menu {
+            position: static;
+            float: none;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            text-align: right;
+
+            > li > a {
+              display: block;
+              padding: 0.625rem 1.5rem;
+              font-size: 1.125rem;
+              line-height: 1.5rem;
+            }
           }
         }
       }

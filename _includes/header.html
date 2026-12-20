@@ -29,4 +29,14 @@
     </div>
 </div>
 <script src="//netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+<script>
+  $('#js-navigation-menu').on('shown.bs.dropdown', '.dropdown', function () {
+    if (!$('#js-mobile-menu').is(':visible')) return;
+
+    // On short screens, reveal the newly opened links within the fixed header.
+    var menu = document.getElementById('js-navigation-menu');
+    var overflow = this.getBoundingClientRect().bottom - menu.getBoundingClientRect().bottom;
+    if (overflow > 0) menu.scrollTop += overflow;
+  });
+</script>
 </body>
