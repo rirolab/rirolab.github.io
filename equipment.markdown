@@ -30,6 +30,10 @@ If you want to change the style of the table, please look at the table tags in _
                  <img src="/assets/equipment/turtlebot.png" alt="Turtlebot3+OpenManipulator" style="width:220px; height:220px; object-fit:contain;">
                  <div class="overlay"> Turtlebot+OpenManipulator </div>
              </div>      
+             <div class="item">
+                 <img src="/assets/equipment/molmoact2.webp" alt="I2RT MolmoAct 2 Research Kit with two YAM arms and an overhead camera" style="width:220px; height:220px; object-fit:contain;">
+                 <div class="overlay" style="width:max-content; max-width:100%;"> MolmoAct 2 Research Kit </div>
+             </div>
         </div>
     
         <div class="column">
@@ -44,6 +48,10 @@ If you want to change the style of the table, please look at the table tags in _
              <div class="item">
                  <img src="/assets/equipment/shadow.png" alt="Shadow Lite Hand" style="width:220px; height:220px; object-fit:contain;">
                  <div class="overlay"> Shadow Lite Hand </div>
+             </div>
+             <div class="item">
+                 <img src="/assets/equipment/wuji-hand-2.webp" alt="WUJI Hand 2" style="width:220px; height:220px; object-fit:contain; background-color:#fff;">
+                 <div class="overlay" style="width:max-content; max-width:100%;"> WUJI Hand 2 </div>
              </div>
         </div>
 
@@ -72,7 +80,7 @@ If you want to change the style of the table, please look at the table tags in _
                  <div class="overlay"> RBQ-3 </div>
              </div>
              <div class="item">
-                 <img src="/assets/equipment/aria_glass2.png" alt="Aria Gen2"  style="width:220px; height:220px; object-fit:contain;" >
+                 <img src="/assets/equipment/aria_glass2.webp" alt="Aria Gen2"  style="width:220px; height:220px; object-fit:contain;" >
                  <div class="overlay"> Aria Gen2 from Meta</div>
              </div>
         </div>

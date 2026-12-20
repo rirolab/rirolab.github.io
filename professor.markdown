@@ -94,6 +94,7 @@ main_nav: true
     <li>Deputy Director, KI for Robotics: Sept. 2025 </li>
     <li>Demo Chair, Conference on Robot Learning (CoRL) 2025</li>
     <li>Director, Korean Robotics Society 2025-Present</li>
+    <li>General Chair, The International Conference on Robot Intelligence Technology and Applications (RiTA) 2027</li>
     <li>Program Chair, The International Conference on Robot Intelligence Technology and Applications (RiTA) 2024</li>
     <li>Organizer, “Designing Interactive Humanoids: Learning Tasks through Interaction with Humans”, Workshop at Humanoids 2024</li>
     <li>Organizer, “Experiment-oriented Locomotion and Manipulation Research”, Workshop at RSS 2023</li>
@@ -107,9 +108,9 @@ main_nav: true
 
   <h3>Teaching</h3>
   <ul>
-    <li>CS577: Robot Learning and Interaction (<a href="https://docs.google.com/document/d/1ENjNpJyFuabk-prgok_aj1Qo2D4xb5EpxU4wJX4gGhg/edit?usp=sharing">Syllabus Link!</a>)</li>
-    <li>CS477: Introduction to Intelligent Robotics (<a href="https://docs.google.com/document/d/18FQZqEBQr0MW_GBWQiZcGD3nmiyP30BoS1u78X7Kr9I/edit?usp=sharing">Syllabus Link!</a>)</li>
-    <li>CS470: Introduction to Artificial Intelligence (<a href="https://docs.google.com/document/d/1YQ3AR44J7lnADI5rV9obKeHBfHn-ClkxRsIB-brVY3o/edit?usp=sharing">Syllabus Link!</a>)</li>
+    <li>CS50707(CS577): Robot Learning and Interaction (<a href="https://docs.google.com/document/d/1ENjNpJyFuabk-prgok_aj1Qo2D4xb5EpxU4wJX4gGhg/edit?usp=sharing">Syllabus Link!</a>)</li>
+    <li>CS40707(CS477): Introduction to Intelligent Robotics (<a href="https://docs.google.com/document/d/18FQZqEBQr0MW_GBWQiZcGD3nmiyP30BoS1u78X7Kr9I/edit?usp=sharing">Syllabus Link!</a>)</li>
+    <li>CS30703(CS373, formerly CS470): Introduction to Artificial Intelligence (<a href="https://docs.google.com/document/d/1YQ3AR44J7lnADI5rV9obKeHBfHn-ClkxRsIB-brVY3o/edit?usp=sharing">Syllabus Link!</a>)</li>
   </ul>
 </div>
 
