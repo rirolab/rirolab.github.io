@@ -521,6 +521,51 @@ If you want to change the style of the table, please look at the table tags in _
             </a>
         </div>
 
+        <!-- Taekgeun Nam -->
+        <div class="img-column">
+            <img src="/assets/people/taekgeun_nam.jpg" alg="" >
+        </div>
+        <div class="exp-column">
+            <b>Taekgeun Nam</b><br>
+            School of Computing, 2027<br>
+	    <i class="fa-solid fa-microscope"></i>
+            Humanoid Whole-body Control<br>
+            <a href="mailto:namtg002 [at] kaist.ac.kr">
+            <i class="far fa-envelope"></i>
+            <span class="username">namtg002 [at] kaist.ac.kr</span>
+            </a>
+            <br>
+            <a href="https://github.com/namtg002-rgb">
+            <i class="fab fa-github"></i>
+            <span>Github</span>
+            </a>
+            <span> | </span>
+            <a href="https://www.linkedin.com/in/%ED%83%9D%EA%B7%BC-%EB%82%A8-5ba326363">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+            </a>
+        </div>
+
+        <!-- Yungeun Song -->
+        <div class="img-column">
+            <img src="/assets/people/yungeun_song.jpg" alg="" >
+        </div>
+        <div class="exp-column">
+            <b>Yungeun Song</b><br>
+            Department of AI Computing, 2027<br>
+	    <i class="fa-solid fa-microscope"></i>
+            Reinforcement Learning<br>
+            <a href="mailto:syg0610 [at] kaist.ac.kr">
+            <i class="far fa-envelope"></i>
+            <span class="username">syg0610 [at] kaist.ac.kr</span>
+            </a>
+            <br>
+            <a href="https://github.com/Diiligent">
+            <i class="fab fa-github"></i>
+            <span>Github</span>
+            </a>
+        </div>
+
         <div class="boundary-line"></div>
 
     </div>
@@ -553,31 +598,6 @@ If you want to change the style of the table, please look at the table tags in _
             </a>
         </div>
 
-        <!-- Taekgeun Nam -->
-        <div class="img-column">
-            <img src="/assets/people/taekgeun_nam.jpg" alg="" >
-        </div>
-        <div class="exp-column">
-            <b>Taekgeun Nam</b><br>
-            Mechanical Engineering, 2023 <br>
-	    <i class="fa-solid fa-microscope"></i>
-            Humanoid Whole-body Control<br>
-            <a href="mailto:namtg002 [at] kaist.ac.kr">
-            <i class="far fa-envelope"></i>
-            <span class="username">namtg002 [at] kaist.ac.kr</span>
-            </a>
-            <br>
-            <a href="https://github.com/namtg002-rgb">
-            <i class="fab fa-github"></i>
-            <span>Github</span>
-            </a>
-            <span> | </span>
-            <a href="https://www.linkedin.com/in/%ED%83%9D%EA%B7%BC-%EB%82%A8-5ba326363">
-            <i class="fab fa-linkedin"></i>
-            <span>LinkedIn</span>
-            </a>
-        </div>
-
         <!-- Hyunseo Lee -->
         <div class="img-column">
             <img src="/assets/people/hyunseo_lee.jpg" alg="" >
@@ -593,26 +613,6 @@ If you want to change the style of the table, please look at the table tags in _
             </a>
             <br>
             <a href="https://github.com/leehyunseo03">
-            <i class="fab fa-github"></i>
-            <span>Github</span>
-            </a>
-        </div>
-
-        <!-- Yungeun Song -->
-        <div class="img-column">
-            <img src="/assets/people/yungeun_song.jpg" alg="" >
-        </div>
-        <div class="exp-column">
-            <b>Yungeun Song</b><br>
-            School of Computing, 2020 <br>
-	    <i class="fa-solid fa-microscope"></i>
-            Reinforcement Learning<br>
-            <a href="mailto:syg0610 [at] kaist.ac.kr">
-            <i class="far fa-envelope"></i>
-            <span class="username">syg0610 [at] kaist.ac.kr</span>
-            </a>
-            <br>
-            <a href="https://github.com/Diiligent">
             <i class="fab fa-github"></i>
             <span>Github</span>
             </a>
