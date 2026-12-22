@@ -618,6 +618,31 @@ If you want to change the style of the table, please look at the table tags in _
             </a>
         </div>
 
+        <!-- Jaewon Jeon -->
+        <div class="img-column">
+            <img src="/assets/people/jaewon_jeon.jpg" alg="" >
+        </div>
+        <div class="exp-column">
+            <b>Jaewon Jeon</b><br>
+            Mechanical Engineering, 2023 <br>
+	    <i class="fa-solid fa-microscope"></i>
+            RL, Dexterous Manipulation<br>
+            <a href="mailto:jae_won [at] kaist.ac.kr">
+            <i class="far fa-envelope"></i>
+            <span class="username">jae_won [at] kaist.ac.kr</span>
+            </a>
+            <br>
+            <a href="https://github.com/Programmatical-tea">
+            <i class="fab fa-github"></i>
+            <span>Github</span>
+            </a>
+            <span> | </span>
+            <a href="https://www.linkedin.com/in/jaewon-jeon-b19995299/">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+            </a>
+        </div>
+
         <div class="boundary-line"></div>
     </div>
     <br>
