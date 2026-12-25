@@ -677,3 +677,124 @@ movement-dmp:
   size: [1637, 839]
   links:
     Paper: "https://ieeexplore.ieee.org/document/4755937"
+
+# Domestic publications
+pixelwise-grounding:
+  scope: "domestic"
+  title: "A Training Dataset for Pixelwise Grounding of Object Placement from Natural Language Instructions"
+  authors: "Junhyeong Bang, Dohyun Kim, Ahyoung Seong, Daehyung Park"
+  type: "conference"
+  year: 2025
+  venue: "ICROS"
+  publisher: "Institute of Control, Robotics and Systems (ICROS)"
+  thumbnail: "/assets/research/2025_ICROS_GROUNDING.png"
+  size: [1280, 720]
+  links:
+    Paper: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12313437"
+
+insertion-reset:
+  scope: "domestic"
+  title: "Automated Reset System for Real-world Shallow Depth-Insertion Policy Learning"
+  authors: "Seunghyuk Hyun, Minwoo Cho, Daehyung Park"
+  type: "conference"
+  year: 2025
+  venue: "ICROS"
+  publisher: "Institute of Control, Robotics and Systems (ICROS)"
+  award: "Best Undergraduate Paper Award"
+  thumbnail: "/assets/research/2025_ICROS_RESET.png"
+  size: [396, 290]
+  links:
+    PDF: "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12313710"
+
+vr-teleoperation:
+  scope: "domestic"
+  title: "Development of VR Teleoperation System and Collecting Demonstration for Deformable Object Manipulation"
+  authors: "Minseok Song, Bonggyeong Park, Daehyung Park"
+  type: "conference"
+  year: 2024
+  venue: "ICROS"
+  publisher: "Institute of Control, Robotics and Systems (ICROS)"
+  award: "Best Undergraduate Paper Award"
+  thumbnail: "/assets/research/2024_ICROS_VR.png"
+  size: [512, 243]
+  links:
+    PDF: "https://drive.google.com/file/d/1WZ4T-zPZOyHhmuI6wFstx5vFmCZNsMjH/view?usp=sharing"
+
+scene-graph-planning:
+  scope: "domestic"
+  title: "Reactive Task Planning using Scene Graph for Robust Robotic Manipulation"
+  authors: "Ulzhalgas Rakhman, Jaehoon Yoo, Yeseung Kim, Deokmin Hwang, Seunghoon Hong, Daehyung Park"
+  type: "conference"
+  year: 2022
+  venue: "KRoC"
+  publisher: "Korea Robotics Society Annual Conference (KRoC)"
+  award: "Outstanding Paper Award"
+  thumbnail: "/assets/research/2022_KRoC_TAMP.png"
+  size: [472, 296]
+  links:
+    PDF: "https://drive.google.com/file/d/1rB2iYe6hiF32Jk0QsSdUfEvtjFBLismg/view?usp=sharing"
+
+transferable-reward:
+  scope: "domestic"
+  title: "Transferable-Reward Decomposition for Inverse Reinforcement Learning"
+  authors: "Jaehwi Jang and Daehyung Park"
+  type: "conference"
+  year: 2022
+  venue: "KRoC"
+  publisher: "Korea Robotics Society Annual Conference (KRoC)"
+  thumbnail: "/assets/research/2022_KRoC_IRL.gif"
+  video: "/assets/video/publications/2022_KRoC_IRL.mp4"
+  poster: "/assets/video/publications/2022_KRoC_IRL.webp"
+  size: [352, 228]
+  links:
+    PDF: "https://docs.google.com/document/d/180X1eGpMd9G-mStR0WC2GsC7DkBXBHnt/edit?usp=sharing&ouid=101070998616983496812&rtpof=true&sd=true"
+
+telemanipulation-suite:
+  scope: "domestic"
+  title: "A Telemanipulation Suite for Deformable Object Manipulation"
+  authors: "Bonggyeong Park, Chanyoung Ahn, Daehyung Park"
+  type: "conference"
+  year: 2022
+  venue: "KAIA"
+  publisher: "Korean Artificial intelligence Association (KAIA)"
+  thumbnail: "/assets/research/2022_KAIA_TELEOP.png"
+  size: [472, 295]
+
+semantic-navigation:
+  scope: "domestic"
+  title: "A Framework for Natural Language-guided Semantic Mapping and Mobile Navigation"
+  authors: "Jinwoo Kim, Dohyun Kim, Daehyung Park"
+  type: "conference"
+  year: 2022
+  venue: "KRoC"
+  publisher: "Korea Robotics Society Annual Conference (KRoC)"
+  thumbnail: "/assets/research/2022_KROC_NAV.png"
+  size: [354, 298]
+  links:
+    PDF: "https://drive.google.com/file/d/1YVKc6KaI-ly0hvCYN9RjdaWNoQLbV1WN/view?usp=sharing"
+
+tree-expansion:
+  scope: "domestic"
+  title: "Bias tree expansion using reinforcement learning for efficient motion planning"
+  authors: "Minsung Yoon, Daehyung Park, Sung-Eui Yoon"
+  type: "conference"
+  year: 2021
+  venue: "KRoC"
+  publisher: "Korea Robotics Society Annual Conference (KRoC)"
+  thumbnail: "/assets/research/2021_KROC_TRAJ.png"
+  size: [1309, 695]
+  links:
+    PDF: "https://sgvr.kaist.ac.kr/wp-content/uploads/2021/06/RLRRT_MinsungYoon.pdf"
+
+disturbance-navigation:
+  scope: "domestic"
+  title: "Robust Robot Navigation against External Disturbance using Deep Reinforcement Learning"
+  authors: "Hyeongyeol Ryu, Minsung Yoon, Daehyung Park, Sung-Eui Yoon"
+  type: "conference"
+  year: 2021
+  venue: "KRoC"
+  publisher: "Korea Robotics Society Annual Conference (KRoC)"
+  thumbnail: "/assets/research/2021_KROC_DRL.png"
+  size: [1003, 375]
+  links:
+    PDF: "https://sgvr.kaist.ac.kr/wp-content/uploads/2021/06/Robust_Robot_Navigation_against_External_Disturbance_KRoC21.pdf"

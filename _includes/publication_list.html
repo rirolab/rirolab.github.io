@@ -1,0 +1,63 @@
+{% assign catalog = site.data.research_papers %}
+{% comment %}
+  ISO date first, then reverse source index for stable ties after reverse sort.
+  Under review sorts before numeric years. Other undated records sort last. Keep the dictionary keys used by Research.
+{% endcomment %}
+{% assign keys = "" | split: "," %}
+{% for entry in catalog %}
+  {% assign item = entry[1] %}
+  {% assign scope = item.scope | default: "international" %}
+  {% if scope != page.scope %}{% continue %}{% endif %}
+  {% assign year = item.year | default: "0000" %}
+  {% assign bucket = year %}
+  {% if item.status == "under-review" %}{% assign bucket = "under-review" %}{% endif %}
+  {% assign day = item.date | default: "0000-00-00" %}
+  {% assign order = 99999999 | minus: forloop.index0 %}
+  {% capture key %}{{ bucket }}|{{ year }}|{{ day }}|{{ order }}|{{ entry[0] }}{% endcapture %}
+  {% assign keys = keys | push: key %}
+{% endfor %}
+{% assign groups = keys | sort | reverse | group_by_exp: "key", "key | split: '|' | first" %}
+<div class="home pub-library">
+  <header class="wrapper pub-heading">
+    <h1>{{ page.title }}</h1>
+    <a class="scholar-link" href="https://scholar.google.com/citations?user=5mWSk04AAAAJ" target="_blank" rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
+  </header>
+  <div class="wrapper pub-tools" hidden>
+    <form role="search">
+      <label>Search
+        <input name="q" type="search" placeholder="Title, author, or venue" autocomplete="off">
+      </label>
+      <label>Year<select name="year"><option value="">All years</option></select></label>
+      <label>Publication type<select name="type">
+        <option value="">All types</option>
+        <option value="journal">Journal</option>
+        <option value="conference">Conference</option>
+        <option value="preprint">Preprint / Under Review</option>
+      </select></label>
+      <label>Venue<select name="venue"><option value="">All venues</option></select></label>
+    </form>
+    <div class="pub-results">
+      <span role="status" aria-live="polite"></span>
+      <button type="button">Clear filters</button>
+    </div>
+  </div>
+  {% for group in groups %}
+    {% assign heading = group.name %}
+    {% if heading == "under-review" %}{% assign heading = "Under Review" %}{% endif %}
+    {% if heading == "0000" %}{% assign heading = "Year not specified" %}{% endif %}
+    <section class="wrapper pub-year" data-year="{{ heading }}" aria-labelledby="year-{{ group.name }}">
+      <h2 id="year-{{ group.name }}">{{ heading }} <span>{{ group.items.size }}</span></h2>
+      {% for key in group.items %}
+        {% assign id = key | split: "|" | last %}
+        {% assign paper = catalog[id] %}
+        {% include publication.html %}
+      {% endfor %}
+    </section>
+  {% endfor %}
+  <dialog class="pub-viewer" aria-label="Publication media">
+    <button type="button" aria-label="Close enlarged view">×</button>
+    <div></div>
+    <p></p>
+  </dialog>
+</div>
+<script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>

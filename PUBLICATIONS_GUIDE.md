@@ -6,6 +6,26 @@ published: false
 
 새 논문은 [공통 데이터 파일](_data/research_papers.yml)에 한 번만 등록합니다. 이 파일은 Publications와 Research가 함께 읽습니다. Publications의 연도별 목록, 논문 수, 검색과 필터는 자동으로 갱신됩니다. HTML이나 JavaScript는 수정할 필요가 없습니다.
 
+## 국내 논문과 국제 논문 구분
+
+국내 논문은 같은 파일에 `scope: domestic`을 넣습니다. 생략하면 국제 논문 목록에 표시됩니다. 두 목록에서 고유 키를 중복 사용하지 않습니다. 아래는 기존 국내 논문의 최소 입력 예시입니다.
+
+```yaml
+insertion-reset:
+  scope: domestic
+  title: "Automated Reset System for Real-world Shallow Depth-Insertion Policy Learning"
+  authors: "Seunghyuk Hyun, Minwoo Cho, Daehyung Park"
+  type: "conference"
+  year: 2025
+  venue: "ICROS"
+  publisher: "Institute of Control, Robotics and Systems (ICROS)"
+  award: "Best Undergraduate Paper Award"
+  links:
+    PDF: "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12313710"
+```
+
+[국내 논문 목록](http://127.0.0.1:4000/publication/domestic/)에서 연도와 학회를 선택해 확인합니다. 이미지, 영상, 링크와 심사 상태는 두 목록에 동일하게 적용됩니다.
+
 ## 1. 등록 전 확인
 
 1. 제목, 첫 저자, 프로젝트명, arXiv 번호로 기존 항목을 검색합니다. 학회 발표 전후에 제목이 바뀌어도 같은 연구라면 기존 항목을 갱신합니다.
