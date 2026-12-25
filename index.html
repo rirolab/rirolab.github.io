@@ -16,51 +16,12 @@ pagination:
   <input type="radio" name="slide" id="slide3">
   <input type="radio" name="slide" id="slide4">
 
-  <script type="text/javascript">
-    jQuery(function($) {
-      const tot = $("[name=slide]").length;
-      const time_interval = 5000;
-      var isFirstImageEnded = false;
-
-      function autoplay() {
-        curr = -1;
-
-        for(i=0;i<tot;i++){
-          if($("[name=slide]")[i].checked){
-            curr = i;
-            break;
-          }
-        }
-
-        curr = ++curr % tot;
-        $("[name=slide]")[curr].checked = true;
-      }
-
-      function check_first_image_change() {
-        for(i=0;i<tot;i++){
-          if($("[name=slide]")[i].checked){
-            // changed 
-            if(i != 0){
-              isFirstImageEnded = true;
-              $(".first-load").removeClass('first-load');
-              break;
-            }
-          }
-        }
-      }
-  
-      checker = setInterval(check_first_image_change, 30);
-      setInterval(autoplay, time_interval);
-
-      if(isFirstImageEnded){
-        clearInterval(checker);
-      }
-    });
-  </script>
-  
   <ul id="imgholder" class="imgs">
     <li class="first-load">
       <div class="site-header-container has-cover">
+        <video class="hero-video" autoplay muted playsinline aria-hidden="true"
+               poster="/assets/video/riro-hero-v2.webp"
+               src="/assets/video/riro-hero-v2.mp4"></video>
         <div class="title">{{ site.title }}</div>
         {% if site.subtitle %}<div class="subtitle">{{ site.subtitle }}</div>{% endif %}
       </div>
@@ -97,6 +58,59 @@ pagination:
   </div>
   
 </div>
+
+<script>
+  (() => {
+    const slider = document.querySelector(".cbs_slider");
+    const slides = slider.querySelectorAll('input[name="slide"]');
+    const video = slider.querySelector(".hero-video");
+    const firstSlide = slider.querySelector(".first-load");
+    const imageDuration = 5000;
+    let timer;
+    let playbackId = 0;
+
+    function showSlide(index) {
+      clearTimeout(timer);
+      const id = ++playbackId;
+      slides[index].checked = true;
+
+      if (index !== 0) {
+        firstSlide.classList.remove("first-load");
+        video.pause();
+        timer = setTimeout(() => showSlide((index + 1) % slides.length), imageDuration);
+        return;
+      }
+
+      video.hidden = false;
+      video.currentTime = 0;
+      video.play().catch(() => {
+        // A manual slide change can also reject a pending play request.
+        if (id === playbackId) showPoster();
+      });
+    }
+
+    function showPoster() {
+      if (!slides[0].checked || video.hidden) return;
+      video.pause();
+      video.hidden = true;
+      timer = setTimeout(() => showSlide(1), imageDuration);
+    }
+
+    slides.forEach((slide, index) => {
+      slide.addEventListener("change", () => showSlide(index));
+    });
+    video.addEventListener("ended", () => {
+      if (slides[0].checked && video.ended) showSlide(1);
+    });
+    video.addEventListener("error", showPoster);
+
+    video.addEventListener("play", () => {
+      if (!slides[0].checked || video.hidden) video.pause();
+    });
+    video.muted = true;
+    showSlide(0);
+  })();
+</script>
 
 
 <div class=wrapper>
