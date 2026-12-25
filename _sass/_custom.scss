@@ -544,8 +544,8 @@
     }
 }
 
-// Scope the footer treatment to the homepage.
-.page-content:has(> .home) + .site-footer {
+// Shared footer for all Jekyll layouts.
+footer.site-footer {
     padding: 44px 0;
     background: #0b2035;
     color: #dbe7f1;

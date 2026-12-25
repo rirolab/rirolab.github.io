@@ -1,0 +1,207 @@
+- id: appointments
+  title:
+    en: Appointments
+    ko: 교내 직책
+  nav:
+    en: Appointments
+    ko: 교내 직책
+  items:
+  - period: Sep 2024 – Present
+    period_ko: 2024. 9. – 현재
+    en: <strong>Associate Professor</strong>, School of Computing
+    ko: <strong>부교수</strong>, KAIST 전산학부
+  - period: 2020 – Present
+    period_ko: 2020 – 현재
+    en: <strong>Director</strong>, RIRO Lab
+    ko: <strong>연구책임자</strong>, 강인지능 로보틱스 연구실(RIRO Lab)
+  - period: 2026 – Present
+    period_ko: 2026 – 현재
+    en: <strong>Adjunct Professor</strong>, AI Computing
+    ko: <strong>겸직교수</strong>, AI 컴퓨팅
+  - period: 2020 – Present
+    period_ko: 2020 – 현재
+    en: <strong>Adjunct Professor</strong>, Graduate School of AI
+    ko: <strong>겸직교수</strong>, 김재철AI대학원
+  - period: 2020 – Present
+    period_ko: 2020 – 현재
+    en: <strong>Adjunct Professor</strong>, KAIST Robotics Program
+    ko: <strong>겸직교수</strong>, KAIST 로봇공학학제전공
+  - period: 2023 – 2026
+    en: <strong>Adjunct Professor</strong>, Graduate School of Advanced Security Science and Technology
+    ko: <strong>겸직교수</strong>, 안보과학기술대학원
+  - period: Sep 2020 – Aug 2024
+    period_ko: 2020. 9. – 2024. 8.
+    en: <strong>Assistant Professor</strong>, School of Computing
+    ko: <strong>조교수</strong>, KAIST 전산학부
+- id: education
+  title:
+    en: Education
+    ko: 학력
+  nav:
+    en: Education
+    ko: 학력
+  items:
+  - period: 2012 – 2018
+    en: <strong>Ph.D. in Robotics</strong><br>School of Interactive Computing, Georgia Institute of Technology<br>Advisor · Dr. Charles C. Kemp
+    ko: <strong>로봇공학 박사</strong><br>조지아 공과대학교 인터랙티브 컴퓨팅학부<br>지도교수 · Charles C. Kemp
+  - period: 2006 – 2008
+    en: <strong>M.S. in Computer Science</strong><br>University of Southern California<br>Concentration in Computer Science Intelligent Robotics (CSIR)<br>Advisor · Prof. Stefan Schaal
+    ko: <strong>컴퓨터과학 석사</strong><br>서던캘리포니아대학교<br>지능형 로봇공학(CSIR) 전공<br>지도교수 · Stefan Schaal
+  - period: 2002 – 2006
+    en: <strong>B.E. in Systems Science</strong><br>Osaka University<br>Concentration in Systems Science and Applied Informatics<br>Advisor · Prof. Tatsuo Arai
+    ko: <strong>시스템과학 공학사</strong><br>오사카대학교<br>시스템과학 및 응용정보학 전공<br>지도교수 · Tatsuo Arai
+- id: employment
+  title:
+    en: Employment
+    ko: 경력
+  nav:
+    en: Employment
+    ko: 경력
+  items:
+  - period: 2018 – 2020
+    en: <strong>Postdoctoral Associate</strong><br>Computer Science and Artificial Intelligence Laboratory (CSAIL), Massachusetts Institute of Technology<br>Worked with Prof. Nicholas
+      Roy
+    ko: <strong>박사후연구원</strong><br>매사추세츠 공과대학교(MIT) 컴퓨터과학·인공지능연구소(CSAIL)<br>Nicholas Roy 교수와 공동 연구
+  - period: 2008 – 2012
+    en: <strong>Research Engineer</strong><br>Mechatronics R&amp;D Center, Samsung Electronics
+    ko: <strong>선임연구원</strong><br>삼성전자 생산기술연구소
+- id: awards
+  title:
+    en: Awards &amp; Honors
+    ko: 수상 및 장학 내역
+  nav:
+    en: Awards
+    ko: 수상
+  items:
+  - award_id: ki-2025
+    en: KI Convergence Research Award
+    organization_en: KAIST Institute
+  - period: '2024'
+    en: <strong>Best Student Paper Award</strong>, International Conference on Robot Intelligence Technology and Applications (RiTA)
+    ko: <strong>최우수 학생논문상</strong>, 국제 로봇지능기술 및 응용 학술대회(RiTA)
+  - period: '2023'
+    en: <strong>Outstanding Planning Paper Award</strong>, IEEE International Conference on Robotics and Automation (ICRA)
+    ko: <strong>계획 분야 우수논문상</strong>, IEEE 국제 로봇 및 자동화 학술대회(ICRA)
+  - period: '2022'
+    en: <strong>Google Research Scholar Award</strong>, Google Inc.
+    ko: <strong>구글 리서치 스칼라상</strong> (Google Research Scholar Award), Google
+  - period: '2022'
+    en: <strong>Finalist · Outstanding Navigation Paper Award</strong>, IEEE International Conference on Robotics and Automation (ICRA)
+    ko: <strong>내비게이션 분야 우수논문상 최종 후보</strong>, IEEE 국제 로봇 및 자동화 학술대회(ICRA)
+  - period: '2022'
+    en: <strong>Best Student Paper Award</strong>, International Conference on Robot Intelligence Technology and Applications (RiTA)
+    ko: <strong>최우수 학생논문상</strong>, 국제 로봇지능기술 및 응용 학술대회(RiTA)
+  - period: '2022'
+    en: <strong>Outstanding Paper Award</strong>, KRoC <span lang="ko">(한국로봇학회, 우수논문상)</span>
+    ko: <strong>우수논문상</strong>, 한국로봇학회 한국로봇종합학술대회(KRoC)
+  - period: '2008'
+    en: <strong>Academic Achievement Award</strong>, University of Southern California
+    ko: <strong>학업성취상</strong>, 서던캘리포니아대학교
+  - period: 2001 – 2006
+    en: <strong>Full scholarship</strong> sponsored by the Japanese and Korean governments
+    ko: <strong><a href="https://namu.wiki/w/한일공동이공계학부유학">한일공동이공계학부유학</a> 국비장학생</strong>
+- id: talks
+  title:
+    en: Selected Talks &amp; Media Appearances
+    ko: 주요 강연 및 언론 인터뷰
+  nav:
+    en: Talks &amp; Media
+    ko: 강연 및 인터뷰
+  items:
+  - period: '2026'
+    url: https://www.youtube.com/watch?v=AmL0meJwiPg&t=161s
+    detail_en: Interview · NRF
+    detail_ko: 인터뷰 · 한국연구재단(NRF)
+    en: Researchers’ Stories Season 2 on the Future of Physical AI
+    ko: 연구자들의 이야기 시즌 2 · 피지컬 AI의 미래
+  - period: '2026'
+    url: https://youtu.be/K9fXDUjkVyA
+    detail_en: Invited talk · KAIST CCS Mobility Seminar
+    detail_ko: 초청 강연 · KAIST CCS 모빌리티 세미나
+    en: Robot may not work as we want
+    ko: 로봇은 우리가 원하는 대로 움직이지 않을 수 있다
+  - period: '2023'
+    url: https://www.youtube.com/embed/vhvYRXtfD_I
+    detail_en: Invited talk · Workshop on Articulate Robots at RSS
+    detail_ko: 초청 강연 · RSS Articulate Robots 워크숍
+    en: Robotic Companion
+    ko: 동반자 로봇
+- id: service
+  title:
+    en: Professional Activities
+    ko: 학술 활동
+  nav:
+    en: Professional Activities
+    ko: 학술 활동
+  items:
+  - period: Editorial roles
+    period_ko: 학술지·학회
+    en: <strong>Associate Editor (Area Chair)</strong> for RA-L, RSS, AURO, ISR, RiTA, etc.
+    ko: <strong>편집위원 및 분야위원장</strong>, RA-L, RSS, AURO, ISR, RiTA 등
+  - period: 2027 – Present
+    period_ko: 2027 – 현재
+    en: <strong>Director</strong>, Institute of Control, Robotics and Systems (ICROS)
+    ko: <strong>이사</strong>, 제어로봇시스템학회(ICROS)
+  - period: '2027'
+    en: <strong>General Chair</strong>, International Conference on Robot Intelligence Technology and Applications (RiTA)
+    ko: <strong>조직위원장</strong>, 국제 로봇지능기술 및 응용 학술대회(RiTA)
+  - period: '2026'
+    en: <strong>Organizing Committee Member</strong>, ICCAS
+    ko: <strong>조직위원</strong>, ICCAS
+  - period: 2025 – Present
+    period_ko: 2025 – 현재
+    en: <strong>Director</strong>, Korean Robotics Society
+    ko: <strong>이사</strong>, 한국로봇학회
+  - period: Sep 2025
+    period_ko: 2025. 9.
+    en: <strong>Deputy Director</strong>, KI for Robotics
+    ko: <strong>부소장</strong>, KAIST 로봇연구소(KI for Robotics)
+  - period: '2025'
+    en: <strong>Demo Chair</strong>, Conference on Robot Learning (CoRL)
+    ko: <strong>시연 부문 위원장</strong>, 로봇학습 학술대회(CoRL)
+  - period: '2024'
+    en: <strong>Program Chair</strong>, International Conference on Robot Intelligence Technology and Applications (RiTA)
+    ko: <strong>프로그램위원장</strong>, 국제 로봇지능기술 및 응용 학술대회(RiTA)
+  - period: '2024'
+    en: '<strong>Organizer</strong>, “Designing Interactive Humanoids: Learning Tasks through Interaction with Humans”, Workshop at Humanoids'
+    ko: <strong>기획위원장</strong>, Humanoids 「상호작용하는 휴머노이드 설계와 인간과의 상호작용을 통한 작업 학습」
+  - period: '2023'
+    en: <strong>Organizer</strong>, “Experiment-oriented Locomotion and Manipulation Research”, Workshop at RSS
+    ko: <strong>기획위원장</strong>, RSS 「실험 중심의 이동 및 조작 연구」
+  - period: '2023'
+    en: <strong>Organizer</strong>, “Human-Agent/Robot Interaction in Healthcare and Medicine”, Special session at RO-MAN
+    ko: <strong>특별 세션 기획</strong>, RO-MAN 「보건의료 분야의 인간과 에이전트·로봇 간 상호작용」
+  - period: 2022 – 2024, 2026
+    en: <strong>Organizing Committee Member</strong>, KRoC
+    ko: <strong>조직위원</strong>, 한국로봇종합학술대회(KRoC)
+  - period: 2022, 2025 – 2026
+    en: <strong>Organizing Committee Member</strong>, RiTA
+    ko: <strong>조직위원</strong>, RiTA
+  - period: 2022, 2023
+    en: <strong>Award Sub-committee Member</strong>, ICRA
+    ko: <strong>포상소위원회 위원</strong>, ICRA
+  - period: '2021'
+    en: <strong>Program Committee Member</strong>, NeurIPS 2021 Workshop on Metacognition in the Age of AI
+    ko: <strong>프로그램위원</strong>, NeurIPS 「AI 시대의 메타인지」 워크숍
+- id: teaching
+  title:
+    en: Teaching
+    ko: 담당 교과목
+  nav:
+    en: Teaching
+    ko: 교과목
+  items:
+  - period: CS50707 (CS577)
+    syllabus: https://docs.google.com/document/d/1ENjNpJyFuabk-prgok_aj1Qo2D4xb5EpxU4wJX4gGhg/edit?usp=sharing
+    en: Robot Learning and Interaction
+    ko: 로봇 학습 및 상호작용
+  - period: CS40707 (CS477)
+    syllabus: https://docs.google.com/document/d/18FQZqEBQr0MW_GBWQiZcGD3nmiyP30BoS1u78X7Kr9I/edit?usp=sharing
+    en: Introduction to Intelligent Robotics
+    ko: 지능형 로봇공학 개론
+  - period: CS30703 (CS373)
+    syllabus: https://docs.google.com/document/d/1YQ3AR44J7lnADI5rV9obKeHBfHn-ClkxRsIB-brVY3o/edit?usp=sharing
+    detail_en: Formerly CS470
+    detail_ko: 이전 과목 코드 · CS470
+    en: Introduction to Artificial Intelligence
+    ko: 인공지능 개론

@@ -1,0 +1,80 @@
+---
+layout: default
+---
+{% assign lang = page.lang %}
+{% assign detail_key = 'detail_' | append: lang %}
+<div class="home advisor-page" lang="{{ lang }}">
+  <div class="wrapper">
+    <header class="advisor-profile">
+      <img src="{{ '/assets/people/daehyung_park.jpg' | relative_url }}" width="1620" height="2025" alt="{% if lang == 'ko' %}박대형 교수{% else %}Dr. Daehyung Park{% endif %}">
+      <div class="advisor-name">
+        <div class="advisor-topline">
+          <p class="advisor-label">{% if lang == 'ko' %}지도교수{% else %}Advisor{% endif %}</p>
+          <div class="advisor-language" role="group" aria-label="{% if lang == 'ko' %}언어 선택{% else %}Language{% endif %}">
+            <a href="{{ '/advisor' | relative_url }}" lang="en" hreflang="en"{% if lang == 'en' %} aria-current="page"{% endif %}>English</a>
+            <a href="{{ '/ko/advisor/' | relative_url }}" lang="ko" hreflang="ko"{% if lang == 'ko' %} aria-current="page"{% endif %}>한국어</a>
+          </div>
+        </div>
+        {% if lang == 'ko' %}
+          <h1>박대형 <span lang="en">Daehyung Park</span></h1>
+          <p>KAIST 전산학부 부교수</p>
+          <p>{{ site.subtitle }}(RIRO Lab) 연구책임자</p>
+        {% else %}
+          <h1>Dr. Daehyung Park <span lang="ko">박대형</span></h1>
+          <p>Associate Professor, School of Computing, KAIST</p>
+          <p>Director, Robust Intelligence and Robotics Laboratory</p>
+        {% endif %}
+      </div>
+      <div class="advisor-details">
+        <div class="advisor-links">
+          <a href="{{ '/assets/document/CV.pdf' | relative_url }}">{% if lang == 'ko' %}영문 이력서{% else %}CV{% endif %} (PDF)</a>
+          <a href="https://scholar.google.com/citations?user=5mWSk04AAAAJ">Google Scholar ↗</a>
+        </div>
+        <address>
+          <a href="mailto:{{ site.email }}">{{ site.email | replace: '@', ' [at] ' }}</a>
+          <a href="tel:+82423503586">+82-42-350-3586</a>
+          {% if lang == 'ko' %}
+            <p>대전광역시 유성구 대학로 291, KAIST (34141)<br>E3-1 건물 2429호, 강인지능 로보틱스 연구실</p>
+          {% else %}
+            <p>RIRO Lab, Room 2429, Building E3-1<br>291 Daehak-ro, Yuseong, Daejeon 34141, Republic of Korea</p>
+          {% endif %}
+        </address>
+      </div>
+    </header>
+    <nav aria-label="{% if lang == 'ko' %}지도교수 소개 바로가기{% else %}Advisor sections{% endif %}">
+      {% for section in site.data.advisor %}
+        <a href="#{{ section.id }}">{{ section.nav[lang] }}</a>
+      {% endfor %}
+    </nav>
+    {% for section in site.data.advisor %}
+      <section id="{{ section.id }}">
+        <h2>{{ section.title[lang] }}</h2>
+        <ul>
+          {% for item in section.items %}
+            {% if item.award_id %}
+              {% assign award = site.data.awards | where: 'id', item.award_id | first %}
+              <li>
+                <span><time datetime="{{ award.date }}">{{ award.year }}</time></span>
+                <div><strong><a href="{{ '/news/awards' | relative_url }}#{{ award.id }}">{{ item[lang] | default: award.title_ko }}</a></strong>, {% if lang == 'ko' %}{{ award.organization }}{% else %}{{ item.organization_en }}{% endif %}</div>
+              </li>
+            {% else %}
+              <li>
+                <span>{% if lang == 'ko' %}{{ item.period_ko | default: item.period }}{% else %}{{ item.period }}{% endif %}</span>
+                <div>
+                  {% if item.url %}
+                    <a href="{{ item.url | escape }}">{{ item[lang] }}</a>
+                  {% elsif item.syllabus %}
+                    <strong>{{ item[lang] }}</strong> · <a href="{{ item.syllabus | escape }}">{% if lang == 'ko' %}강의계획서{% else %}Syllabus{% endif %} ↗</a>
+                  {% else %}
+                    {{ item[lang] }}
+                  {% endif %}
+                  {% if item[detail_key] %}<br>{{ item[detail_key] }}{% endif %}
+                </div>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </div>
+</div>
