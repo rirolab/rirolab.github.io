@@ -258,8 +258,12 @@ pagination:
   <h2 id="talks-title">Talks &amp; Media Highlights</h2>
   <div class="lab-media">
     <article>
-      <video controls muted playsinline preload="none" aria-label="PhyRC Challenge demonstration"
-             poster="{{ '/assets/video/phyrc.webp' | relative_url }}" src="{{ '/assets/video/phyrc.mp4' | relative_url }}"></video>
+      <a class="video-preview" href="{{ '/assets/video/phyrc.mp4' | relative_url }}"
+         aria-label="Play PhyRC Challenge demonstration">
+        <img src="{{ '/assets/video/phyrc.webp' | relative_url }}" alt=""
+             width="480" height="270" loading="lazy" decoding="async">
+        <span aria-hidden="true"></span>
+      </a>
       <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" class="challenge-link" target="_blank" rel="noopener">
         <h3>PhyRC Challenge <span aria-hidden="true">↗</span></h3>
       </a>
@@ -297,6 +301,23 @@ pagination:
     link.addEventListener("click", event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
+      if (!link.dataset.embed) {
+        const clip = document.createElement("video");
+        clip.controls = true;
+        clip.muted = true;
+        clip.playsInline = true;
+        clip.src = link.href;
+        clip.setAttribute("aria-label", link.getAttribute("aria-label"));
+        clip.addEventListener("ended", () => clip.replaceWith(link));
+        link.replaceWith(clip);
+        clip.play().catch(() => {
+          // Keep native controls available if the browser blocks playback.
+          if (clip.error) clip.replaceWith(link);
+        });
+        clip.focus({ preventScroll: true });
+        return;
+      }
+
       const source = new URL(link.dataset.embed);
       source.searchParams.set("autoplay", "1");
       const frame = document.createElement("iframe");
