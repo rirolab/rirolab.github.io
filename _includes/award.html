@@ -1,0 +1,37 @@
+<article id="{{ award.id }}{% if award.years %}-{{ year }}{% endif %}">
+  <div class="award-info">
+    <h4>
+      {% if award.status == "winner" %}
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M6 3h12v5c0 5-3 8-6 8s-6-3-6-8zM6 5H2c0 5 2 7 5 7m11-7h4c0 5-2 7-5 7m-5 4v5m-4 0h8"/>
+        </svg>
+      {% endif %}
+      <span{% unless award.title %} lang="ko"{% endunless %}>{{ award.title | default: award.title_ko | escape }}</span>
+      {% if award.status == "finalist" %}<span class="finalist">Finalist</span>{% endif %}
+    </h4>
+    {% if award.title and award.title_ko %}<p lang="ko">{{ award.title_ko | escape }}</p>{% endif %}
+    <p class="award-org"{% if award.title_ko and award.organization %} lang="ko"{% endif %}>{{ award.organization | default: paper.publisher | escape }}</p>
+    {% if award.previous_title_ko %}<p>Previous lab listing · <span lang="ko">{{ award.previous_title_ko | escape }}</span></p>{% endif %}
+    {% if paper %}<p class="award-paper">{{ paper.title | escape }}</p>{% endif %}
+    {% if award.recipients or paper.authors %}
+      <p>{% if award.recipients %}{{ award.recipients | escape }}{% else %}Authors · {{ paper.authors | escape }}{% endif %}</p>
+    {% endif %}
+    {% if paper or award.official_url %}
+      <div class="award-links">
+        {% if paper %}
+          {% assign path = "/publication/international" %}
+          {% if paper.scope == "domestic" %}{% assign path = "/publication/domestic/" %}{% endif %}
+          <a href="{{ path | relative_url }}#{{ paper.anchor | default: award.publication_id }}">Publication</a>
+          {% assign resource = paper.links.Paper | default: paper.url | default: paper.links.PDF | default: paper.open_url %}
+          {% if resource %}<a href="{{ resource | escape }}">Paper ↗</a>{% endif %}
+        {% endif %}
+        {% if award.official_url %}<a href="{{ award.official_url | escape }}">Announcement ↗</a>{% endif %}
+      </div>
+    {% endif %}
+  </div>
+  {% if award.image %}
+    <a class="award-photo" href="{{ award.image | relative_url }}" aria-label="Enlarge image: {{ award.alt | escape }}">
+      <img loading="lazy" decoding="async" src="{{ award.image | relative_url }}" alt="{{ award.alt | escape }}"{% if award.size %} width="{{ award.size[0] }}" height="{{ award.size[1] }}"{% endif %}>
+    </a>
+  {% endif %}
+</article>

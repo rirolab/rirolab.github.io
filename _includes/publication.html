@@ -26,7 +26,10 @@
     <div class="pub-badges">
       <span class="pub-kind" title="{{ paper.publisher | escape }}">{{ label }}{% if venue %} · {{ venue | escape }}{% endif %}{% if paper.year %} {{ paper.year }}{% endif %}{% if paper.status == "accepted" %} · Accepted{% endif %}</span>
       {% if paper.track %}<span>{{ paper.track | escape }}</span>{% endif %}
-      {% if paper.award %}<span class="pub-award">{{ paper.award | escape }}</span>{% endif %}
+      {% assign honors = site.data.awards | where: "publication_id", id %}
+      {% for honor in honors %}
+        <span class="pub-award">{{ honor.publication_label | default: honor.title | default: honor.title_ko | escape }}{% if honor.status == "finalist" %} Finalist{% endif %}</span>
+      {% endfor %}
       {% if paper.note %}<span>{{ paper.note | escape }}</span>{% endif %}
     </div>
     <h3>{{ paper.title | escape }}</h3>

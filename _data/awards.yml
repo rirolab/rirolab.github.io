@@ -1,0 +1,94 @@
+# Linked entries inherit the publication year and publisher unless overridden.
+- id: rita-2024
+  category: international
+  status: winner
+  title: Best Student Paper Award
+  organization: International Conference on Robot Intelligence Technology and Applications (RiTA)
+  publication_id: relaxation
+  official_url: "https://cs.kaist.ac.kr/board/view?bbs_id=news&bbs_sn=11324&menu=83"
+  image: /assets/award/rita_2024.jpg
+  size: [1000, 563]
+  alt: RiTA 2024 Best Student Paper Award presentation on stage
+
+- id: icra-2023
+  category: international
+  status: winner
+  title: Outstanding Planning Paper Award
+  publication_id: rlitg
+  official_url: https://www.ieee-ras.org/ras-congratulates-the-honorees-at-the-icra-2023-awards-ceremony/
+  image: /assets/award/icra_2023.jpg
+  size: [1280, 960]
+  alt: ICRA 2023 ceremony with the winning planning paper projected above the stage
+
+- id: rita-2022
+  category: international
+  status: winner
+  title: Best Student Paper Award
+  organization: International Conference on Robot Intelligence Technology and Applications (RiTA)
+  publication_id: scene-navigation
+
+- id: icra-2022
+  category: international
+  status: finalist
+  title: Outstanding Navigation Paper Award
+  publication_label: Outstanding Navigation Award
+  publication_id: confidence
+  image: /assets/award/icra_2022.jpg
+  size: [1754, 1275]
+  alt: ICRA 2022 Outstanding Navigation Paper Award finalist certificate for Daehyung Park
+
+- id: google-scholar-2022
+  category: international
+  status: winner
+  title: Google Research Scholar Award
+  organization: Google
+  year: 2022
+  recipients: Daehyung Park
+  official_url: https://research.google/programs-and-events/research-scholar-program/recipients/?filtertab=2022
+
+- id: icros-2025
+  category: domestic
+  status: winner
+  title_ko: 학부생논문상
+  publication_label: Best Undergraduate Paper Award
+  organization: 제어로봇시스템학회 (ICROS)
+  publication_id: insertion-reset
+  recipients: Seunghyuk Hyun et al.
+
+- id: icros-2024
+  category: domestic
+  status: winner
+  title_ko: 학부생논문상
+  previous_title_ko: 학부생우수논문상
+  publication_label: Best Undergraduate Paper Award
+  organization: 제어로봇시스템학회 (ICROS)
+  publication_id: vr-teleoperation
+  image: /assets/award/icros_2024.jpg
+  size: [1560, 878]
+  alt: Student holding the ICROS 2024 undergraduate paper certificate in front of a robotics demonstration
+
+- id: becs-student-project
+  category: domestic
+  status: winner
+  title_ko: 학생주도 창의자율과제 우수상
+  organization: 빅데이터 엣지 클라우드서비스 연구센터
+  years: [2025, 2023, 2022, 2021]
+
+- id: kroc-2022
+  category: domestic
+  status: winner
+  title_ko: 우수논문상
+  publication_label: Outstanding Paper Award
+  organization: 한국로봇종합학술대회 (KRoC)
+  publication_id: scene-graph-planning
+  image: /assets/award/kroc_2022.png
+  size: [2092, 1176]
+  alt: KRoC 2022 award presentation with the scene graph task planning paper and authors on screen
+
+- id: icros-young-researcher
+  category: domestic
+  status: winner
+  title_ko: 우수신진연구자상
+  organization: 제어로봇시스템학회 (ICROS)
+  year: 2022
+  recipients: Daehyung Park

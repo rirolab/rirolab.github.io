@@ -19,7 +19,6 @@ insertion-reset:
   year: 2025
   venue: "ICROS"
   publisher: "Institute of Control, Robotics and Systems (ICROS)"
-  award: "Best Undergraduate Paper Award"
   links:
     PDF: "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12313710"
 ```
@@ -57,7 +56,7 @@ c2f:
 - `authors`는 원문의 순서를 그대로 복사합니다. 공동 기여는 원문에서 확인한 경우에만 이름에 별표를 붙이고 설명도 함께 적습니다.
 - `venue`에는 기존 표기와 일치하는 약칭을 사용합니다. `publisher`에는 전체 학회·저널명을 적으면 정식 명칭으로도 검색됩니다. Research에 이미 연결된 항목에는 이 필드를 유지합니다.
 - `year`는 정수입니다. 공식 자료에서 월일까지 확인한 경우에만 `date: "2026-09-16"` 형식으로 추가합니다. 같은 연도에서 날짜가 있는 논문은 최신순, 날짜가 없는 논문은 그 뒤에 파일 순서대로 표시됩니다. 파일명이나 투고 예정 학회에서 연도를 추정하지 않습니다.
-- 수상과 결선 진출은 공식 명칭을 `award`에, 구두 발표는 `note`에, 별도 트랙은 `track`에 기록합니다.
+- 수상과 결선 진출은 [수상 등록 가이드](AWARDS_GUIDE.md)에 따라 `_data/awards.yml`에 논문 키를 연결합니다. 구두 발표는 `note`에, 별도 트랙은 `track`에 기록합니다.
 
 ## 3. 심사 중, 프리프린트, 채택 및 출판
 

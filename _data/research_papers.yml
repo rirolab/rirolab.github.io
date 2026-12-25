@@ -337,7 +337,6 @@ relaxation:
   year: 2024
   venue: "RiTA"
   publisher: "Conference on Robot Intelligence Technology and Applications (RiTA)"
-  award: "Best Student Paper Award"
   thumbnail: "/assets/research/2024_RiTA_relaxation.gif"
   video: "/assets/video/publications/2024_RiTA_relaxation.mp4"
   poster: "/assets/video/publications/2024_RiTA_relaxation.webp"
@@ -415,7 +414,6 @@ rlitg:
   year: 2023
   venue: "ICRA"
   publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
-  award: "Outstanding Planning Paper Award"
   thumbnail: "/assets/research/2023_ICRA_RLITG.png"
   size: [512, 413]
   links:
@@ -429,7 +427,6 @@ scene-navigation:
   year: 2022
   venue: "RiTA"
   publisher: "Conference on Robot Intelligence Technology and Applications (RiTA)"
-  award: "Best Student Paper Award"
   thumbnail: "/assets/research/2022_RiTA_Navigation.gif"
   video: "/assets/video/publications/2022_RiTA_Navigation.mp4"
   poster: "/assets/video/publications/2022_RiTA_Navigation.webp"
@@ -444,7 +441,6 @@ confidence:
   year: 2022
   venue: "ICRA"
   publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
-  award: "Outstanding Navigation Award Finalist"
   thumbnail: "/assets/research/2022_ICRA_conf.png"
   size: [1174, 718]
   url: "https://ieeexplore.ieee.org/document/9812090"
@@ -700,7 +696,6 @@ insertion-reset:
   year: 2025
   venue: "ICROS"
   publisher: "Institute of Control, Robotics and Systems (ICROS)"
-  award: "Best Undergraduate Paper Award"
   thumbnail: "/assets/research/2025_ICROS_RESET.png"
   size: [396, 290]
   links:
@@ -714,7 +709,6 @@ vr-teleoperation:
   year: 2024
   venue: "ICROS"
   publisher: "Institute of Control, Robotics and Systems (ICROS)"
-  award: "Best Undergraduate Paper Award"
   thumbnail: "/assets/research/2024_ICROS_VR.png"
   size: [512, 243]
   links:
@@ -728,7 +722,6 @@ scene-graph-planning:
   year: 2022
   venue: "KRoC"
   publisher: "Korea Robotics Society Annual Conference (KRoC)"
-  award: "Outstanding Paper Award"
   thumbnail: "/assets/research/2022_KRoC_TAMP.png"
   size: [472, 296]
   links:
