@@ -10,25 +10,33 @@ pagination:
   <div class="hero-slide is-active">
     <img src="/assets/video/riro-hero-v2.webp" alt="" fetchpriority="high">
     <video autoplay muted playsinline aria-hidden="true"
-           poster="/assets/video/riro-hero-v2.webp" src="/assets/video/riro-hero-v2.mp4"></video>
-    <div class="hero-copy">
-      <div class="hero-label">KAIST &nbsp; / &nbsp; Physical AI &amp; Robotics</div>
-      <h1>RIRO Lab</h1>
-      <div class="hero-name">Robust Intelligence and Robotics Laboratory</div>
-      <div class="hero-korean" lang="ko">{{ site.subtitle }}</div>
-    </div>
+           poster="/assets/video/riro-hero-v2.webp" data-src="/assets/video/riro-hero-v2.mp4"></video>
   </div>
   <div class="hero-slide" aria-hidden="true">
     <img src="/assets/lab_cover_img2.png" alt="Humanoid and mobile robots performing tasks in the lab">
-    <div class="hero-copy"><h2>Robot Learning</h2></div>
   </div>
   <div class="hero-slide hero-team" aria-hidden="true">
     <img src="/assets/group_202612.jpg" alt="RIRO Lab members together in December 2026">
-    <div class="hero-copy"><h2>Our Team</h2></div>
   </div>
   <div class="hero-slide" aria-hidden="true">
     <img src="/assets/lab_cover_img.jpg" alt="Researchers demonstrating object manipulation with robotic arms and a VR headset">
-    <div class="hero-copy"><h2>Human–Robot Interaction</h2></div>
+  </div>
+
+  <div class="hero-copy">
+    <div class="hero-label">
+      ROBUST INTELLIGENCE AND ROBOTICS LAB<br>
+      KAIST · SCHOOL OF COMPUTING
+    </div>
+    <h1>Building Intelligence<br>for the Physical World.</h1>
+    <ul class="hero-keywords" aria-label="Research areas">
+      <li>Robot Foundation Models</li>
+      <li>Humanoid Robotics</li>
+      <li>Deformable Manipulation</li>
+    </ul>
+    <div class="hero-actions">
+      <a class="hero-join" href="https://rirolab.kaist.ac.kr/position/graduates/">Join RIRO Lab →</a>
+      <a href="{{ '/research/topics' | relative_url }}">Explore Research</a>
+    </div>
   </div>
 
   <div class="hero-controls">
@@ -49,7 +57,8 @@ pagination:
     const video = hero.querySelector("video");
     const duration = 5000;
     let index = 0;
-    let paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+    let paused = reducedMotion.matches;
     let remaining = duration;
     let deadline;
     let timer;
@@ -72,6 +81,7 @@ pagination:
         timer = setTimeout(advance, remaining);
         return;
       }
+      if (!video.hasAttribute("src")) video.src = video.dataset.src;
       const id = ++playId;
       video.play().catch(() => {
         // Switching slides or pausing can reject an earlier play request.
@@ -104,7 +114,7 @@ pagination:
       selectors[index].setAttribute("aria-current", "true");
       if (index === 0) {
         video.hidden = false;
-        video.currentTime = 0;
+        if (video.currentTime) video.currentTime = 0;
       }
       resume();
     }
@@ -114,8 +124,9 @@ pagination:
       toggle.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
     }
 
-    toggle.addEventListener("click", () => {
-      paused = !paused;
+    function setPaused(value) {
+      if (paused === value) return;
+      paused = value;
       updateToggle();
       if (paused) {
         if (index !== 0 || video.hidden) remaining = Math.max(0, deadline - performance.now());
@@ -123,6 +134,10 @@ pagination:
       } else {
         resume();
       }
+    }
+    toggle.addEventListener("click", () => setPaused(!paused));
+    reducedMotion.addEventListener("change", () => {
+      if (reducedMotion.matches) setPaused(true);
     });
     selectors.forEach((button, i) => button.addEventListener("click", () => select(i)));
     video.addEventListener("ended", () => {
@@ -133,12 +148,6 @@ pagination:
       if (paused || index !== 0 || video.hidden) video.pause();
     });
 
-    // Horizontal focal points for the five two-second shots on narrow screens.
-    const focus = [0, 5, 43, 100, 56];
-    video.addEventListener("timeupdate", () => {
-      const shot = Math.min(Math.floor(video.currentTime / 2), focus.length - 1);
-      video.style.setProperty("--focus", focus[shot] + "%");
-    });
     video.muted = true;
     updateToggle();
     if (paused) video.pause();
@@ -146,40 +155,30 @@ pagination:
   })();
 </script>
 
-<div class=wrapper>
-  The <a href="https://www.youtube.com/watch?v=U--BgrBPQfI" target="_blank"><b>Robust Intelligence & Robotics (RIRO) Laboratory</b></a> is part of the School of Computing at Korea Advanced Institute of Science and Technology (KAIST). Our vision is to empower robots to be trusted collaborators in every part of our society by introducing novel learning, reasoning, and execution capabilities. <br><br>
-        <b>강인지능 및 로보틱스 연구실</b>은 한국과학기술원 전산학부에 위치한 연구실로써 로보틱스와 기계학습의 접점에서 지능로봇 방법론을 연구하는 곳입니다. 본 연구실에서는 강인한 인공지능을 가진 협업/서비스 로봇을 개발하기위하여 다양한 모바일 매니퓰레이션 관련 연구를 해오고 있으며, 특히 의미론적 학습 및 추론 (semantic learning and reasoning), 역강화학습 (inverse reinforcement learning), 작업 및 경로계획 (task-and-motion planning), 인간-로봇 상호작용 기술 (human-robot interaction), 자연어 이해 (natural language understanding) 등의 복잡한 작업 수행을 위한 필요 기술들에 집중하고 있습니다. 또한, 본 연구실에서는 강인 지능 기술을 이용한 자동화 (automation) 및 필드 로봇 (field robots) 영역으로 확장하고 있으며, 세계 유수의 연구 기관들과의 협업과 방문 연구를 진행하고 있습니다.
-</div>
-
-  
-<div class=wrapper>
-  <div class="flex-container">
-    <div class="flex-child">
-      <a href="https://www.youtube.com/@rirolab" target="_blank">
-        <i class="fab fa-youtube fa-5x" style="font-size:48px;color:red"></i>
-        <h4>Youtube</h4>
+<section class="wrapper lab-about" aria-labelledby="lab-about-title">
+  <div class="lab-about-layout">
+    <h2 id="lab-about-title">About RIRO Lab</h2>
+    <div class="lab-about-copy">
+      <p>The Robust Intelligence and Robotics (RIRO) Lab at KAIST develops intelligent robots that learn, reason, and interact with the physical world. Our research spans robot foundation models, humanoid robotics, and deformable object manipulation, with the goal of building capable and trustworthy robotic collaborators.</p>
+      <details>
+        <summary><span>Read More</span><span>Show Less</span></summary>
+        <p lang="en">The <a href="https://www.youtube.com/watch?v=U--BgrBPQfI" target="_blank" rel="noopener"><b>Robust Intelligence & Robotics (RIRO) Laboratory</b></a> is part of the School of Computing at Korea Advanced Institute of Science and Technology (KAIST). Our vision is to empower robots to be trusted collaborators in every part of our society by introducing novel learning, reasoning, and execution capabilities.</p>
+        <p lang="ko"><b>강인지능 및 로보틱스 연구실</b>은 한국과학기술원 전산학부에 위치한 연구실로써 로보틱스와 기계학습의 접점에서 지능로봇 방법론을 연구하는 곳입니다. 본 연구실에서는 강인한 인공지능을 가진 협업/서비스 로봇을 개발하기위하여 다양한 모바일 매니퓰레이션 관련 연구를 해오고 있으며, 특히 의미론적 학습 및 추론 (semantic learning and reasoning), 역강화학습 (inverse reinforcement learning), 작업 및 경로계획 (task-and-motion planning), 인간-로봇 상호작용 기술 (human-robot interaction), 자연어 이해 (natural language understanding) 등의 복잡한 작업 수행을 위한 필요 기술들에 집중하고 있습니다. 또한, 본 연구실에서는 강인 지능 기술을 이용한 자동화 (automation) 및 필드 로봇 (field robots) 영역으로 확장하고 있으며, 세계 유수의 연구 기관들과의 협업과 방문 연구를 진행하고 있습니다.</p>
+      </details>
+    </div>
+    <div class="lab-about-links">
+      <a href="https://www.youtube.com/@rirolab" target="_blank" rel="noopener">
+        <i class="fa-brands fa-youtube" aria-hidden="true"></i>YouTube
+      </a>
+      <a href="https://github.com/rirolab" target="_blank" rel="noopener">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>GitHub
+      </a>
+      <a href="https://photos.app.goo.gl/wckwWYPaCPNH9QXH6" target="_blank" rel="noopener">
+        <i class="fa-regular fa-images" aria-hidden="true"></i>Lab Photos
       </a>
     </div>
-    <div class="flex-child">                
-      <a href="https://github.com/rirolab" target="_blank">
-        <i class="fab fa-github fa-5x" style="font-size:48px;color:black"></i>
-        <h4>Github</h4>
-      </a>
-    </div>
-    <div class="flex-child">                
-      <a href="https://photos.app.goo.gl/wckwWYPaCPNH9QXH6" target="_blank">
-        <i class="far fa-image fa-5x" style="font-size:48px;color:black"></i>
-        <h4>Photo</h4>
-      </a>
-    </div>
-    <div class="flex-child">                
-      <a href="https://docs.google.com/forms/d/1fbOFI3ML3-3dVU44x4nC6wAQklnbhPCmnANIR2IJSFc/viewform?gxids=7628&edit_requested=true" target="_blank">
-        <i class="fas fa-check-square fa-5x" style="font-size:48px;color:purple"></i>
-        <h4>Apply?</h4>
-      </a>
-    </div>    
   </div>
-</div>
+</section>
 
 <div class=wrapper>
   <h1>Featured Research Videos</h1>

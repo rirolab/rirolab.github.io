@@ -3,9 +3,12 @@
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    height: 70vh;
-    height: 70svh;
-    min-height: 420px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    min-height: 70vh;
+    min-height: 70svh;
+    padding: 44px var(--gutter);
     background: #071526;
     color: white;
     --gutter: 10%;
@@ -21,8 +24,8 @@
 
     .hero-slide {
         opacity: 0;
-        &.is-outgoing { transition: opacity 0s .8s; }
         overflow: hidden;
+        &.is-outgoing { transition: opacity 0s .8s; }
 
         // Keep the outgoing frame opaque underneath the incoming fade.
         &.is-active {
@@ -34,7 +37,7 @@
         &::after {
             content: "";
             background: linear-gradient(0deg, rgba(2, 13, 28, .82), rgba(2, 13, 28, .41) 58%),
-                        linear-gradient(90deg, rgba(4, 22, 45, .26), transparent 66%);
+                        linear-gradient(90deg, rgba(4, 22, 45, .48), transparent 85%);
         }
     }
 
@@ -56,49 +59,76 @@
     }
 
     .hero-copy {
-        position: absolute;
-        z-index: 1;
-        left: var(--gutter);
-        bottom: var(--bottom);
-        right: var(--gutter);
+        position: relative;
+        z-index: 2;
+        width: 100%;
         line-height: 1.4;
-        pointer-events: none;
     }
 
     .hero-label {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        font-size: clamp(11px, 1vw, 14px);
-        font-weight: 700;
-        text-transform: uppercase;
-        letter-spacing: .14em;
-        &::before {
-            content: "";
-            width: 36px;
-            height: 3px;
-            background: $highlight-color;
-        }
+        border-left: 3px solid $highlight-color;
+        padding-left: 14px;
+        font-size: clamp(11px, .9vw, 14px);
+        font-weight: 600;
+        line-height: 1.65;
+        letter-spacing: .13em;
     }
 
-    h1, h2 {
+    h1 {
+        color: white;
         font-family: Montserrat, Pretendard, sans-serif;
-        color: inherit;
+        font-size: clamp(40px, 5.1vw, 96px);
         font-weight: 700;
         letter-spacing: -.045em;
         line-height: 1.08;
+        margin: .34em 0 .4em;
+    }
+
+    .hero-keywords, .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0;
         margin: 0;
     }
-    h1 {
-        font-size: clamp(56px, 7vw, 112px);
-        margin: .14em 0 .16em;
+
+    .hero-keywords li {
+        margin: 0;
+        padding: 6px 13px;
+        list-style: none;
+        line-height: 1.4;
+        font-size: clamp(13px, 1vw, 16px);
+        border: 1px solid rgba(white, .28);
+        border-radius: 24px;
+        background: rgba(15, 37, 60, .56);
     }
-    h2 { font-size: clamp(28px, 3.2vw, 54px); }
-    .hero-name { font-size: clamp(18px, 1.6vw, 26px); }
-    .hero-korean {
-        margin-top: 6px;
-        font-size: clamp(15px, 1.15vw, 19px);
-        color: #ddeafa;
+
+    .hero-actions {
+        margin-top: clamp(24px, 3.8vh, 40px);
+        gap: 14px;
+
+        a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 0 24px;
+            border: 1px solid white;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+            text-decoration: none;
+            transition: background-color .18s ease;
+            &:hover { background: rgba(white, .14); }
+            &:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+        }
+
+        .hero-join {
+            border-color: transparent;
+            background: shade($action-color, 10%);
+            &:hover { background: shade($action-color, 22%); }
+        }
     }
 
     .hero-controls {
@@ -158,24 +188,147 @@
 
     @media (max-width: 900px) {
         --gutter: 6%;
-        --bottom: 86px;
+        padding-block: 40px 92px;
         .hero-controls { left: var(--gutter); right: auto; bottom: 22px; }
-        .hero-name { max-width: 24em; text-wrap: balance; }
+        h1 { font-size: 7vw; }
+        .hero-keywords { gap: 6px; }
+        .hero-keywords li { font-size: 12px; padding: 5px 9px; }
     }
     @media (max-width: 600px) {
-        height: 60vh;
-        height: 60svh;
-        min-height: 360px;
-        .hero-label { font-size: 10px; gap: 9px; letter-spacing: .1em; }
-        .hero-label::before { width: 22px; }
-        .hero-name { font-size: 16px; }
-        .hero-korean { font-size: 14px; }
+        min-height: 60vh;
+        min-height: 60svh;
+        .hero-label {
+            font-size: clamp(9px, 2.4vw, 11px);
+            padding-left: 9px;
+            letter-spacing: .08em;
+        }
+        h1 { font-size: 7.6vw; margin: 22px 0; }
+        .hero-keywords li { font-size: 11px; padding: 5px 8px; }
+        .hero-actions {
+            gap: 8px;
+            a {
+                flex: 1;
+                padding: 0 4px;
+                min-height: 44px;
+                font-size: clamp(12px, 3.5vw, 15px);
+                text-align: center;
+            }
+        }
     }
+    // Keep both halves of the split-screen footage in view on portrait displays.
     @media (max-aspect-ratio: 1/1) {
-        .hero-slide:first-child img, video { object-position: var(--focus, 0%) center; }
+        padding-top: 50vw;
+        .hero-slide {
+            height: 56.25vw;
+            &::after {
+                background: linear-gradient(0deg, #071526, rgba(7, 21, 38, .88) 12%, rgba(7, 21, 38, .16) 45%);
+            }
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .hero-slide.is-active, .hero-slide.is-outgoing, .hero-actions a { transition: none; }
     }
 }
 
 @keyframes hero-zoom {
     to { transform: scale(1.04); }
+}
+
+// Homepage introduction
+.home .wrapper.lab-about {
+    padding-top: clamp(40px, 5vw, 80px);
+    padding-bottom: 0;
+
+    .lab-about-layout {
+        display: grid;
+        gap: 20px;
+        padding-bottom: clamp(32px, 4vw, 56px);
+        border-bottom: 1px solid #dce5ed;
+    }
+
+    h2 {
+        margin: 0;
+        font: 700 clamp(24px, 2.2vw, 34px)/1.25 Montserrat, sans-serif;
+        letter-spacing: -.035em;
+        color: #12263b;
+        &::after {
+            content: "";
+            display: block;
+            width: 48px;
+            height: 3px;
+            margin-top: 14px;
+            background: $highlight-color;
+        }
+    }
+
+    p {
+        margin: 0;
+        line-height: 1.75;
+        color: #34485a;
+    }
+    .lab-about-copy > p { font-size: clamp(17px, 1.35vw, 21px); }
+    details p { margin-top: 16px; }
+    summary {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        min-height: 44px;
+        margin-top: 8px;
+        color: shade($action-color, 18%);
+        font-weight: 600;
+        cursor: pointer;
+        list-style: none;
+        &::-webkit-details-marker { display: none; }
+        &::after {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: translateY(-2px) rotate(45deg);
+        }
+    }
+    details:not([open]) summary span:last-child,
+    details[open] summary span:first-child { display: none; }
+    details[open] summary::after { transform: translateY(2px) rotate(225deg); }
+
+    .lab-about-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+        a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            min-height: 44px;
+            color: #213b53;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        i { width: 24px; text-align: center; font-size: 20px; }
+    }
+    summary:hover, .lab-about-links a:hover { color: $action-color; }
+    summary:focus-visible, .lab-about-links a:focus-visible {
+        outline: 2px solid $action-color;
+        outline-offset: 3px;
+    }
+
+    @media (min-width: 960px) {
+        .lab-about-layout {
+            grid-template-columns: 30% 1fr;
+            grid-template-rows: auto 1fr;
+            column-gap: 5%;
+        }
+        .lab-about-copy { grid-area: 1 / 2 / 3 / 3; }
+        .lab-about-links { flex-direction: column; align-items: flex-start; row-gap: 0; }
+    }
+    @media (max-width: 480px) {
+        .lab-about-links {
+            justify-content: space-between;
+            column-gap: 4px;
+            a { flex-direction: column; gap: 4px; font-size: 14px; }
+        }
+    }
 }
