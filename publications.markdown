@@ -633,8 +633,8 @@ If you want to change the style of the table, please look at the publication tag
                IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026 
           </div>
           <div class="btn-links">
-               <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 disabled"
-                  href=""
+               <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
+                  href="https://ieeexplore.ieee.org/document/11776593"
                   target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
@@ -794,7 +794,7 @@ If you want to change the style of the table, please look at the publication tag
 
 <div class="boundary-line" ></div>
 
-<!-- 2026 RiTA Gripper-->
+<!-- 2025 RiTA Gripper-->
 <div class="pub-container">
     <div class="img-column">
         <img style="width: 85%" src="/assets/research/2026_RiTA_Gripper.png">
@@ -810,8 +810,8 @@ If you want to change the style of the table, please look at the publication tag
                Conference on Robot Intelligence Technology and Applications (RiTA), 2025
           </div>
           <div class="btn-links">
-               <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 disabled"
-                  href="http://ieeexplore.ieee.org/document/8279425/"
+               <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
+                  href="https://www.springerprofessional.de/en/robot-intelligence-technology-and-applications-10"
                   target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
