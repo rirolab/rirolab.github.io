@@ -1,106 +1,679 @@
-dispo:
-  title: "DiSPo: Diffusion-SSM based Policy Learning for Coarse-to-Fine Action Discretization"
-  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
-  year: 2026
-  url: https://arxiv.org/abs/2409.14719
+# Stable keys are shared with Research Areas. See PUBLICATIONS_GUIDE.md.
+human-like-navigation:
+  title: "Human-Like Robot Navigation in Changing Environments with Preference-Aware Region Relaxation"
+  authors: "Woosong Kang, Hyungjin Kwon, Sehee Jung, Injin Choi, Hyunseo Lee, Keonyoung Koh, Daehyung Park"
+  type: "journal"
+  status: "under-review"
+  thumbnail: "/assets/research/2027_TRO_HumanLikeNav.gif"
+  video: "/assets/video/humanoid-navigation.mp4"
+  poster: "/assets/video/humanoid-navigation.webp"
+  size: [600, 224]
+
+foresight:
+  title: "ForeSight: Autoregressive Plan Monitoring for Efficient Long-Horizon Replanning and Execution"
+  authors: "Jisang Park, Gyungjin Eo, Jeong Min Lee, Jun Park, Yeseung Kim, Daehyung Park"
+  type: "journal"
+  status: "under-review"
+  thumbnail: "/assets/research/2025_CoRL_ForeSight.gif"
+  video: "/assets/video/publications/2025_CoRL_ForeSight.mp4"
+  poster: "/assets/video/publications/2025_CoRL_ForeSight.webp"
+  size: [320, 180]
 
 c2f:
   title: "C2F-SPACE: Coarse-to-Fine Space Grounding for Spatial Instructions using Vision-Language Models"
-  publisher: "Intelligent Service Robotics (ISR)"
+  authors: "Nayoung Oh, Dohyun Kim, Junhyeong Bang, Rohan Paul, Daehyung Park"
+  type: "journal"
   year: 2026
-  url: https://arxiv.org/abs/2511.15333
+  venue: "ISR"
+  publisher: "Intelligent Service Robotics (ISR)"
+  thumbnail: "/assets/publications/c2f.webp"
+  image: "/assets/research/2025_IJCNLP_C2F.png"
+  size: [938, 511]
+  url: "https://arxiv.org/abs/2511.15333"
+  links:
+    Paper: "https://link.springer.com/article/10.1007/s11370-026-00729-y"
+    Code: "https://github.com/rirolab/C2F-Space"
 
 ilcl:
   title: "ILCL: Inverse Logic-Constraint Learning from Temporally Constrained Demonstrations"
-  publisher: "IEEE Robotics and Automation Letters (RA-L)"
+  authors: "Minwoo Cho, Jaehwi Jang, Daehyung Park"
+  type: "journal"
   year: 2025
-  url: https://arxiv.org/abs/2507.11000
+  venue: "RA-L"
+  publisher: "IEEE Robotics and Automation Letters (RA-L)"
+  thumbnail: "/assets/research/2025_RSS_ILCL.png"
+  size: [512, 282]
+  url: "https://arxiv.org/abs/2507.11000"
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/11235948"
+    Project: "https://minchou.github.io/projects/ilcl.html"
+
+llm-survey:
+  title: "A Survey on Integration of Large Language Models with Intelligent Robots"
+  authors: "Yeseung Kim, Dohyun Kim, Jieun Choi, Jisang Park, Nayoung Oh, Daehyung Park"
+  type: "journal"
+  year: 2024
+  venue: "ISR"
+  publisher: "Intelligent Service Robotics"
+  thumbnail: "/assets/research/2024_ISR_LLM.png"
+  size: [512, 455]
+  links:
+    Paper: "https://link.springer.com/article/10.1007/s11370-024-00550-5"
+    arXiv: "https://arxiv.org/abs/2404.09228"
 
 tcl:
   title: "Inverse Constraint Learning and Generalization by Transferable Reward Decomposition"
-  publisher: "IEEE Robotics and Automation Letters (RA-L)"
+  authors: "Jaehwi Jang, Minjae Song, Daehyung Park"
+  type: "journal"
   year: 2023
-  url: https://arxiv.org/abs/2306.12357
-
-cbn:
-  title: "Inferring Task Goals and Constraints using Bayesian Nonparametric Inverse Reinforcement Learning"
-  publisher: "Conference on Robot Learning (CoRL)"
-  year: 2019
-  url: https://proceedings.mlr.press/v100/park20a.html
-
-lingo:
-  title: "LINGO-Space: Language-Conditioned Incremental Grounding for Space"
-  publisher: "Association for the Advancement of Artificial Intelligence (AAAI)"
-  year: 2024
-  url: https://arxiv.org/abs/2402.01183
-
-tamp:
-  title: "Reactive Task and Motion Planning under Temporal Logic Specifications"
-  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
-  year: 2021
-  url: https://ieeexplore.ieee.org/abstract/document/9561807
-  open_url: https://arxiv.org/abs/2103.14464
+  venue: "RA-L"
+  publisher: "IEEE Robotics and Automation Letters (RA-L)"
+  thumbnail: "/assets/research/2023_RAL_TCL_demo.gif"
+  video: "/assets/video/publications/2023_RAL_TCL_demo.mp4"
+  poster: "/assets/video/publications/2023_RAL_TCL_demo.webp"
+  size: [428, 227]
+  url: "https://arxiv.org/abs/2306.12357"
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/10319083/"
+    Project: "https://sites.google.com/view/transferable-cl/%ED%99%88"
 
 graphdistnet:
   title: "GraphDistNet: A Graph-based Collision-distance Estimator for Gradient-based Trajectory Optimization"
+  authors: "Yeseung Kim, Jinwoo Kim, Daehyung Park"
+  type: "journal"
+  year: 2022
+  venue: "RA-L"
   publisher: "IEEE Robotics and Automation Letters (RA-L)"
-  year: 2022
-  url: https://ieeexplore.ieee.org/abstract/document/9851942
-  open_url: https://arxiv.org/abs/2206.01517
-
-rewiring:
-  title: "Graph-based 3D Collision-distance Estimation Network with Probabilistic Graph Rewiring"
-  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
-  year: 2024
-  url: https://arxiv.org/abs/2310.04044
-
-surenav:
-  title: "SuReNav: Superpixel Graph-based Constraint Relaxation for Navigation in Over-constrained Environments"
-  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
-  year: 2026
-  url: https://www.arxiv.org/abs/2602.06807
-
-confidence:
-  title: "Confidence-based Robot Navigation under Sensor Occlusion with Deep Reinforcement Learning"
-  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
-  year: 2022
-  url: https://ieeexplore.ieee.org/document/9812090
-  open_url: https://sgvr.kaist.ac.kr/~msyoon/papers/CBN-DRL/paper.pdf
-
-sggnet:
-  title: "SGGNet2: Speech-Scene Graph Grounding Network for Speech-guided Navigation"
-  publisher: "IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)"
-  year: 2023
-  url: https://arxiv.org/abs/2307.07468
+  thumbnail: "/assets/research/2022_RAL_Graphdistnet.gif"
+  video: "/assets/video/publications/2022_RAL_Graphdistnet.mp4"
+  poster: "/assets/video/publications/2022_RAL_Graphdistnet.webp"
+  size: [200, 112]
+  url: "https://ieeexplore.ieee.org/abstract/document/9851942"
+  open_url: "https://arxiv.org/abs/2206.01517"
+  links:
+    Video: "https://www.youtube.com/watch?v=QIBt6AR9KmI"
 
 field:
   title: "An Intelligence Architecture for Grounded Language Communication with Field Robots"
-  publisher: "Field Robotics, 2(1)"
+  authors: "Howard, T., Stump, E., Fink, J., Arkin, J., Paul, R., Park, D., Roy, S., Barber, D., Bendell, R., Schmeckpeper, K., Tian, J., Oh, J., Wigness, M., Quang, L., Rothrock, B., Nash, J., Walter, M., Jentsch, F., & Roy, N."
+  type: "journal"
   year: 2022
-  url: http://fieldrobotics.net/Field_Robotics/Volume_2_files/Vol2_17.pdf
-  open_url: https://ttic.edu/ripl/assets/publications/howard21.pdf
+  venue: "Field Robotics"
+  publisher: "Field Robotics, 2(1)"
+  thumbnail: "/assets/research/2022_FR_IAGLC.png"
+  size: [896, 561]
+  url: "http://fieldrobotics.net/Field_Robotics/Volume_2_files/Vol2_17.pdf"
+  open_url: "https://ttic.edu/ripl/assets/publications/howard21.pdf"
+  links:
+    PDF: "https://dspace.mit.edu/entities/publication/3f953acd-7522-4e45-8206-e0b8bbf5750f"
 
 ijrr:
   title: "Multi-Modal Estimation and Communication of Latent Semantic Knowledge for Robust Execution of Robot Instructions"
-  publisher: "The International Journal of Robotics Research (IJRR)"
+  authors: "Jacob Arkin*, Daehyung Park*, Subhro Roy, Matthew R. Walter, Nicholas Roy, Thomas M. Howard, and Rohan Paul (*- authors contributed equally)"
+  type: "journal"
   year: 2020
-  url: https://journals.sagepub.com/eprint/PSW4Z5AXF4AYTSXRN7AI/full
-  open_url: https://www.ttic.edu/ripl/assets/publications/arkin20.pdf
+  venue: "IJRR"
+  publisher: "The International Journal of Robotics Research (IJRR)"
+  thumbnail: "/assets/research/2020_IJRR_opt.png"
+  size: [423, 207]
+  url: "https://journals.sagepub.com/eprint/PSW4Z5AXF4AYTSXRN7AI/full"
+  open_url: "https://www.ttic.edu/ripl/assets/publications/arkin20.pdf"
+  links:
+    PDF: "https://dspace.mit.edu/bitstream/handle/1721.1/130573/multimodal-estimation-ijrr-2020.pdf"
+    Video: "https://www.youtube.com/watch?v=BfCeYsTvaOw&feature=youtu.be"
+
+feeding:
+  title: "Active Robot-Assisted Feeding with a General-Purpose Mobile Manipulator: Design, Evaluation, and Lessons Learned"
+  authors: "Daehyung Park, Yuuna Hoshi, Harshal P. Mahajan, Ho Keun Kim, Zackory Erickson, Wendy A. Rogers, and Charles C. Kemp"
+  type: "journal"
+  year: 2019
+  venue: "RAS"
+  publisher: "Robotics and Autonomous Systems (RAS)"
+  thumbnail: "/assets/research/2019_RAS_Feeding.png"
+  size: [512, 340]
+  links:
+    Paper: "https://www.sciencedirect.com/science/article/abs/pii/S0921889018307061"
+    arXiv: "https://arxiv.org/abs/1904.03568"
+    Video: "https://www.youtube.com/watch?v=I5gqtk6Cln8"
+
+bedside:
+  title: "A System for Bedside Assistance that Integrates a Robotic Bed and a Mobile Manipulator"
+  authors: "Ariel Kapusta, Philip Grice, Henry Clever, Yash Chitalia, Daehyung Park, and Charles C. Kemp"
+  type: "journal"
+  year: 2019
+  venue: "PLoS ONE"
+  publisher: "PLoS ONE"
+  thumbnail: "/assets/research/2019_PLOSONE_Bed.png"
+  size: [768, 703]
+  links:
+    Paper: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0221854"
+    PDF: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6795421/pdf/pone.0221854.pdf"
+    Video: "https://ndownloader.figshare.com/files/18019598"
+
+lstm-vae:
+  title: "A Multimodal Anomaly Detector for Robot-Assisted Feeding Using an LSTM-based Variational Autoencoder"
+  authors: "Daehyung Park, Yuuna Hoshi, and Charles C. Kemp"
+  type: "journal"
+  year: 2018
+  venue: "RA-L"
+  publisher: "IEEE Robotics and Automation Letters (RA-L)"
+  thumbnail: "/assets/research/2018_RAL_LSTMVAE.png"
+  size: [300, 173]
+  links:
+    Paper: "http://ieeexplore.ieee.org/document/8279425/"
+    arXiv: "https://arxiv.org/abs/1711.00614"
+    Video: "https://youtu.be/ZMAGEQx5Uy8"
+
+multimodal-anomaly:
+  title: "Multimodal Anomaly Detection for Assistive Robots"
+  authors: "Daehyung Park, Hokeun Kim, and Charles C. Kemp"
+  type: "journal"
+  year: 2018
+  venue: "AURO"
+  publisher: "Autonomous Robots (AURO)"
+  thumbnail: "/assets/research/2018_AURO_AD.png"
+  size: [512, 460]
+  links:
+    Paper: "https://link.springer.com/article/10.1007/s10514-018-9733-6"
+
+hand-kinesthetic-teaching:
+  title: "Hand Kinesthetic Teaching for Human-in-the-Loop RFT"
+  authors: "Minseok Song, Geonwoo Kim, Yungeun Song, Jaewon Jeon, Daehyung Park"
+  type: "conference"
+  status: "under-review"
+  thumbnail: "/assets/research/2027_RSS_HandTeaching.gif"
+  video: "/assets/video/publications/2027_RSS_HandTeaching.mp4"
+  poster: "/assets/video/publications/2027_RSS_HandTeaching.webp"
+  size: [488, 284]
+
+flospo-vla:
+  title: "FloSPo-VLA: A Flow-Matching State-Space Policy for Multi-Granularity Vision-Language-Action Learning"
+  authors: "Sangyun Won, Jaehyeong Jang, Daehyung Park"
+  type: "conference"
+  status: "under-review"
+  thumbnail: "/assets/research/2027_ICRA_FloSPoVLA.gif"
+  video: "/assets/video/publications/2027_ICRA_FloSPoVLA.mp4"
+  poster: "/assets/video/publications/2027_ICRA_FloSPoVLA.webp"
+  size: [640, 360]
+
+smoothbt:
+  title: "SmoothBT: A Behavior Tree-Based Execution Framework for Smooth Transitions Between Heterogeneous Manipulation Behaviors"
+  authors: "Yeseung Kim, Jun Park, Daehyung Park"
+  type: "conference"
+  status: "under-review"
+  thumbnail: "/assets/research/2027_ICRA_SmoothBT.gif"
+  video: "/assets/video/publications/2027_ICRA_SmoothBT.mp4"
+  poster: "/assets/video/publications/2027_ICRA_SmoothBT.webp"
+  size: [640, 360]
+  links:
+    Video: "https://www.youtube.com/watch?v=lpEkldZqSck"
+
+portable-gaze:
+  title: "A Portable Data Collection System with Human Gaze toward Coarse-to-Fine Imitation Learning"
+  authors: "Joonwoo Hur, Linan Deng, Jiung Yang, Nayoung Oh, Kyunggeune Oh, Daehyung Park"
+  type: "conference"
+  year: 2026
+  venue: "RiTA"
+  publisher: "Conference on Robot Intelligence Technology and Applications (RiTA)"
+  thumbnail: "/assets/publications/portable-gaze.webp"
+  image: "/assets/research/2026_RiTA_PortableGaze.png"
+  size: [800, 548]
+  links:
+    arXiv: "https://arxiv.org/abs/2612.12717"
 
 sling:
   title: "Sling2Sim2Real: One-Shot Elastic System Identification for Non-Destructive Slingshot Policy Learning"
-  publisher: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  authors: "Wonjae Kang*, Geonwoo Kim*, Minseok Song, Daehyung Park (*- authors contributed equally)"
+  type: "conference"
   year: 2026
-  url: https://arxiv.org/abs/2607.23268
+  venue: "IROS"
+  publisher: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  thumbnail: "/assets/research/2026_IROS_Sling2Sim2Real.gif"
+  video: "/assets/video/publications/2026_IROS_Sling2Sim2Real.mp4"
+  poster: "/assets/video/publications/2026_IROS_Sling2Sim2Real.webp"
+  size: [800, 450]
+  url: "https://arxiv.org/abs/2607.23268"
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/11776593"
+    Video: "https://youtu.be/UWZQcdkj4E0?si=rE2UxDiWdHdEx39I"
+
+dynamic-hoi:
+  title: "Dynamic Full-body Motion Agent with Object Interaction via Blending Pre-trained Modular Controllers"
+  authors: "Sanghyeok Nam*, Byoungjun Kim*, Daehyung Park, Tae-Kyun Kim (*- authors contributed equally)"
+  type: "conference"
+  year: 2026
+  venue: "CVPR"
+  publisher: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  track: "(Findings Track)"
+  thumbnail: "/assets/research/2026_CVPR_DynamicHOI.jpg"
+  size: [1038, 940]
+  links:
+    Paper: "https://openreview.net/forum?id=sTqq8a2lhN"
+    arXiv: "https://arxiv.org/abs/2605.11369"
+    Code: "https://github.com/nam-sanghyeok/dynamic-hoi"
 
 parco:
   title: "ParCo-SDF: Learning Prior-Free Partial-to-Complete Signed Distance Fields of Deformable Objects"
-  publisher: "International Conference on Ubiquitous Robots (UR)"
+  authors: "Deokmin Hwang, Minseok Song, Daehyung Park"
+  anchor: "parco-sdf"
+  type: "conference"
   year: 2026
-  url: https://arxiv.org/abs/2605.29417
+  venue: "UR"
+  publisher: "International Conference on Ubiquitous Robots (UR)"
+  thumbnail: "/assets/publications/parco.webp"
+  image: "/assets/research/2026_UR_ParCo_SDF.png"
+  size: [1275, 888]
+  url: "https://arxiv.org/abs/2605.29417"
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/11626678"
+
+surenav:
+  title: "SuReNav: Superpixel Graph-based Constraint Relaxation for Navigation in Over-constrained Environments"
+  authors: "Keonyoung Koh, Moonkyeong Jung, Samuel Seungsup Lee, Daehyung Park"
+  type: "conference"
+  year: 2026
+  venue: "ICRA"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  thumbnail: "/assets/research/2026_ICRA_SuReNav.gif"
+  video: "/assets/video/publications/2026_ICRA_SuReNav.mp4"
+  poster: "/assets/video/publications/2026_ICRA_SuReNav.webp"
+  size: [320, 176]
+  url: "https://www.arxiv.org/abs/2602.06807"
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/11697269"
+    Project: "https://sure-nav.github.io/"
+    Code: "https://github.com/rirolab/SuReNav"
+
+dispo:
+  title: "DiSPo: Diffusion-SSM based Policy Learning for Coarse-to-Fine Action Discretization"
+  authors: "Nayoung Oh, Jaehyung Jang, Moonkyeong Jung, Daehyung Park"
+  type: "conference"
+  year: 2026
+  venue: "ICRA"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  thumbnail: "/assets/research/2025_CoRL_DisPo.gif"
+  video: "/assets/video/dispo.mp4"
+  poster: "/assets/video/dispo.webp"
+  size: [426, 240]
+  url: "https://arxiv.org/abs/2409.14719"
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/11697347"
+    Project: "https://robo-dispo.github.io/"
+
+visuo-tactile:
+  title: "A Visuo-Tactile Data Collection System with Haptic Feedback for Coarse-to-Fine Imitation Learning"
+  authors: "Yeseung Kim*, Nayoung Oh*, Jun Park*, Teetat Thamronglak*, Daehyung Park (*- authors contributed equally)"
+  type: "conference"
+  year: 2025
+  venue: "RiTA"
+  publisher: "Conference on Robot Intelligence Technology and Applications (RiTA)"
+  thumbnail: "/assets/publications/visuo-tactile.webp"
+  image: "/assets/research/2026_RiTA_Gripper.png"
+  size: [2425, 1352]
+  links:
+    Paper: "https://www.springerprofessional.de/en/robot-intelligence-technology-and-applications-10"
+    arXiv: "https://arxiv.org/abs/2605.08757"
 
 inr:
   title: "Implicit Neural-Representation Learning for Elastic Deformable-Object Manipulation"
-  publisher: "Robotics: Science and Systems (RSS)"
+  authors: "Minseok Song, JeongHo Ha, Bonggyeong Park, Daehyung Park"
+  type: "conference"
   year: 2025
-  url: https://arxiv.org/abs/2505.00500
+  venue: "RSS"
+  publisher: "Robotics: Science and Systems (RSS)"
+  thumbnail: "/assets/research/2025_RSS_INR_DOM.gif"
+  video: "/assets/video/inr-dom.mp4"
+  poster: "/assets/video/inr-dom.webp"
+  size: [320, 180]
+  url: "https://arxiv.org/abs/2505.00500"
+  links:
+    Paper: "https://roboticsproceedings.org/rss21/p035.html"
+    Project: "https://inr-dom.github.io"
+
+relaxation:
+  title: "Reactive Constraint Relaxation for Urban Environment Navigation"
+  authors: "Jinwoo Kim*, Keonyoung Koh*, Samuel Seungsup Lee, Yohan Park, Daehyung Park (*- authors contributed equally)"
+  type: "conference"
+  year: 2024
+  venue: "RiTA"
+  publisher: "Conference on Robot Intelligence Technology and Applications (RiTA)"
+  award: "Best Student Paper Award"
+  thumbnail: "/assets/research/2024_RiTA_relaxation.gif"
+  video: "/assets/video/publications/2024_RiTA_relaxation.mp4"
+  poster: "/assets/video/publications/2024_RiTA_relaxation.webp"
+  size: [1920, 1080]
+  links:
+    Paper: "https://link.springer.com/chapter/10.1007/978-3-031-92011-0_18"
+    Video: "https://www.youtube.com/watch?v=Gpro85V-zBk"
+
+rewiring:
+  title: "Graph-based 3D Collision-distance Estimation Network with Probabilistic Graph Rewiring"
+  authors: "Minjae Song, Yeseung Kim, Minjun Kim, Daehyung Park"
+  type: "conference"
+  year: 2024
+  venue: "ICRA"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  thumbnail: "/assets/research/2024_ICRA_gdnr.gif"
+  video: "/assets/video/publications/2024_ICRA_gdnr.mp4"
+  poster: "/assets/video/publications/2024_ICRA_gdnr.webp"
+  size: [600, 338]
+  url: "https://arxiv.org/abs/2310.04044"
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/10611465"
+    Video: "https://www.youtube.com/watch?v=TGKSoxB-WvI"
+
+lingo:
+  title: "LINGO-Space: Language-Conditioned Incremental Grounding for Space"
+  authors: "Dohyun Kim, Nayoung Oh, Deokmin Hwang, Daehyung Park"
+  type: "conference"
+  year: 2024
+  venue: "AAAI"
+  publisher: "Association for the Advancement of Artificial Intelligence (AAAI)"
+  thumbnail: "/assets/research/2024_LINGO-Space_demo.gif"
+  video: "/assets/video/publications/2024_LINGO-Space_demo.mp4"
+  poster: "/assets/video/publications/2024_LINGO-Space_demo.webp"
+  size: [600, 300]
+  url: "https://arxiv.org/abs/2402.01183"
+  links:
+    Paper: "https://dl.acm.org/doi/10.1609/aaai.v38i9.28898"
+    Project: "https://lingo-space.github.io"
+    Code: "https://github.com/rirolab/LINGO-Space"
+
+sggnet:
+  title: "SGGNet2: Speech-Scene Graph Grounding Network for Speech-guided Navigation"
+  authors: "Dohyun Kim*, Yeseung Kim*, Jaehwi Jang*, Minjae Song*, Woojin Choi, Daehyung Park (*- authors contributed equally)"
+  anchor: "sggnet2"
+  type: "conference"
+  year: 2023
+  venue: "RO-MAN"
+  publisher: "IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)"
+  thumbnail: "/assets/research/2023_roman_demo.gif"
+  video: "/assets/video/publications/2023_roman_demo.mp4"
+  poster: "/assets/video/publications/2023_roman_demo.webp"
+  size: [600, 337]
+  url: "https://arxiv.org/abs/2307.07468"
+  links:
+    Paper: "https://ieeexplore.ieee.org/abstract/document/10309475"
+
+reachability:
+  title: "A Reachability Tree-Based Algorithm for Robot Task and Motion Planning"
+  authors: "Kanghyun Kim, Daehyung Park, Min Jun Kim"
+  type: "conference"
+  year: 2023
+  venue: "ICRA"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  thumbnail: "/assets/research/2023_ICRA_MMMP.JPG"
+  size: [1014, 422]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/10160294"
+    arXiv: "https://arxiv.org/abs/2303.03825"
+
+rlitg:
+  title: "Learning-Based Initialization of Trajectory Optimization for Path-Following Problems of Redundant Manipulators"
+  authors: "Minsung Yoon, Mincheul Kang, Daehyung Park, and Sung-Eui Yoon"
+  type: "conference"
+  year: 2023
+  venue: "ICRA"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  award: "Outstanding Planning Paper Award"
+  thumbnail: "/assets/research/2023_ICRA_RLITG.png"
+  size: [512, 413]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/10161426"
+    Project: "http://sgvr.kaist.ac.kr/~msyoon/papers/ICRA23_RLITG/"
+
+scene-navigation:
+  title: "Natural Language-Guided Navigation using Scene Graph"
+  authors: "Dohyun Kim*, Jinwoo Kim*, Minwoo Cho, Daehyung Park (*- authors contributed equally)"
+  type: "conference"
+  year: 2022
+  venue: "RiTA"
+  publisher: "Conference on Robot Intelligence Technology and Applications (RiTA)"
+  award: "Best Student Paper Award"
+  thumbnail: "/assets/research/2022_RiTA_Navigation.gif"
+  video: "/assets/video/publications/2022_RiTA_Navigation.mp4"
+  poster: "/assets/video/publications/2022_RiTA_Navigation.webp"
+  size: [320, 179]
+  links:
+    Paper: "https://link.springer.com/chapter/10.1007/978-3-031-26889-2_14"
+
+confidence:
+  title: "Confidence-based Robot Navigation under Sensor Occlusion with Deep Reinforcement Learning"
+  authors: "Hyeongyeol Ryu, Minsung Yoon, Daehyung Park, Sung-eui Yoon"
+  type: "conference"
+  year: 2022
+  venue: "ICRA"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  award: "Outstanding Navigation Award Finalist"
+  thumbnail: "/assets/research/2022_ICRA_conf.png"
+  size: [1174, 718]
+  url: "https://ieeexplore.ieee.org/document/9812090"
+  open_url: "https://sgvr.kaist.ac.kr/~msyoon/papers/CBN-DRL/paper.pdf"
+  links:
+    Video: "https://www.youtube.com/watch?v=3Hog96Tk2fo"
+
+tamp:
+  title: "Reactive Task and Motion Planning under Temporal Logic Specifications"
+  authors: "Shen Li*, Daehyung Park*, Yoonchang Sung*, Julie Shah, Nicholas Roy (*- authors contributed equally)"
+  type: "conference"
+  year: 2021
+  venue: "ICRA"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  thumbnail: "/assets/research/2021_RAL_LTL_BT.gif"
+  video: "/assets/video/publications/2021_RAL_LTL_BT.mp4"
+  poster: "/assets/video/publications/2021_RAL_LTL_BT.webp"
+  size: [300, 169]
+  url: "https://ieeexplore.ieee.org/abstract/document/9561807"
+  open_url: "https://arxiv.org/abs/2103.14464"
+  links:
+    Video: "https://www.youtube.com/watch?v=lPpMVfBzZH0&t=4s"
+
+cbn:
+  title: "Inferring Task Goals and Constraints using Bayesian Nonparametric Inverse Reinforcement Learning"
+  authors: "Daehyung Park, Michael Noseworthy, Rohan Paul, Subhro Roy, and Nicholas Roy"
+  type: "conference"
+  year: 2019
+  venue: "CoRL"
+  publisher: "Conference on Robot Learning (CoRL)"
+  note: "(Oral presentation, 5% oral acceptance rate)"
+  thumbnail: "/assets/research/2019_CoRL_CBN_IRL_opt.png"
+  size: [500, 281]
+  url: "https://proceedings.mlr.press/v100/park20a.html"
+  links:
+    PDF: "http://groups.csail.mit.edu/rrg/papers/daehyung_corl_19.pdf"
+    Video: "https://www.youtube.com/watch?v=SeekC-147SI"
+
+tvae:
+  title: "Task-Conditioned Variational Autoencoders for Learning Movement Primitives"
+  authors: "Michael Noseworthy, Rohan Paul, Subhro Roy, Daehyung Park, and Nicholas Roy"
+  type: "conference"
+  year: 2019
+  venue: "CoRL"
+  publisher: "Conference on Robot Learning (CoRL)"
+  thumbnail: "/assets/research/2019_CoRL_TVAE.png"
+  size: [865, 558]
+  links:
+    Paper: "https://proceedings.mlr.press/v100/noseworthy20a.html"
+    PDF: "https://groups.csail.mit.edu/rrg/papers/noseworthy_corl_19.pdf"
+
+references:
+  title: "Leveraging Past References for Robust Language Grounding"
+  authors: "Subhro Roy*, Michael Noseworthy*, Rohan Paul, Daehyung Park and Nicholas Roy (*- authors contributed equally)"
+  type: "conference"
+  year: 2019
+  venue: "CoNLL"
+  publisher: "Conference on Computational Natural Language Learning (CoNLL)"
+  thumbnail: "/assets/research/2019_CoNLL_REF.png"
+  size: [512, 340]
+  links:
+    Paper: "https://www.aclweb.org/anthology/K19-1040/"
+    PDF: "https://aclanthology.org/K19-1040.pdf"
+  bibtex: |-
+    @inproceedings{roy-etal-2019-leveraging,
+        title = "Leveraging Past References for Robust Language Grounding",
+        author = "Roy, Subhro  and
+          Noseworthy, Michael  and
+          Paul, Rohan  and
+          Park, Daehyung  and
+          Roy, Nicholas",
+        editor = "Bansal, Mohit  and
+          Villavicencio, Aline",
+        booktitle = "Proceedings of the 23rd Conference on Computational Natural Language Learning ({C}o{NLL})",
+        month = nov,
+        year = "2019",
+        address = "Hong Kong, China",
+        publisher = "Association for Computational Linguistics",
+        url = "https://aclanthology.org/K19-1040/",
+        doi = "10.18653/v1/K19-1040",
+        pages = "430--440"
+    }
+
+grounding-plans:
+  title: "Grounding Robot Plans from Natural Language Instructions with Incomplete World Knowledge"
+  authors: "Daniel Nyga, Subhro Roy, Rohan Paul, Daehyung Park, Mihai Pomarlan, Michael Beetz, and Nicholas Roy"
+  type: "conference"
+  year: 2018
+  venue: "CoRL"
+  publisher: "Conference on Robot Learning (CoRL)"
+  thumbnail: "/assets/research/2018_CORL_opt.png"
+  size: [396, 274]
+  links:
+    Paper: "http://proceedings.mlr.press/v87/nyga18a"
+    PDF: "https://groups.csail.mit.edu/rrg/papers/NygaCORL2018.pdf"
+    Video: "https://www.youtube.com/watch?v=uWv-l7XMoB8"
+
+communication:
+  title: "Real-Time Human-Robot Communication for Manipulation Tasks in Partially Observed Environments"
+  authors: "Jacob Arkin, Rohan Paul, Daehyung Park, Subhro Roy, Nicholas Roy and Thomas M. Howard"
+  type: "conference"
+  year: 2018
+  venue: "ISER"
+  publisher: "International Symposium on Experimental Robotics (ISER)"
+  thumbnail: "/assets/research/2018_ISER_HRC.jpeg"
+  size: [1280, 720]
+  links:
+    Paper: "https://link.springer.com/chapter/10.1007/978-3-030-33950-0_39"
+    Video: "https://youtu.be/JTVJkJavU6g"
+
+pose-estimation:
+  title: "3D Human Pose Estimation on a Configurable Bed from a Pressure Image"
+  authors: "Henry M. Clever, Ariel Kapusta, Daehyung Park, Zackory Erickson, Yash Chitalia, and Charles C. Kemp"
+  type: "conference"
+  year: 2018
+  venue: "IROS"
+  publisher: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  thumbnail: "/assets/publications/pose-estimation.webp"
+  image: "/assets/research/2018_IROS_BED.png"
+  size: [1628, 975]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/8593545"
+    arXiv: "https://arxiv.org/abs/1804.07873"
+
+anomaly-classification:
+  title: "A Multimodal Execution Monitor with Anomaly Classification for Robot-Assisted Feeding"
+  authors: "Daehyung Park, Hokeun Kim, Yuuna Hoshi, Zackory Erickson, Ariel Kapusta, and Charles C. Kemp"
+  type: "conference"
+  year: 2017
+  venue: "IROS"
+  publisher: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  thumbnail: "/assets/research/2017_IROS_AC.jpg"
+  size: [300, 200]
+  links:
+    Paper: "https://ieeexplore.ieee.org/abstract/document/8206437"
+    PDF: "https://sites.gatech.edu/hrl/wp-content/uploads/sites/231/2017/09/IROS17_anomaly_classification.pdf"
+    Video: "https://youtu.be/KQlVSz3URnA"
+
+execution-monitoring:
+  title: "Multimodal Execution Monitoring for Anomaly Detection During Robot Manipulation"
+  authors: "Daehyung Park, Zackory Erickson, Tapomayukh Bhattacharjee, and Charles C. Kemp"
+  type: "conference"
+  year: 2016
+  venue: "ICRA"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  thumbnail: "/assets/research/2016_ICRA_AD.png"
+  size: [150, 128]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/7487160"
+    PDF: "https://repository.gatech.edu/server/api/core/bitstreams/815fb414-6f8a-4218-99fd-411af2be5bce/content"
+    Video: "https://youtu.be/gLcPZQnDmkk"
+
+haptic-mapping:
+  title: "Combining Tactile Sensing and Vision for Rapid Haptic Mapping"
+  authors: "Tapomayukh Bhattacharjee, Ashwin A Shenoi, Daehyung Park, James M. Rehg, and Charles C. Kemp"
+  type: "conference"
+  year: 2015
+  venue: "IROS"
+  publisher: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  thumbnail: "/assets/publications/haptic-mapping.webp"
+  image: "/assets/research/2015_IROS_CRF.png"
+  size: [960, 720]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/7353522"
+    PDF: "https://sites.gatech.edu/hrl/wp-content/uploads/sites/231/2016/05/iros2015mapping.pdf"
+    Video: "https://www.youtube.com/watch?v=FTk8ewAP8yY"
+
+task-centric:
+  title: "Task-Centric Selection of Robot and Environment Initial Configurations to Perform Assistive Tasks"
+  authors: "Ariel Kapusta, Daehyung Park, and Charles C. Kemp"
+  type: "conference"
+  year: 2015
+  venue: "IROS"
+  publisher: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  thumbnail: "/assets/research/2015_IROS_TOC.png"
+  size: [150, 150]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/7353563"
+    PDF: "https://pidipidi.github.io/pdf/iros_2015_baseselection.pdf"
+
+interleaving:
+  title: "Interleaving Planning and Control for Efficient Haptically-guided Reaching in Unknown Environments"
+  authors: "Daehyung Park, Ariel Kapusta, Jeffrey Hawke, and Charles C. Kemp"
+  type: "conference"
+  year: 2014
+  venue: "Humanoids"
+  publisher: "IEEE-RAS International Conference on Humanoid Robots (Humanoids)"
+  thumbnail: "/assets/research/2014_Humanoids_IPC.png"
+  size: [150, 150]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/7041456"
+    Video: "https://youtu.be/WHHv3womkYs"
+
+reaching:
+  title: "Learning to Reach into the Unknown: Selecting Initial Conditions When Reaching in Clutter"
+  authors: "Daehyung Park, Ariel Kapusta, Youkeun Kim, James M. Rehg, and Charles C. Kemp"
+  type: "conference"
+  year: 2014
+  venue: "IROS"
+  publisher: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  thumbnail: "/assets/research/2014_IROS_lic.png"
+  size: [346, 387]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/6942625"
+    Video: "https://youtu.be/Gjy-MDEbZUU"
+
+biological-dmp:
+  title: "Biologically-inspired dynamical systems for movement generation: Automatic real-time goal adaptation and obstacle avoidance"
+  authors: "Heiko Hoffmann, Peter Pastor, Daehyung Park, and Stefan Schaal"
+  type: "conference"
+  year: 2009
+  venue: "ICRA"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  thumbnail: "/assets/publications/biological-dmp.webp"
+  image: "/assets/research/2009_ICRA_DMP.png"
+  size: [877, 463]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/5152423"
+    PDF: "https://www.heikohoffmann.de/documents/dmp_gen_obstavoid.pdf"
+
+movement-dmp:
+  title: "Movement reproduction and obstacle avoidance with dynamic movement primitives and potential fields"
+  authors: "Daehyung Park, Heiko Hoffmann, Peter Pastor, and Stefan Schaal"
+  type: "conference"
+  year: 2008
+  venue: "Humanoids"
+  publisher: "IEEE-RAS International Conference on Humanoid Robots (Humanoids)"
+  thumbnail: "/assets/publications/movement-dmp.webp"
+  image: "/assets/research/2008_Humanoids_DMP.png"
+  size: [1637, 839]
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/4755937"

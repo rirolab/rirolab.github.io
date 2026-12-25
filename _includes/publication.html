@@ -1,0 +1,56 @@
+{% assign kind = paper.type %}
+{% assign label = kind | capitalize %}
+{% if paper.status == "under-review" %}
+  {% assign kind = "preprint" %}
+  {% assign label = "Under Review" %}
+{% elsif paper.status == "preprint" %}
+  {% assign kind = "preprint" %}
+  {% assign label = "Preprint" %}
+{% endif %}
+{% assign venue = paper.venue | default: paper.publisher %}
+<article class="pub-record" id="{{ paper.anchor | default: id }}" data-year="{{ paper.year }}" data-type="{{ kind }}" data-venue="{{ venue | escape }}" data-full="{{ paper.publisher | escape }}">
+  {% if paper.thumbnail or paper.video %}
+    <div class="pub-visual">
+      <a href="{{ paper.video | default: paper.image | default: paper.thumbnail | relative_url }}" aria-label="Enlarge media for {{ paper.title | escape }}">
+        {% if paper.video %}
+          <video muted playsinline loop preload="none" src="{{ paper.video | relative_url }}"{% if paper.poster %} poster="{{ paper.poster | relative_url }}"{% endif %}{% if paper.size %} width="{{ paper.size[0] }}" height="{{ paper.size[1] }}"{% endif %}></video>
+        {% else %}
+          <img src="{{ paper.thumbnail | relative_url }}" alt="" loading="lazy" decoding="async"{% if paper.size %} width="{{ paper.size[0] }}" height="{{ paper.size[1] }}"{% endif %}>
+        {% endif %}
+        <span aria-hidden="true">⤢</span>
+      </a>
+      {% if paper.video %}<button type="button" hidden aria-label="Play preview">▶</button>{% endif %}
+    </div>
+  {% endif %}
+  <div class="pub-info">
+    <div class="pub-badges">
+      <span class="pub-kind" title="{{ paper.publisher | escape }}">{{ label }}{% if venue %} · {{ venue | escape }}{% endif %}{% if paper.year %} {{ paper.year }}{% endif %}{% if paper.status == "accepted" %} · Accepted{% endif %}</span>
+      {% if paper.track %}<span>{{ paper.track | escape }}</span>{% endif %}
+      {% if paper.award %}<span class="pub-award">{{ paper.award | escape }}</span>{% endif %}
+      {% if paper.note %}<span>{{ paper.note | escape }}</span>{% endif %}
+    </div>
+    <h3>{{ paper.title | escape }}</h3>
+    <p class="pub-authors">{{ paper.authors | escape }}</p>
+    <div class="pub-links">
+      {% assign labels = "Paper,arXiv,PDF,Project,Code,Video" | split: "," %}
+      {% for resource in labels %}
+        {% if resource == "Code" and paper.links.Project and paper.links.Project != empty %}{% continue %}{% endif %}
+        {% assign href = paper.links[resource] %}
+        {% if resource == "Paper" %}
+          {% unless paper.url contains "arxiv.org/" %}{% assign href = href | default: paper.url %}{% endunless %}
+          {% if href == nil and paper.doi %}{% assign href = paper.doi | prepend: "https://doi.org/" %}{% endif %}
+        {% elsif resource == "arXiv" %}
+          {% if paper.url contains "arxiv.org/" %}{% assign href = paper.url %}{% elsif paper.open_url contains "arxiv.org/" %}{% assign href = href | default: paper.open_url %}{% endif %}
+        {% elsif resource == "PDF" and paper.open_url contains ".pdf" %}
+          {% assign href = href | default: paper.open_url %}
+        {% endif %}
+        {% if href and href != empty %}<a href="{{ href | escape }}" target="_blank" rel="noopener">{% if resource == "arXiv" or resource == "PDF" %}e-Print{% else %}{{ resource }}{% endif %}</a>{% endif %}
+      {% endfor %}
+      {% if paper.links.alternate and paper.links.alternate != empty %}<a href="{{ paper.links.alternate | escape }}" target="_blank" rel="noopener">Paper <small>({{ paper.links.source | escape }})</small></a>{% endif %}
+      {% if paper.bibtex %}
+        <button type="button" hidden>BibTeX</button>
+        <pre hidden>{{ paper.bibtex | escape }}</pre>
+      {% endif %}
+    </div>
+  </div>
+</article>
