@@ -1,0 +1,7 @@
+<a class="video-preview" href="https://www.youtube.com/watch?v={{ include.id }}"
+   data-embed="https://www.youtube.com/embed/{{ include.id }}{{ include.query }}"
+   aria-label="Play {{ include.title | escape }}">
+  <img src="https://i.ytimg.com/vi/{{ include.id }}/hqdefault.jpg" alt=""
+       width="480" height="360" loading="lazy" decoding="async">
+  <span aria-hidden="true"></span>
+</a>

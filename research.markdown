@@ -35,7 +35,7 @@ main_nav: true
 <div class="research">
 
     <!---------------- Topic --------------------->
-    <div class="research-section">Generalist Robots in the Wild: Foundation Models for Real-World Tasks</div>
+    <div class="research-section" id="foundation-models">Generalist Robots in the Wild: Foundation Models for Real-World Tasks</div>
     <div class="boundary-line"></div>
 
     <div class="research-container">
@@ -64,7 +64,7 @@ main_nav: true
     <br>
 
     <!---------------- Topic --------------------->
-    <div class="research-section">Interactive Learning Toward In-hand Manipulation of Deformable Objects</div>
+    <div class="research-section" id="deformable-object-manipulation">Interactive Learning Toward In-hand Manipulation of Deformable Objects</div>
     <div class="boundary-line"></div>
 
     <div class="research-container">

@@ -192,7 +192,7 @@ pre code.hljs {
     	font-size: 1.25em;
     }
   }
-  nav {
+  nav, .navbar {
     float: none;
     padding: 0.35em 0;
     @include media ($tablet) {
@@ -202,11 +202,18 @@ pre code.hljs {
   }
 
   .navigation-menu-button {
-    // 1) 기본(default): 숨김 → 데스크탑에서 보이지 않음
+    padding: 0;
+    min-width: 44px;
+    justify-content: center;
+    font-size: 1em;
+    background: transparent;
+    color: #175d8b;
+    border: none;
+    &:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
     display: none !important;
   }
 
-  ul.navigation-menu {
+  .navigation-menu {
     // 1) 기본(default)
     clear: both;
     display: block;
@@ -241,7 +248,7 @@ pre code.hljs {
       }
     }
 
-    ul.navigation-menu {
+    .navigation-menu {
       display: none;
       max-height: calc(100vh - 4em);
       max-height: calc(100dvh - 4em);
@@ -305,31 +312,34 @@ pre code.hljs {
       .navbar-nav {
 	  li {
 	      a {
-		  color: #70aad0 !important;
+		  color: #175d8b !important;
 		  &:hover {
-		      color: #4680a6 !important;
+		      color: #103f61 !important;
 		      border-bottom: 2px solid #4680a6 !important;
 		  }
 		  &:focus {
-		      color: #4680a6 !important;
+		      color: #103f61 !important;
 		      border-bottom: 2px solid #4680a6 !important;
 		  }
 	      }
 	  }
 	  .active {
 	      a {
-		  color: #4680a6 !important;
+		  color: #103f61 !important;
 		  border-bottom: 2px solid #4680a6 !important;
 	      }
 	  }
 	  .dropdown-menu {
+              li > a:hover, li > a:focus {
+                  background: #eaf3fa;
+              }
               // 말풍선 효과 제거
               box-shadow: none !important;
               border-radius: 0 !important;
               border-top: 4px solid $highlight-color !important;
               li {
 		  a {
-		      color: #70aad0 !important;
+		      color: #175d8b !important;
 		      text-shadow: none !important;
 		  }
 	      }
@@ -749,6 +759,7 @@ pre code.hljs {
     }
     .research{
         .research-section{
+            scroll-margin-top: 82px; // Fixed navigation plus spacing
             font-size: 1.5em;
 	    font-weight: bold;
             font-family: "Roboto Slab", "Helvetica Neue", "Helvetica", "Arial", sans-serif;            

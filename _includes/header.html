@@ -1,9 +1,5 @@
-<body>
 <div class="navigation" role="banner">
     <div class="navigation-wrapper">
-        <!-- <nav class="navigation-menu-button" id="navbar" > -->
-        <!-- <nav class="navbar navbar-expand-sm "> -->
-        <!-- <nav role="navigation"> -->
         <a href="{{ site.baseurl }}/" class="logo">
             {% if site.logo %}
             <img src="{{ site.logo | prepend: site.baseurl }}" alt="{{ site.title }}">
@@ -12,25 +8,49 @@
             {% endif %}
         </a>
         
-        <nav class="navbar" role="navigation">
-            <a href="javascript:void(0)" class="navigation-menu-button" id="js-mobile-menu">
-                <i class="fa fa-bars"></i>
-            </a>
-            <nav role="navigation">
-                <ul id="js-navigation-menu" class="navigation-menu show">
-		    <!--{% include nav_links.html %}-->
-	            {% include nav_bar_links.html %}
-                </ul>
+        <div class="navbar">
+            <button type="button" class="navigation-menu-button" id="js-mobile-menu"
+                    aria-label="Navigation menu" aria-controls="js-navigation-menu" aria-expanded="false">
+                <i class="fa fa-bars" aria-hidden="true"></i>
+            </button>
+            <nav aria-label="Main">
+                <div id="js-navigation-menu" class="navigation-menu">
+                    {% include nav_bar_links.html %}
+                </div>
             </nav>
-
-            
-            
-        </nav>
+        </div>
     </div>
 </div>
 <script src="//netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
 <script>
-  $('#js-navigation-menu').on('shown.bs.dropdown', '.dropdown', function () {
+  const mobileMenu = document.getElementById('js-mobile-menu');
+  const navigation = document.getElementById('js-navigation-menu');
+  function setMenuOpen(open) {
+    mobileMenu.setAttribute('aria-expanded', String(open));
+    navigation.classList.toggle('show', open);
+  }
+  mobileMenu.addEventListener('click', () => setMenuOpen(!navigation.classList.contains('show')));
+  // Handle Escape before Bootstrap can reopen a closed dropdown.
+  navigation.addEventListener('keydown', event => {
+    if (event.key === ' ' && event.target.matches('.dropdown-toggle')) {
+      event.preventDefault();
+      event.target.click();
+    }
+    if (event.key !== 'Escape') return;
+    event.stopPropagation();
+    const openToggle = navigation.querySelector('.open .dropdown-toggle');
+    if (openToggle) {
+      openToggle.click();
+      openToggle.focus();
+    } else if (navigation.classList.contains('show')) {
+      setMenuOpen(false);
+      mobileMenu.focus();
+    }
+  });
+  $('#js-navigation-menu').on('hidden.bs.dropdown', '.dropdown', function () {
+    this.querySelector('.dropdown-toggle').setAttribute('aria-expanded', 'false');
+  }).on('shown.bs.dropdown', '.dropdown', function () {
+    this.querySelector('.dropdown-toggle').setAttribute('aria-expanded', 'true');
     if (!$('#js-mobile-menu').is(':visible')) return;
 
     // On short screens, reveal the newly opened links within the fixed header.
@@ -39,4 +59,3 @@
     if (overflow > 0) menu.scrollTop += overflow;
   });
 </script>
-</body>

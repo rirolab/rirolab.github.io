@@ -230,6 +230,23 @@ If you want to change the style of the table, please look at the table tags in _
             </a>
         </div>
 
+        <!--Yechan Lee-->
+        <div class="img-column">
+            <img src="/assets/people/noname.jpg" alg="Comming Soon" >
+        </div>
+        <div class="exp-column">
+            <b>Coming Soon</b><br>
+            School of Computing, 2027<br>
+	    <i class="fa-solid fa-microscope"></i>
+            Deformable Object Manipulation<br>
+            <!-- <a href="mailto:woosong [at] kaist.ac.kr">
+            <i class="far fa-envelope"></i>
+            <span class="username"> [at] kaist.ac.kr</span>
+            </a> -->
+            <br>
+        </div>
+
+
         <div class="boundary-line"></div>
     </div>
     <br>

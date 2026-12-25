@@ -13,10 +13,10 @@ pagination:
            poster="/assets/video/riro-hero-v2.webp" data-src="/assets/video/riro-hero-v2.mp4"></video>
   </div>
   <div class="hero-slide" aria-hidden="true">
-    <img src="/assets/lab_cover_img2.png" alt="Humanoid and mobile robots performing tasks in the lab">
+    <img src="/assets/lab_cover_img2.webp" alt="Humanoid and mobile robots performing tasks in the lab">
   </div>
   <div class="hero-slide hero-team" aria-hidden="true">
-    <img src="/assets/group_202612.jpg" alt="RIRO Lab members together in December 2026">
+    <img src="/assets/group_202612.webp" alt="RIRO Lab members together in December 2026">
   </div>
   <div class="hero-slide" aria-hidden="true">
     <img src="/assets/lab_cover_img.jpg" alt="Researchers demonstrating object manipulation with robotic arms and a VR headset">
@@ -180,57 +180,131 @@ pagination:
   </div>
 </section>
 
-<div class=wrapper>
-  <h1>Featured Research Videos</h1>
-  <div class="video-multi-container">
-    <div class="responsive-iframe">
-      <iframe src="https://www.youtube.com/embed/Kr7TERGF6ng"
-              title="YouTube video player1" frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write;
-                     encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen align="middle" seamless></iframe>
-    </div>
-    <div class="responsive-iframe">
-      <iframe src="https://www.youtube.com/embed/W6SBmYVKNuE"
-              title="YouTube video player2" frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write;
-                     encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen align="middle" seamless></iframe>
-    </div>
-    <div class="responsive-iframe">
-      <iframe src="https://www.youtube.com/embed/ilktx9doxWw" title="YouTube video player3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen align="middle" seamless></iframe>
-    </div>
-  </div>    
-</div>    
+<section class="wrapper lab-areas" aria-labelledby="lab-areas-title">
+  <h2 id="lab-areas-title">Research Areas</h2>
+  <div class="lab-areas-grid">
+    <article>
+      <img src="{{ '/assets/research/riro-vla.webp' | relative_url }}" loading="lazy"
+           alt="Humanoid robot manipulating objects on a tabletop at RIRO Lab">
+      <h3>Robot Foundation Models</h3>
+      <p>Developing generalist robot policies through vision-language-action models, world models, and imitation learning.</p>
+      <a href="{{ '/research/topics' | relative_url }}#foundation-models" aria-label="Learn more about Robot Foundation Models">Learn more <span aria-hidden="true">→</span></a>
+    </article>
+    <article>
+      <img src="{{ '/assets/equipment/humanoid_room.jpg' | relative_url }}" loading="lazy"
+           style="object-position: center bottom" alt="Humanoid robot standing in the RIRO Lab robotics room">
+      <h3>Humanoid Robotics</h3>
+      <p>Enabling humanoid robots to navigate, manipulate objects, and interact with complex real-world environments.</p>
+      <a href="{{ '/research/topics' | relative_url }}#foundation-models" aria-label="Learn more about Humanoid Robotics">Learn more <span aria-hidden="true">→</span></a>
+    </article>
+    <article>
+      <img src="{{ '/assets/research/riro-inr-dom.webp' | relative_url }}" loading="lazy"
+           alt="Robot gripper stretching an elastic band around two pegs in the INR-DOM experiment">
+      <h3>Deformable Object Manipulation</h3>
+      <p>Learning to perceive, model, and manipulate deformable objects through physical interaction.</p>
+      <a href="{{ '/research/topics' | relative_url }}#deformable-object-manipulation" aria-label="Learn more about Deformable Object Manipulation">Learn more <span aria-hidden="true">→</span></a>
+    </article>
+  </div>
+</section>
 
-<div class=wrapper>
-  <h1>Talks and Media Highlights</h1>
-  <div class="video-multi-container">
-    <div class="responsive-iframe">
-      <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" target="_blank">
-        <img style="width: 100%; border: 1px solid #ddd; box-sizing: border-box;"
-             src="/assets/research/2026_PhyRC_Challenge.gif">
+<section class="wrapper lab-featured" aria-labelledby="featured-title">
+  <h2 id="featured-title">Featured Research</h2>
+  <div class="lab-media">
+    <article>
+      {% include home_video.html id="Kr7TERGF6ng" title="INR-DOM" %}
+      <h3><a href="https://inr-dom.github.io/">INR-DOM <span aria-hidden="true">↗</span></a></h3>
+      <p>Learning to manipulate elastic objects with implicit neural representations.</p>
+    </article>
+    <article>
+      {% include home_video.html id="W6SBmYVKNuE" title="SuReNav" %}
+      <h3><a href="https://sure-nav.github.io/">SuReNav <span aria-hidden="true">↗</span></a></h3>
+      <p>Finding a path through clutter by relaxing navigation constraints.</p>
+    </article>
+    <article>
+      {% include home_video.html id="ilktx9doxWw" title="DiSPo" %}
+      <h3><a href="https://robo-dispo.github.io/">DiSPo <span aria-hidden="true">↗</span></a></h3>
+      <p>Learning robot policies that combine coarse movements with fine control.</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrapper lab-news" aria-labelledby="news-title">
+  <h2 id="news-title">Recent News</h2>
+  {% comment %}Use complete list items so news links are never truncated.{% endcomment %}
+  {% assign archive = site.pages | where: 'title', 'RIRO Lab News' | first %}
+  {% assign entries = archive.content | split: '<li' | slice: 1, 8 | sort | reverse %}
+  <ul>
+    {% for entry in entries %}
+      {% assign item = entry | split: '</li>' | first %}
+      {% assign attributes = item | split: '>' | first %}
+      {% assign body = item | remove_first: attributes | remove_first: '>' | strip %}
+      <li>
+        {% if attributes contains 'data-posted="' %}
+          {% assign posted = attributes | split: 'data-posted="' | last | split: '"' | first %}
+          <time datetime="{{ posted }}">{{ posted | date: "%b %d, %Y" }}</time>
+          {% assign year_suffix = posted | date: ", %Y" %}
+          {% assign body = body | remove: year_suffix %}
+        {% else %}
+          <span></span>
+        {% endif %}
+        <div>{{ body }}</div>
+      </li>
+    {% endfor %}
+  </ul>
+  <a class="news-archive" href="{{ '/news/newslist' | relative_url }}">View all news <span aria-hidden="true">→</span></a>
+</section>
+
+<section class="wrapper lab-talks" aria-labelledby="talks-title">
+  <h2 id="talks-title">Talks &amp; Media Highlights</h2>
+  <div class="lab-media">
+    <article>
+      <video controls muted playsinline preload="none" aria-label="PhyRC Challenge demonstration"
+             poster="{{ '/assets/video/phyrc.webp' | relative_url }}" src="{{ '/assets/video/phyrc.mp4' | relative_url }}"></video>
+      <a href="https://emprise.cs.cornell.edu/phyrc/challenge-2027/" class="challenge-link" target="_blank" rel="noopener">
+        <h3>PhyRC Challenge <span aria-hidden="true">↗</span></h3>
       </a>
+      <p>ICRA 2027 · RIRO Lab and Cornell EmPRISE Lab</p>
+    </article>
+    <article>
+      {% include home_video.html id="QkixwmdAZbk" query="?si=Rv8RjtPVwV8mGPk4" title="꼬인 고무줄도 풀어내는 로봇" %}
+      <h3 lang="ko">꼬인 고무줄도 풀어내는 로봇</h3>
+      <p>YTN Science</p>
+    </article>
+    <article>
+      {% include home_video.html id="K9fXDUjkVyA" title="Robot May Not Work as We Want" %}
+      <h3>Robot May Not Work as We Want</h3>
+      <p>KAIST CCS Mobility Seminar · Prof. Daehyung Park</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrapper lab-join" aria-labelledby="join-title">
+  <h2 id="join-title">Join Our Lab</h2>
+  <div class="join-content">
+    <p>Help robots learn to navigate, manipulate objects, and work alongside people.</p>
+    <div class="join-links">
+      <a href="{{ '/position/graduates/' | relative_url }}">Graduate positions →</a>
+      <a href="{{ '/position/undergrads/' | relative_url }}">Undergraduate research →</a>
+      <a href="{{ '/position/postdoc/' | relative_url }}">Postdoctoral positions →</a>
     </div>
-    <div class="responsive-iframe">          
-      <iframe src="https://www.youtube.com/embed/QkixwmdAZbk?si=Rv8RjtPVwV8mGPk4"
-              title="YouTube video player" frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write;
-                     encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen align="middle" seamless></iframe>
-    </div>
-    <div class="responsive-iframe">               
-      <iframe src="https://www.youtube.com/embed/K9fXDUjkVyA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen align="middle" seamless></iframe>
-    </div>
-  </div>    
-</div>    
-    
-        
-<div class=wrapper>
-  <h1>Recent news</h1>
-  {%- assign pages = site.pages | where: 'title', 'RIRO Lab News' -%}
-  {% for page in pages %}
-    <p>{{ page.content | truncatewords: 150 }} </p>
-  {% endfor %}
-  <center><h3><u><a href="/news/newslist">Show All News List</a><u></h3><center>
+  </div>
+</section>
 </div>
+
+<script>
+  // Keep the watch links usable without JavaScript or when opening a new tab.
+  document.querySelectorAll(".lab-media .video-preview").forEach(link => {
+    link.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const source = new URL(link.dataset.embed);
+      source.searchParams.set("autoplay", "1");
+      const frame = document.createElement("iframe");
+      frame.title = link.getAttribute("aria-label");
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.src = source.href;
+      link.replaceWith(frame);
+      frame.focus({ preventScroll: true });
+    });
+  });
+</script>
