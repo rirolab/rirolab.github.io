@@ -1,156 +1,181 @@
-// Custom site layout
-
-/*
-*	Slider view
-*/
-.cbs_slider{
-	position: relative;
-	margin: 0 auto 0;
-}
-
-.cbs_slider input[type=radio]{
-	display: none;
-}
-
-.cbs_slider ul.imgs{
-    padding: 0;
-    margin: 0;
-}
-
-@keyframes cbs_fadeout {
-	0% {opacity: 1; z-index: 9;}
-	90% {opacity: 1;}
-	100% {opacity: 0; z-index: 0;}
-}
-
-@keyframes cbs_fadein {
-	0% {opacity: 0;}
-	100% {opacity: 1;}
-}
-
-.cbs_slider ul.imgs li{
-    position: absolute;
-    list-style: none;
-    padding: 0;
-
-    animation-name: cbs_fadeout;
-    animation-duration: 1s;
-    animation-iteration-count: 1;
-    animation-timing-function: linear;
-    animation-fill-mode: forwards;
-}
-
-.cbs_slider .bullets{
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    bottom: 20px;
-    z-index: 15;
-}
-
-.cbs_slider .bullets label{
-    display: inline-block;
-    border-radius: 50%;
-    background-color: rgba(0,0,0,0.45);
-    width: 20px;
-    height: 20px;
-    cursor: pointer;	
-    margin: 2px;
-}
-
-.cbs_slider .imgs{
-    width: 100%;
-}
-
-.cbs_slider .imgs>li{
-    width: 100%;
-    line-height: unset;
-}
-
-.cbs_slider input[type=radio]:nth-child(1):checked~.bullets>label:nth-child(1){
-    background-color: #eee;
-}
-.cbs_slider input[type=radio]:nth-child(2):checked~.bullets>label:nth-child(2){
-    background-color: #eee;
-}
-.cbs_slider input[type=radio]:nth-child(3):checked~.bullets>label:nth-child(3){
-    background-color: #eee;
-}
-.cbs_slider input[type=radio]:nth-child(4):checked~.bullets>label:nth-child(4){
-    background-color: #eee;
-}
-
-
-
-.cbs_slider input[type=radio]:nth-child(1):checked~ul.imgs>li.first-load{
-	animation: none !important;
-}
-.cbs_slider input[type=radio]:nth-child(1):checked~ul.imgs>li:nth-child(1){
-    z-index: 10;
-	animation-name: cbs_fadein;
-	animation-duration: 1s;
-	animation-iteration-count: 1;
-	animation-timing-function: linear;
-}
-.cbs_slider input[type=radio]:nth-child(2):checked~ul.imgs>li:nth-child(2){
-    z-index: 10;
-	animation-name: cbs_fadein;
-	animation-duration: 1s;
-	animation-iteration-count: 1;
-	animation-timing-function: linear;
-}
-.cbs_slider input[type=radio]:nth-child(3):checked~ul.imgs>li:nth-child(3){
-    z-index: 10;
-	animation-name: cbs_fadein;
-	animation-duration: 1s;
-	animation-iteration-count: 1;
-	animation-timing-function: linear;
-}
-.cbs_slider input[type=radio]:nth-child(4):checked~ul.imgs>li:nth-child(4){
-    z-index: 10;
-	animation-name: cbs_fadein;
-	animation-duration: 1s;
-	animation-iteration-count: 1;
-	animation-timing-function: linear;
-}
-
-
-.cbs_slider .imgs>li:nth-child(1)>div {
+// Homepage hero
+.home .cbs_slider {
     position: relative;
-    background: #fff url("/assets/video/riro-hero-v2.webp") center / cover no-repeat;
-}
+    isolation: isolate;
+    overflow: hidden;
+    height: 70vh;
+    height: 70svh;
+    min-height: 420px;
+    background: #071526;
+    color: white;
+    --gutter: 10%;
+    --bottom: clamp(38px, 7vh, 88px);
 
-.cbs_slider .hero-video {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    pointer-events: none;
-}
-
-.cbs_slider .imgs>li:nth-child(2)>div{
-        background-image: url("/assets/lab_cover_img2.png");
-        aspect-ratio: 16 / 9;
-        background-color: #fff;
-	background-size: contain;
-	background-position: center;
-        background-repeat: no-repeat;
+    .hero-slide, img, video, .hero-slide::after {
+        position: absolute;
+        inset: 0;
         width: 100%;
+        height: 100%;
+        margin: 0;
+    }
+
+    .hero-slide {
+        opacity: 0;
+        &.is-outgoing { transition: opacity 0s .8s; }
+        overflow: hidden;
+
+        // Keep the outgoing frame opaque underneath the incoming fade.
+        &.is-active {
+            z-index: 1;
+            opacity: 1;
+            transition: opacity .8s ease-in-out;
+        }
+
+        &::after {
+            content: "";
+            background: linear-gradient(0deg, rgba(2, 13, 28, .82), rgba(2, 13, 28, .41) 58%),
+                        linear-gradient(90deg, rgba(4, 22, 45, .26), transparent 66%);
+        }
+    }
+
+    img, video {
+        object-fit: cover;
+        object-position: center 55%;
+    }
+    .hero-team img { object-position: center 62%; }
+    video[hidden] { display: none; }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .hero-slide:not(:first-child):is(.is-active, .is-outgoing) img {
+            animation: hero-zoom 5s linear forwards;
+            animation-play-state: paused;
+        }
+        &:not(.is-paused) .hero-slide.is-active:not(:first-child) img {
+            animation-play-state: running;
+        }
+    }
+
+    .hero-copy {
+        position: absolute;
+        z-index: 1;
+        left: var(--gutter);
+        bottom: var(--bottom);
+        right: var(--gutter);
+        line-height: 1.4;
+        pointer-events: none;
+    }
+
+    .hero-label {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-size: clamp(11px, 1vw, 14px);
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: .14em;
+        &::before {
+            content: "";
+            width: 36px;
+            height: 3px;
+            background: $highlight-color;
+        }
+    }
+
+    h1, h2 {
+        font-family: Montserrat, Pretendard, sans-serif;
+        color: inherit;
+        font-weight: 700;
+        letter-spacing: -.045em;
+        line-height: 1.08;
+        margin: 0;
+    }
+    h1 {
+        font-size: clamp(56px, 7vw, 112px);
+        margin: .14em 0 .16em;
+    }
+    h2 { font-size: clamp(28px, 3.2vw, 54px); }
+    .hero-name { font-size: clamp(18px, 1.6vw, 26px); }
+    .hero-korean {
+        margin-top: 6px;
+        font-size: clamp(15px, 1.15vw, 19px);
+        color: #ddeafa;
+    }
+
+    .hero-controls {
+        position: absolute;
+        z-index: 2;
+        right: var(--gutter);
+        bottom: var(--bottom);
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+    button {
+        display: grid;
+        place-items: center;
+        height: 44px;
+        width: 36px;
+        padding: 0;
+        margin: 0;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+        cursor: pointer;
+        &:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+        &::before {
+            content: "";
+            width: 100%;
+            height: 3px;
+            background: rgba(white, .48);
+        }
+        &:hover::before { background: white; }
+        &[aria-current]::before { background: $highlight-color; }
+    }
+
+    .hero-toggle {
+        width: 44px;
+        margin-left: 14px;
+        border: 1px solid rgba(white, .65);
+        border-radius: 50%;
+        &:hover { background: rgba(white, .14); }
+        &::before {
+            box-sizing: content-box;
+            width: 4px;
+            height: 13px;
+            border-inline: 3px solid white;
+            background: transparent;
+        }
+    }
+    &.is-paused .hero-toggle::before {
+        width: 0;
+        height: 0;
+        margin-left: 3px;
+        border: 7px solid transparent;
+        border-right: 0;
+        border-left: 11px solid white;
+    }
+
+    @media (max-width: 900px) {
+        --gutter: 6%;
+        --bottom: 86px;
+        .hero-controls { left: var(--gutter); right: auto; bottom: 22px; }
+        .hero-name { max-width: 24em; text-wrap: balance; }
+    }
+    @media (max-width: 600px) {
+        height: 60vh;
+        height: 60svh;
+        min-height: 360px;
+        .hero-label { font-size: 10px; gap: 9px; letter-spacing: .1em; }
+        .hero-label::before { width: 22px; }
+        .hero-name { font-size: 16px; }
+        .hero-korean { font-size: 14px; }
+    }
+    @media (max-aspect-ratio: 1/1) {
+        .hero-slide:first-child img, video { object-position: var(--focus, 0%) center; }
+    }
 }
-.cbs_slider .imgs>li:nth-child(3)>div{
-	background-image: url("/assets/group_202612.jpg");
-        aspect-ratio: 16 / 9;
-        background-color: #fff;
-	background-size: cover;
-	background-position: center 62%;
-        background-repeat: no-repeat;
-}
-.cbs_slider .imgs>li:nth-child(4)>div{
-	background-image: url("/assets/lab_cover_img.jpg");
-        aspect-ratio: 16 / 9;
-        background-color: #fff;
-	background-size: cover;
-	background-position: center;
-        background-repeat: no-repeat;
+
+@keyframes hero-zoom {
+    to { transform: scale(1.04); }
 }

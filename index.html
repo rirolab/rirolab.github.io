@@ -6,112 +6,145 @@ pagination:
 
 <div class="home">
 
-<!--
-  Slider view
--->
-
-<div class="cbs_slider">
-  <input type="radio" name="slide" id="slide1" checked>
-  <input type="radio" name="slide" id="slide2">
-  <input type="radio" name="slide" id="slide3">
-  <input type="radio" name="slide" id="slide4">
-
-  <ul id="imgholder" class="imgs">
-    <li class="first-load">
-      <div class="site-header-container has-cover">
-        <video class="hero-video" autoplay muted playsinline aria-hidden="true"
-               poster="/assets/video/riro-hero-v2.webp"
-               src="/assets/video/riro-hero-v2.mp4"></video>
-        <div class="title">{{ site.title }}</div>
-        {% if site.subtitle %}<div class="subtitle">{{ site.subtitle }}</div>{% endif %}
-      </div>
-    </li>
-
-
-    <li>
-      <div class="site-header-container has-cover">
-      </div>
-    </li>
-
-    <li>
-      <div class="site-header-container has-cover">
-      </div>
-    </li>
-
-    <li>
-      <div class="site-header-container has-cover">
-        <div class="title">{{ site.title }}</div>
-        {% if site.subtitle %}<div class="subtitle">{{ site.subtitle }}</div>{% endif %}
-      </div>
-    </li>
-  </ul>
-
-  <div class="bullets">
-    <label for="slide1">&nbsp;</label>
-    <label for="slide2">&nbsp;</label>
-    <label for="slide3">&nbsp;</label>
-    <label for="slide4">&nbsp;</label>
-   
+<section class="cbs_slider" aria-label="RIRO Lab highlights" aria-roledescription="carousel">
+  <div class="hero-slide is-active">
+    <img src="/assets/video/riro-hero-v2.webp" alt="" fetchpriority="high">
+    <video autoplay muted playsinline aria-hidden="true"
+           poster="/assets/video/riro-hero-v2.webp" src="/assets/video/riro-hero-v2.mp4"></video>
+    <div class="hero-copy">
+      <div class="hero-label">KAIST &nbsp; / &nbsp; Physical AI &amp; Robotics</div>
+      <h1>RIRO Lab</h1>
+      <div class="hero-name">Robust Intelligence and Robotics Laboratory</div>
+      <div class="hero-korean" lang="ko">{{ site.subtitle }}</div>
+    </div>
+  </div>
+  <div class="hero-slide" aria-hidden="true">
+    <img src="/assets/lab_cover_img2.png" alt="Humanoid and mobile robots performing tasks in the lab">
+    <div class="hero-copy"><h2>Robot Learning</h2></div>
+  </div>
+  <div class="hero-slide hero-team" aria-hidden="true">
+    <img src="/assets/group_202612.jpg" alt="RIRO Lab members together in December 2026">
+    <div class="hero-copy"><h2>Our Team</h2></div>
+  </div>
+  <div class="hero-slide" aria-hidden="true">
+    <img src="/assets/lab_cover_img.jpg" alt="Researchers demonstrating object manipulation with robotic arms and a VR headset">
+    <div class="hero-copy"><h2>Human–Robot Interaction</h2></div>
   </div>
 
-  <div class="site-header-container {% if site.cover %}has-cover{% endif %}">
+  <div class="hero-controls">
+    <button type="button" aria-label="RIRO Lab video" aria-current="true"></button>
+    <button type="button" aria-label="Robot learning"></button>
+    <button type="button" aria-label="Our team"></button>
+    <button type="button" aria-label="Human–robot interaction"></button>
+    <button type="button" class="hero-toggle" aria-label="Pause slideshow"></button>
   </div>
-  
-</div>
+</section>
 
 <script>
   (() => {
-    const slider = document.querySelector(".cbs_slider");
-    const slides = slider.querySelectorAll('input[name="slide"]');
-    const video = slider.querySelector(".hero-video");
-    const firstSlide = slider.querySelector(".first-load");
-    const imageDuration = 5000;
+    const hero = document.querySelector(".cbs_slider");
+    const slides = hero.querySelectorAll(".hero-slide");
+    const selectors = hero.querySelectorAll(".hero-controls button:not(.hero-toggle)");
+    const toggle = hero.querySelector(".hero-toggle");
+    const video = hero.querySelector("video");
+    const duration = 5000;
+    let index = 0;
+    let paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let remaining = duration;
+    let deadline;
     let timer;
-    let playbackId = 0;
+    let playId = 0;
 
-    function showSlide(index) {
+    function stop() {
+      ++playId;
       clearTimeout(timer);
-      const id = ++playbackId;
-      slides[index].checked = true;
+      video.pause();
+    }
 
-      if (index !== 0) {
-        firstSlide.classList.remove("first-load");
-        video.pause();
-        timer = setTimeout(() => showSlide((index + 1) % slides.length), imageDuration);
+    function advance() {
+      select((index + 1) % slides.length);
+    }
+
+    function resume() {
+      if (paused) return;
+      if (index !== 0 || video.hidden) {
+        deadline = performance.now() + remaining;
+        timer = setTimeout(advance, remaining);
         return;
       }
-
-      video.hidden = false;
-      video.currentTime = 0;
+      const id = ++playId;
       video.play().catch(() => {
-        // A manual slide change can also reject a pending play request.
-        if (id === playbackId) showPoster();
+        // Switching slides or pausing can reject an earlier play request.
+        if (id === playId) showPoster();
       });
     }
 
     function showPoster() {
-      if (!slides[0].checked || video.hidden) return;
-      video.pause();
+      if (index !== 0 || video.hidden) return;
+      stop();
       video.hidden = true;
-      timer = setTimeout(() => showSlide(1), imageDuration);
+      resume();
     }
 
-    slides.forEach((slide, index) => {
-      slide.addEventListener("change", () => showSlide(index));
+    function select(next) {
+      if (next === index) return;
+      stop();
+      hero.querySelector(".is-outgoing")?.classList.remove("is-outgoing");
+      slides[index].classList.replace("is-active", "is-outgoing");
+      slides[index].setAttribute("aria-hidden", "true");
+      selectors[index].removeAttribute("aria-current");
+      index = next;
+      remaining = duration;
+      slides[index].classList.add("is-active");
+      // Restart the zoom even when returning directly to the previous photo.
+      slides[index].querySelector("img").getAnimations().forEach(animation => {
+        animation.currentTime = 0;
+      });
+      slides[index].removeAttribute("aria-hidden");
+      selectors[index].setAttribute("aria-current", "true");
+      if (index === 0) {
+        video.hidden = false;
+        video.currentTime = 0;
+      }
+      resume();
+    }
+
+    function updateToggle() {
+      hero.classList.toggle("is-paused", paused);
+      toggle.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
+    }
+
+    toggle.addEventListener("click", () => {
+      paused = !paused;
+      updateToggle();
+      if (paused) {
+        if (index !== 0 || video.hidden) remaining = Math.max(0, deadline - performance.now());
+        stop();
+      } else {
+        resume();
+      }
     });
+    selectors.forEach((button, i) => button.addEventListener("click", () => select(i)));
     video.addEventListener("ended", () => {
-      if (slides[0].checked && video.ended) showSlide(1);
+      if (!paused && index === 0 && video.ended) advance();
     });
     video.addEventListener("error", showPoster);
-
     video.addEventListener("play", () => {
-      if (!slides[0].checked || video.hidden) video.pause();
+      if (paused || index !== 0 || video.hidden) video.pause();
+    });
+
+    // Horizontal focal points for the five two-second shots on narrow screens.
+    const focus = [0, 5, 43, 100, 56];
+    video.addEventListener("timeupdate", () => {
+      const shot = Math.min(Math.floor(video.currentTime / 2), focus.length - 1);
+      video.style.setProperty("--focus", focus[shot] + "%");
     });
     video.muted = true;
-    showSlide(0);
+    updateToggle();
+    if (paused) video.pause();
+    else resume();
   })();
 </script>
-
 
 <div class=wrapper>
   The <a href="https://www.youtube.com/watch?v=U--BgrBPQfI" target="_blank"><b>Robust Intelligence & Robotics (RIRO) Laboratory</b></a> is part of the School of Computing at Korea Advanced Institute of Science and Technology (KAIST). Our vision is to empower robots to be trusted collaborators in every part of our society by introducing novel learning, reasoning, and execution capabilities. <br><br>
