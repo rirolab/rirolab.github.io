@@ -10,7 +10,12 @@
       {% if award.status == "finalist" %}<span class="finalist">Finalist</span>{% endif %}
     </h4>
     {% if award.title and award.title_ko %}<p lang="ko">{{ award.title_ko | escape }}</p>{% endif %}
-    <p class="award-org"{% if award.title_ko and award.organization %} lang="ko"{% endif %}>{{ award.organization | default: paper.publisher | escape }}</p>
+    <p class="award-org"{% if award.title_ko and award.organization %} lang="ko"{% endif %}>
+      {{ award.organization | default: paper.publisher | escape }}
+      {% if award.date %}
+        · <time datetime="{{ award.date | escape }}">{% if award.title_ko %}{{ award.date | date: "%Y년 %-m월 %-d일" }}{% else %}{{ award.date | date: "%B %-d, %Y" }}{% endif %}</time>
+      {% endif %}
+    </p>
     {% if award.previous_title_ko %}<p>Previous lab listing · <span lang="ko">{{ award.previous_title_ko | escape }}</span></p>{% endif %}
     {% if paper %}<p class="award-paper">{{ paper.title | escape }}</p>{% endif %}
     {% if award.recipients or paper.authors %}

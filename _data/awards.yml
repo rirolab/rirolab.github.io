@@ -46,6 +46,15 @@
   recipients: Daehyung Park
   official_url: https://research.google/programs-and-events/research-scholar-program/recipients/?filtertab=2022
 
+- id: ki-2025
+  category: domestic
+  status: winner
+  title_ko: KI 융합연구상
+  organization: KAIST 연구원
+  recipients: Daehyung Park
+  year: 2025
+  date: "2025-12-17"
+
 - id: icros-2025
   category: domestic
   status: winner
