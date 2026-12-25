@@ -105,6 +105,12 @@ If you want to change the style of the table, please look at the table tags in _
                  <div class="overlay"> 3D Printers </div>
              </div>
         </div>
+        <div class="column">
+             <div class="item">
+                 <img src="/assets/equipment/humanoid_room.jpg" alt="Humanoid robot in the RIRO Lab robotics room" loading="lazy" style="width:100%">
+                 <div class="overlay"> Humanoid Room </div>
+             </div>
+        </div>
     </div>
 
 
