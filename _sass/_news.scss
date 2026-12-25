@@ -1,0 +1,87 @@
+.home .lab-news {
+  li p { margin: 0; }
+  .news-coverage, .news-coverage details > div {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    margin-top: 6px;
+    font-size: 16px;
+  }
+  .news-coverage {
+    details[open] { flex-basis: 100%; }
+    summary { color: #175d8b; font-weight: 600; cursor: pointer; }
+    details:not([open]) summary span:last-child,
+    details[open] summary span:first-child { display: none; }
+  }
+}
+
+.page-content .news-page {
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 2px solid #175d8b; outline-offset: 3px; }
+  header.wrapper { padding-top: clamp(26px, 3vw, 44px); padding-bottom: 0; }
+  .news-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 18px;
+    h1 {
+      color: #12263b;
+      font-size: clamp(30px, 3vw, 48px) !important;
+      line-height: 1.2;
+      margin: 0;
+      border: none !important;
+      letter-spacing: -.035em;
+    }
+    input {
+      box-sizing: border-box;
+      width: min(100%, 340px);
+      margin: 0;
+      padding: 0 14px;
+      height: 44px;
+      font-size: 16px;
+      color: #12263b;
+      border: 1px solid #95aabd;
+      border-radius: 4px;
+      box-shadow: none;
+      &::placeholder { color: #53697c; }
+    }
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
+    border-block: 1px solid #dce5ed;
+    a { padding: 11px 0; color: #175d8b; font-weight: 600; }
+  }
+  .news-status:not(:empty) { margin: 14px 0; color: #455c70; }
+  section.lab-news {
+    padding-block: clamp(24px, 2.5vw, 40px) 0;
+    border-bottom: none;
+    &:last-of-type { padding-bottom: 40px; }
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      &::after { display: none; }
+      span {
+        padding: 1px 9px;
+        border-radius: 4px;
+        background: #eaf3fa;
+        color: #175d8b;
+        font: 600 16px/1.5 Pretendard, sans-serif;
+        letter-spacing: normal;
+      }
+    }
+    ul { margin: 14px 0 0; }
+    li { padding: 13px 0; word-break: normal; }
+    .news-undated { color: #506780; font-size: .92em; }
+  }
+  @media (max-width: 600px) {
+    .news-heading input { width: 100%; }
+    nav { gap: 0 16px; }
+    li { gap: 3px; }
+  }
+}

@@ -1,0 +1,28 @@
+{% assign posted = include.item.date %}
+<li>
+  {% if posted == empty %}
+    <span class="news-undated">Undated</span>
+  {% else %}
+    <time datetime="{{ posted }}">{% case posted.size %}{% when 10 %}{{ posted | date: "%b %d, %Y" }}{% when 7 %}{{ posted | append: "-01" | date: "%b %Y" }}{% else %}{{ posted }}{% endcase %}</time>
+  {% endif %}
+  <div>
+    {{ include.item.text | markdownify | replace: '<a href=', '<a target="_blank" rel="noopener" href=' }}
+    {% if include.item.coverage.size > 0 %}
+      <div class="news-coverage">
+        {% for source in include.item.coverage limit:3 %}
+          <a href="{{ source.url | escape }}" target="_blank" rel="noopener">{{ source.name | escape }}</a>
+        {% endfor %}
+        {% if include.item.coverage.size > 3 %}
+          <details>
+            <summary><span>+{{ include.item.coverage.size | minus: 3 }} more</span><span>Show less</span></summary>
+            <div>
+              {% for source in include.item.coverage offset:3 %}
+                <a href="{{ source.url | escape }}" target="_blank" rel="noopener">{{ source.name | escape }}</a>
+              {% endfor %}
+            </div>
+          </details>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</li>

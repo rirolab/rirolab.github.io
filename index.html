@@ -230,25 +230,10 @@ pagination:
 
 <section class="wrapper lab-news" aria-labelledby="news-title">
   <h2 id="news-title">Recent News</h2>
-  {% comment %}Use complete list items so news links are never truncated.{% endcomment %}
-  {% assign archive = site.pages | where: 'title', 'RIRO Lab News' | first %}
-  {% assign entries = archive.content | split: '<li' | slice: 1, 8 | sort | reverse %}
+  {% assign entries = site.data.news | reverse | sort: "date" | reverse %}
   <ul>
-    {% for entry in entries %}
-      {% assign item = entry | split: '</li>' | first %}
-      {% assign attributes = item | split: '>' | first %}
-      {% assign body = item | remove_first: attributes | remove_first: '>' | strip %}
-      <li>
-        {% if attributes contains 'data-posted="' %}
-          {% assign posted = attributes | split: 'data-posted="' | last | split: '"' | first %}
-          <time datetime="{{ posted }}">{{ posted | date: "%b %d, %Y" }}</time>
-          {% assign year_suffix = posted | date: ", %Y" %}
-          {% assign body = body | remove: year_suffix %}
-        {% else %}
-          <span></span>
-        {% endif %}
-        <div>{{ body }}</div>
-      </li>
+    {% for entry in entries limit:8 %}
+      {% include news_item.html item=entry %}
     {% endfor %}
   </ul>
   <a class="news-archive" href="{{ '/news/newslist' | relative_url }}">View all news <span aria-hidden="true">→</span></a>

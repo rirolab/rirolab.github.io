@@ -1,0 +1,296 @@
+# Dates reflect the available precision. See NEWS_GUIDE.md.
+- date: "2026-11-19"
+  text: "We’re excited to share that we’ve joined [Meta’s Aria Gen 2 Academic Partner Program](https://www.projectaria.com/) and received five pairs of Aria Gen 2 glasses!"
+
+- date: "2026-11-08"
+  text: "Prof. Park provides an invited talk at NUS Robotics Seminar."
+
+- date: "2026-11-08"
+  text: "Our [PhyRC Challenge](https://emprise.cs.cornell.edu/phyrc/challenge-2027/) proposal is accepted to ICRA 2027! Thanks, Sehee, Injin, and Seoyul!"
+
+- date: "2026-11-02"
+  text: "Dr. Linan Deng has joined our lab as a Postdoc!"
+
+- date: "2026-11-01"
+  text: "Dr. [Changhyun Choi](https://cse.umn.edu/ece/changhyun-choi) from the University of Minnesota (UMN) has joined our lab as a visiting faculty member!"
+
+- date: "2026-08-29"
+  text: "We are organizing the [PhyRC Challenge](https://emprise.cs.cornell.edu/phyrc/challenge-2027/) in collaboration with the EmPRISE Lab at Cornell University."
+
+- date: "2026-08-15"
+  text: "Our joint ASPIRE League Partnership Seed Fund proposal with NTU and Tokyo Tech has been accepted."
+
+- date: "2026-07-02"
+  text: "Prof. Park featured in NRF's [Researchers' Stories Season 2 on the Future of Physical AI](https://www.youtube.com/watch?v=AmL0meJwiPg&t=161s)."
+
+- date: "2026-06-24"
+  text: "Our DiSPo work received widespread media coverage."
+  coverage:
+    - name: "연합뉴스"
+      url: "https://www.yna.co.kr/view/AKR20260624081900063?input=1195m"
+    - name: "헤럴드경제"
+      url: "https://biz.heraldcorp.com/article/10786508?ref=naver"
+    - name: "노컷뉴스"
+      url: "https://www.nocutnews.co.kr/news/6537585"
+    - name: "금강일보"
+      url: "https://www.ggilbo.com/news/articleView.html?idxno=1165599"
+    - name: "전자신문"
+      url: "https://www.etnews.com/20260624000422"
+    - name: "헬로디디"
+      url: "http://www.hellodd.com/news/articleView.html?idxno=112229"
+    - name: "충청투데이"
+      url: "https://www.cctoday.co.kr/news/articleView.html?idxno=2232124"
+    - name: "인공지능신문"
+      url: "https://www.aitimes.kr/news/articleView.html?idxno=40652"
+    - name: "대전시티저널"
+      url: "http://www.gocj.net/news/articleView.html?idxno=149540"
+    - name: "TJB"
+      url: "http://www.tjb.co.kr/sub0301/bodo/view/id/99910"
+    - name: "헤럴드경제"
+      url: "https://biz.heraldcorp.com/article/10785914?ref=naver"
+    - name: "충청뉴스"
+      url: "http://www.ccnnews.co.kr/news/articleView.html?idxno=411121"
+    - name: "로봇신문"
+      url: "https://www.irobotnews.com/news/articleView.html?idxno=47067"
+    - name: "충남일보"
+      url: "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=895259"
+    - name: "쿠키뉴스"
+      url: "https://www.kukinews.com/article/view/kuk202606240088"
+    - name: "E동아"
+      url: "https://edu.donga.com/news/articleView.html?idxno=109224"
+    - name: "전국매일신문"
+      url: "https://www.jeonmae.co.kr/news/articleView.html?idxno=1268466"
+    - name: "헬로티"
+      url: "https://www.hellot.net/news/article.html?no=113372"
+    - name: "굿모닝충청"
+      url: "https://www.goodmorningcc.com/news/articleView.html?idxno=447969"
+    - name: "웹이코노미"
+      url: "https://www.webeconomy.co.kr/news/articleView.html?idxno=2209985"
+    - name: "워크투데이"
+      url: "http://www.worktoday.co.kr/news/articleView.html?idxno=85988"
+    - name: "AI타임스"
+      url: "https://www.aitimes.com/news/articleView.html?idxno=212069"
+    - name: "한국강사신문"
+      url: "https://www.lecturernews.com/news/articleView.html?idxno=204863"
+    - name: "뉴스1"
+      url: "https://www.news1.kr/local/daejeon-chungnam/6206522"
+    - name: "충청일보"
+      url: "https://www.ccdailynews.com/news/articleView.html?idxno=2423796"
+    - name: "충청타임즈"
+      url: "http://www.cctimes.kr/news/articleView.html?idxno=913167"
+    - name: "테크월드"
+      url: "https://www.epnc.co.kr/news/articleView.html?idxno=403408"
+    - name: "아시아경제"
+      url: "https://view.asiae.co.kr/article/2026062408080535533"
+
+- date: "2026"
+  text: "Our Brain Pool proposal has been approved to host [Dr. Changhyun Choi](https://cse.umn.edu/ece/changhyun-choi) (University of Minnesota) as a visiting faculty member for one year."
+
+- date: "2026"
+  text: "Prof. Park provided an invited talk at KAIST ChoChunSik Graduate School of Mobility."
+
+- date: "2026"
+  text: "Prof. Park provided an invited talk at the ME seminar of Seoul National University."
+
+- date: "2026"
+  text: "Dr. Sehee Jung joined our lab as a Postdoc!"
+
+- date: "2026"
+  text: "Deokmin and Minseok's ParCo-SDF paper has been accepted to UR!"
+
+- date: "2026"
+  text: "Our research highlights are now available! [PDF](/assets/document/2026_research_highlight.pdf)."
+
+- date: "2026"
+  text: "Keonyoung, Moonkyeong, Seungsup's SuReNav paper has been accepted to IEEE ICRA!"
+
+- date: "2026"
+  text: "Nayoung, Jaehyung, Moonkyeong's DiSPo paper has been accepted to IEEE ICRA!"
+
+- date: "2025-08-21"
+  text: "Our INR-DOM work received widespread media coverage."
+  coverage:
+    - name: "동아사이언스"
+      url: "https://www.dongascience.com/news/view/73564"
+    - name: "E동아"
+      url: "https://edu.donga.com/news/articleView.html?idxno=93794"
+    - name: "충청뉴스"
+      url: "http://www.ccnnews.co.kr/news/articleView.html?idxno=382024"
+    - name: "전자신문"
+      url: "https://www.etnews.com/20250821000039"
+    - name: "디지틀조선일보"
+      url: "http://digitalchosun.dizzo.com/site/data/html_dir/2025/08/21/2025082180243.html"
+    - name: "헬로디디"
+      url: "http://www.hellodd.com/news/articleView.html?idxno=108960"
+    - name: "헬로티"
+      url: "https://www.hellot.net/news/article.html?no=104466"
+    - name: "충청일보"
+      url: "https://www.ccdailynews.com/news/articleView.html?idxno=2362724"
+    - name: "베리타스알파"
+      url: "http://www.veritas-a.com/news/articleView.html?idxno=568188"
+    - name: "로봇신문"
+      url: "https://www.irobotnews.com/news/articleView.html?idxno=41955"
+    - name: "이뉴스투데이"
+      url: "http://www.enewstoday.co.kr/news/articleView.html?idxno=2318248"
+    - name: "데일리안"
+      url: "https://www.dailian.co.kr/news/view/1538361/?sc=Naver"
+    - name: "데일리포스트"
+      url: "https://www.thedailypost.kr/news/articleView.html?idxno=110665"
+    - name: "불교공뉴스"
+      url: "http://www.bzeronews.com/news/articleView.html?idxno=722089"
+    - name: "워크투데이"
+      url: "http://www.worktoday.co.kr/news/articleView.html?idxno=72965"
+    - name: "굿모닝경제"
+      url: "https://www.goodkyung.com/news/articleView.html?idxno=270518"
+    - name: "헤럴드경제"
+      url: "https://biz.heraldcorp.com/article/10558365?ref=naver"
+    - name: "뉴스웍스"
+      url: "https://www.newsworks.co.kr/news/articleView.html?idxno=808122"
+    - name: "조선비즈"
+      url: "https://biz.chosun.com/science-chosun/science/2025/08/21/2SRJXMDNC5AXJGC3GCCQ6BVXIM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    - name: "연합뉴스"
+      url: "https://www.yna.co.kr/view/AKR20250821041400063?input=1195m"
+    - name: "토큰포스트"
+      url: "https://www.tokenpost.kr/news/ai/278849"
+    - name: "조선일보"
+      url: "https://www.chosun.com/economy/science/2025/08/21/O7JUGA5W2NH3DGLKYBLJE56XAE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+    - name: "뉴스1"
+      url: "https://www.news1.kr/local/daejeon-chungnam/5885645"
+    - name: "매일경제"
+      url: "https://www.mk.co.kr/article/11399267"
+    - name: "월간로봇기술"
+      url: "http://robotzine.co.kr/entry/275463"
+    - name: "굿모닝충청"
+      url: "https://www.goodmorningcc.com/news/articleView.html?idxno=428675"
+    - name: "정보통신신문"
+      url: "https://www.koit.co.kr/news/articleView.html?idxno=201501"
+    - name: "한국강사신문"
+      url: "https://www.lecturernews.com/news/articleView.html?idxno=185273"
+    - name: "아시아경제"
+      url: "https://view.asiae.co.kr/article/2025082108172689650"
+    - name: "한국일보"
+      url: "https://www.hankookilbo.com/News/Read/A2025082109070000224?did=NA"
+    - name: "이코노미사이언스"
+      url: "https://www.e-science.co.kr/news/articleView.html?idxno=110284"
+    - name: "인공지능신문"
+      url: "https://www.aitimes.kr/news/articleView.html?idxno=36132"
+
+- date: "2025-04-22"
+  text: "Our INR-DOM work appeared in [the KI newsletter](https://kmatrix.kaist.ac.kr/advancements-in-elastic-deformable-object-manipulation/)."
+
+- date: "2025-04-10"
+  text: "We joined [K-Humanoid Alliance (K-Humanoid 연합)](https://www.aitimes.kr/news/articleView.html?idxno=34578&fbclid=IwY2xjawJklRtleHRuA2FlbQIxMQABHvwiGjNlK54NxIsoCyMBN78nc9Grh3WvPk6kgHASbCVJYNWmrSQysDwSYKbs_aem_L6Rv2Flcoy9Nf2aWVOXJhg)."
+
+- date: "2025-01-15"
+  text: "We appeared in the news story of [\"사람 말 알아듣고 똑똑해진 로봇\" - 조선일보](https://www.chosun.com/economy/tech_it/2025/01/15/LOSMJ4HMEBEBJJRGUJV3Q44ZHE/)."
+
+- date: "2025"
+  text: "Minwoo and Jaehwi's ILCL paper has been accepted to RA-L!"
+
+- date: "2025"
+  text: "Yeseung, Nayoung, Jun, Teetat's paper has been accepted to RiTA!"
+
+- date: "2025"
+  text: "Prof. Park provided a talk at the University Seminar Series of George Washington University."
+
+- date: "2025"
+  text: "Prof. Park provided a speech at \"International Robot Learning Symposium\" 2025."
+
+- date: "2025"
+  text: "Seunghyuk and Minwoo received an ICROS 2025 Undergraduate Research Paper Award."
+
+- date: "2025"
+  text: "We have accepted outstanding students for our 2025 summer internship program, including 김건우, 원상윤, 신무진, 이찬규, 김수원, 강원재, and Teetat Thamronglak."
+
+- date: "2025"
+  text: "Minseok and Jeongho's paper has been accepted to RSS!"
+
+- date: "2025"
+  text: "We were awarded 8 NVIDIA H100 GPUs through Artificial Intelligence Industry Cluster Agency (AICA)."
+
+- date: "2025"
+  text: "Unitree G1 Humanoid arrives at our Lab with support from Hyundai Motors 2025."
+
+- date: "2024-02"
+  text: "Jaehwi, Chanyoung, Jinwoo, Ju-chul received their Master's Degrees in February 2024!"
+
+- date: "2024"
+  text: "We won the [Best Student Paper Award at RiTA 2024](https://cs.kaist.ac.kr/board/view?bbs_id=news&bbs_sn=11324&menu=83)!"
+
+- date: "2024"
+  text: "We had a great field trip at DRB (Yangsan, Busan), thanks to the support from DRB."
+
+- date: "2024"
+  text: "Prof. Park organizes a workshop on \"[Designing Interactive Humanoids: Learning Tasks through Interaction with Humans](https://humanoids-ws-2024.github.io/)\" at Humanoids."
+
+- date: "2024"
+  text: "Prof. Park provided a keynote speech at \"[International Elite Robotics Summer School](https://robotelite.sdu.dk)\" 2024."
+
+- date: "2024"
+  text: "Minseok received the student paper award at ICROS."
+
+- date: "2024"
+  text: "Minseok's paper has been accepted to ICROS!"
+
+- date: "2024"
+  text: "Yeseung's LLM survey paper has been accepted to ISR!"
+
+- date: "2024"
+  text: "Minjae's paper has been accepted to IEEE ICRA!"
+
+- date: "2024"
+  text: "Dohyun's paper has been accepted to AAAI!"
+
+- date: "2023"
+  text: "Jaehwi's paper has been accepted to IEEE RA-L!"
+
+- date: "2023"
+  text: "Prof. Park received the ICRA 2023 Outstanding Planning Paper Award!"
+
+- date: "2023"
+  text: "Prof. Park organizes a workshop on \"[Experiment-oriented Locomotion and Manipulation Research](https://rss-ws-2023-lm.github.io/)\" at RSS."
+
+- date: "2023"
+  text: "Prof. Park organizes a special session on \"[Human-Agent/Robot Interaction in Healthcare and Medicine](http://ro-man2023.org/paperSubmission/callForSpecialSession)\" at Ro-MAN."
+
+- date: "2022"
+  text: "We received the Best Student Paper Award at RiTA 2022!"
+
+- date: "2022"
+  text: "A paper has been accepted to IEEE RA-L (IROS)."
+
+- date: "2022"
+  text: "Prof. Park received the Outstanding Young Researcher Award (우수신진연구자상) at ICROS."
+
+- date: "2022"
+  text: "We received the Outstanding Paper Award at KROC 2022!"
+
+- date: "2022"
+  text: "Selected for ICRA 2022 Outstanding Navigation Award Finalist!"
+
+- date: "2022"
+  text: "Professor Daehyung Park has been selected to receive the Google Research Scholar Award!"
+
+- date: "2021"
+  text: "Our field robot work is accepted for Field Robotics 2021: 'An Intelligence Architecture for Grounded Language Communication with Field Robots'."
+
+- date: "2021"
+  text: "Our LTL-BT work is accepted for ICRA 2021: 'Reactive Task and Motion Planning under Temporal Logic Specifications'."
+
+- date: ""
+  text: "Jaehwi is selected for the Fulbright Graduate Student Program!"
+
+- date: ""
+  text: "A new IITP grant on contact-rich robotic manipulation."
+
+- date: ""
+  text: "Excellence Award for BECS ITRC Student-led Creative Autonomous Project."
+
+- date: ""
+  text: "Interviews with [irobotnews](http://m.irobotnews.com/news/articleView.html?idxno=26219) and [MERRIC](https://www.materic.or.kr/community/rising_mterview/content.asp?f_id=94)."
+
+- date: ""
+  text: "Our proposal is accepted for NRF 기초연구실 Program!"
+
+- date: ""
+  text: "Our proposal is selected for NRF Young Researcher Program!"
