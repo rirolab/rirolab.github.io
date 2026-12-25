@@ -16,7 +16,7 @@ If you want to change the style of the table, please look at the publication tag
 <div class="pub-title"> Journal Articles </div>
 
 <!-- 2027 TRO HumanLikeNav -->
-<div class="pub-container">
+<div class="pub-container" id="human-like-navigation">
     <div class="img-column">
         <img style="width: 85%" src="/assets/research/2027_TRO_HumanLikeNav.gif">
      </div>
@@ -51,7 +51,7 @@ If you want to change the style of the table, please look at the publication tag
 <div class="boundary-line" ></div>
 
 <!-- 2026 IROS ForeSight -->
-<div class="pub-container">
+<div class="pub-container" id="foresight">
     <div class="img-column">
         <img style="width: 85%" src="/assets/research/2025_CoRL_ForeSight.gif">
      </div>
@@ -93,13 +93,13 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               C2F-SPACE: Coarse-to-Fine Space Grounding for Spatial Instructions using Vision-Language Models
+               {{ site.data.research_papers.c2f.title }}
           </div>
           <div class="authors">
                Nayoung Oh, Dohyun Kim, Junhyeong Bang, Rohan Paul, Daehyung Park
           </div>
           <div class="publisher">
-               Intelligent Service Robotics (ISR), 2026
+               {{ site.data.research_papers.c2f.publisher }}, {{ site.data.research_papers.c2f.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -108,7 +108,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="https://arxiv.org/abs/2511.15333" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.c2f.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 disabled"
@@ -128,13 +128,13 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               ILCL: Inverse Logic-Constraint Learning from Temporally Constrained Demonstrations
+               {{ site.data.research_papers.ilcl.title }}
           </div>
           <div class="authors">
                Minwoo Cho, Jaehwi Jang, Daehyung Park
           </div>
           <div class="publisher">
-               IEEE Robotics and Automation Letters (RA-L), 2025 
+               {{ site.data.research_papers.ilcl.publisher }}, {{ site.data.research_papers.ilcl.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -143,7 +143,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="https://arxiv.org/abs/2507.11000" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.ilcl.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -199,13 +199,13 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               Inverse Constraint Learning and Generalization by Transferable Reward Decomposition
+               {{ site.data.research_papers.tcl.title }}
           </div>
           <div class="authors">
                Jaehwi Jang, Minjae Song, Daehyung Park
           </div>
           <div class="publisher">
-               IEEE Robotics and Automation Letters (RA-L), 2023
+               {{ site.data.research_papers.tcl.publisher }}, {{ site.data.research_papers.tcl.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -214,7 +214,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="https://arxiv.org/abs/2306.12357" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.tcl.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -234,22 +234,22 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               GraphDistNet: A Graph-based Collision-distance Estimator for Gradient-based Trajectory
+               {{ site.data.research_papers.graphdistnet.title }}
           </div>
           <div class="authors">
                Yeseung Kim, Jinwoo Kim, Daehyung Park
           </div>
           <div class="publisher">
-               IEEE Robotics and Automation Letters (RA-L), 2022
+               {{ site.data.research_papers.graphdistnet.publisher }}, {{ site.data.research_papers.graphdistnet.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="https://ieeexplore.ieee.org/abstract/document/9851942"
+                  href="{{ site.data.research_papers.graphdistnet.url }}"
                   target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
-                  href="https://arxiv.org/abs/2206.01517" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.graphdistnet.open_url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -269,17 +269,17 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               An Intelligence Architecture for Grounded Language Communication with Field Robots
+               {{ site.data.research_papers.field.title }}
           </div>
           <div class="authors">
                Howard, T., Stump, E., Fink, J., Arkin, J., Paul, R., Park, D., Roy, S., Barber, D., Bendell, R., Schmeckpeper, K., Tian, J., Oh, J., Wigness, M., Quang, L., Rothrock, B., Nash, J., Walter, M., Jentsch, F., & Roy, N.
           </div>
           <div class="publisher">
-               Field Robotics, 2(1), 2022
+               {{ site.data.research_papers.field.publisher }}, {{ site.data.research_papers.field.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="http://fieldrobotics.net/Field_Robotics/Volume_2_files/Vol2_17.pdf"
+                  href="{{ site.data.research_papers.field.url }}"
                   target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
@@ -304,17 +304,17 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               Multi-Modal Estimation and Communication of Latent Semantic Knowledge for Robust Execution of Robot Instructions
+               {{ site.data.research_papers.ijrr.title }}
           </div>
           <div class="authors">
                Jacob Arkin*, Daehyung Park*, Subhro Roy, Matthew R. Walter, Nicholas Roy, Thomas M. Howard, and Rohan Paul (*- authors contributed equally)
           </div>
           <div class="publisher">
-               The International Journal of Robotics Research (IJRR), 2020
+               {{ site.data.research_papers.ijrr.publisher }}, {{ site.data.research_papers.ijrr.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="https://journals.sagepub.com/eprint/PSW4Z5AXF4AYTSXRN7AI/full"
+                  href="{{ site.data.research_papers.ijrr.url }}"
                   target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
@@ -478,7 +478,7 @@ If you want to change the style of the table, please look at the publication tag
 <div class="pub-title"> International Conference Articles </div>
 
 <!-- 2027 RSS HandTeaching -->
-<div class="pub-container">
+<div class="pub-container" id="hand-kinesthetic-teaching">
     <div class="img-column">
         <img style="width: 85%" src="/assets/research/2027_RSS_HandTeaching.gif">
      </div>
@@ -513,7 +513,7 @@ If you want to change the style of the table, please look at the publication tag
 <div class="boundary-line" ></div>
 
 <!-- 2027 ICRA FloSPo-VLA -->
-<div class="pub-container">
+<div class="pub-container" id="flospo-vla">
     <div class="img-column">
         <img style="width: 85%" src="/assets/research/2027_ICRA_FloSPoVLA.gif">
      </div>
@@ -624,13 +624,13 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               Sling2Sim2Real: One-Shot Elastic System Identification for Non-Destructive Slingshot Policy Learning
+               {{ site.data.research_papers.sling.title }}
           </div>
           <div class="authors">
                Wonjae Kang*, Geonwoo Kim*, Minseok Song, Daehyung Park (*- authors contributed equally)
           </div>
           <div class="publisher">
-               IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026 
+               {{ site.data.research_papers.sling.publisher }}, {{ site.data.research_papers.sling.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -639,7 +639,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="https://arxiv.org/abs/2607.23268" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.sling.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -689,19 +689,19 @@ If you want to change the style of the table, please look at the publication tag
 
 <div class="boundary-line" ></div>
 <!-- 2026 UR ParCo-SDF -->
-<div class="pub-container">
+<div class="pub-container" id="parco-sdf">
     <div class="img-column">
         <img style="width: 85%" src="/assets/research/2026_UR_ParCo_SDF.png">
      </div>
      <div class="exp-column">
           <div class="title">
-               ParCo-SDF: Learning Prior-Free Partial-to-Complete Signed Distance Fields of Deformable Objects
+               {{ site.data.research_papers.parco.title }}
           </div>
           <div class="authors">
                Deokmin Hwang, Minseok Song, Daehyung Park
           </div>
           <div class="publisher">
-               International Conference on Ubiquitous Robots (UR), 2026
+               {{ site.data.research_papers.parco.publisher }}, {{ site.data.research_papers.parco.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -710,7 +710,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
-                  href="https://arxiv.org/abs/2605.29417" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.parco.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 disabled"
@@ -730,13 +730,13 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               SuReNav: Superpixel Graph-based Constraint Relaxation for Navigation in Over-constrained Environments
+               {{ site.data.research_papers.surenav.title }}
           </div>
           <div class="authors">
                Keonyoung Koh, Moonkyeong Jung, Samuel Seungsup Lee, Daehyung Park
           </div>
           <div class="publisher">
-               IEEE International Conference on Robotics and Automation (ICRA), 2026
+               {{ site.data.research_papers.surenav.publisher }}, {{ site.data.research_papers.surenav.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -745,7 +745,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="https://www.arxiv.org/abs/2602.06807" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.surenav.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -765,13 +765,13 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               DiSPo: Diffusion-SSM based Policy Learning for Coarse-to-Fine Action Discretization
+               {{ site.data.research_papers.dispo.title }}
           </div>
           <div class="authors">
                Nayoung Oh, Jaehyung Jang, Moonkyeong Jung, Daehyung Park
           </div>
           <div class="publisher">
-               IEEE International Conference on Robotics and Automation (ICRA), 2026
+               {{ site.data.research_papers.dispo.publisher }}, {{ site.data.research_papers.dispo.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -780,7 +780,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
-                  href="https://arxiv.org/abs/2409.14719" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.dispo.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
@@ -836,13 +836,13 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               Implicit Neural-Representation Learning for Elastic Deformable-Object Manipulation
+               {{ site.data.research_papers.inr.title }}
           </div>
           <div class="authors">
                Minseok Song, JeongHo Ha, Bonggyeong Park, Daehyung Park
           </div>
           <div class="publisher">
-               Robotics: Science and Systems (RSS), 2025 
+               {{ site.data.research_papers.inr.publisher }}, {{ site.data.research_papers.inr.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -851,7 +851,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="https://arxiv.org/abs/2505.00500" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.inr.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -907,13 +907,13 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               Graph-based 3D Collision-distance Estimation Network with Probabilistic Graph Rewiring
+               {{ site.data.research_papers.rewiring.title }}
           </div>
           <div class="authors">
                Minjae Song, Yeseung Kim, Minjun Kim, Daehyung Park
           </div>
           <div class="publisher">
-               IEEE International Conference on Robotics and Automation (ICRA), 2024
+               {{ site.data.research_papers.rewiring.publisher }}, {{ site.data.research_papers.rewiring.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -922,7 +922,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
-                  href="https://arxiv.org/abs/2310.04044" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.rewiring.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -942,13 +942,13 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               LINGO-Space: Language-Conditioned Incremental Grounding for Space
+               {{ site.data.research_papers.lingo.title }}
           </div>
           <div class="authors">
                Dohyun Kim, Nayoung Oh, Deokmin Hwang, Daehyung Park
           </div>
           <div class="publisher">
-               Association for the Advancement of Artificial Intelligence (AAAI), 2024
+               {{ site.data.research_papers.lingo.publisher }}, {{ site.data.research_papers.lingo.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -957,7 +957,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
-                  href="https://arxiv.org/abs/2402.01183" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.lingo.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -971,19 +971,19 @@ If you want to change the style of the table, please look at the publication tag
 <div class="boundary-line" ></div>
 
 <!-- 2023 RO-MAN SGGNet2 -->
-<div class="pub-container">
+<div class="pub-container" id="sggnet2">
     <div class="img-column">
         <img style="width: 85%" src="/assets/research/2023_roman_demo.gif">
      </div>
      <div class="exp-column">
           <div class="title">
-               SGGNet2: Speech-Scene Graph Grounding Network for Speech-guided Navigation
+               {{ site.data.research_papers.sggnet.title }}
           </div>
           <div class="authors">
                Dohyun Kim*, Yeseung Kim*, Jaehwi Jang*, Minjae Song*, Woojin Choi, Daehyung Park (*- authors contributed equally)
           </div>
           <div class="publisher">
-               IEEE International Conference on Robot and Human Interactive Communication (RO-MAN), 2023
+               {{ site.data.research_papers.sggnet.publisher }}, {{ site.data.research_papers.sggnet.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -992,7 +992,7 @@ If you want to change the style of the table, please look at the publication tag
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
-                  href="https://arxiv.org/abs/2307.07468" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.sggnet.url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 disabled"
@@ -1119,23 +1119,23 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               Confidence-based Robot Navigation under Sensor Occlusion with Deep Reinforcement Learning
+               {{ site.data.research_papers.confidence.title }}
           </div>
           <div class="authors">
                Hyeongyeol Ryu, Minsung Yoon, Daehyung Park, Sung-eui Yoon
           </div>
           <div class="publisher">
-               IEEE International Conference on Robotics and Automation (ICRA), 2022
+               {{ site.data.research_papers.confidence.publisher }}, {{ site.data.research_papers.confidence.year }}
           </div>
           <b style="color:red;">Outstanding Navigation Award Finalist</b><br>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
-                  href="https://ieeexplore.ieee.org/document/9812090"
+                  href="{{ site.data.research_papers.confidence.url }}"
                   target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="http://sgvr.kaist.ac.kr/~msyoon/papers/CBN-DRL/paper.pdf" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.confidence.open_url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -1155,22 +1155,22 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               Reactive Task and Motion Planning under Temporal Logic Specifications
+               {{ site.data.research_papers.tamp.title }}
           </div>
           <div class="authors">
                Shen Li*, Daehyung Park*, Yoonchang Sung*, Julie Shah, Nicholas Roy  (*- authors contributed equally)
           </div>
           <div class="publisher">
-               IEEE International Conference on Robotics and Automation (ICRA), 2021
+               {{ site.data.research_papers.tamp.publisher }}, {{ site.data.research_papers.tamp.year }}
           </div>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
-                  href="https://ieeexplore.ieee.org/abstract/document/9561807"
+                  href="{{ site.data.research_papers.tamp.url }}"
                   target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2"
-                  href="https://arxiv.org/abs/2103.14464" target="_blank" rel="noopener">
+                  href="{{ site.data.research_papers.tamp.open_url }}" target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>ePrint</span>
                </a>
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
@@ -1190,18 +1190,18 @@ If you want to change the style of the table, please look at the publication tag
      </div>
      <div class="exp-column">
           <div class="title">
-               Inferring Task Goals and Constraints using Bayesian Nonparametric Inverse Reinforcement Learning
+               {{ site.data.research_papers.cbn.title }}
           </div>
           <div class="authors">
                Daehyung Park, Michael Noseworthy, Rohan Paul, Subhro Roy, and Nicholas Roy
           </div>
           <div class="publisher">
-               Conference on Robot Learning (CoRL), 2019
+               {{ site.data.research_papers.cbn.publisher }}, {{ site.data.research_papers.cbn.year }}
           </div>
           <b>(Oral presentation, 5% oral acceptance rate)</b>
           <div class="btn-links">
                <a class="btn btn-outline-primary btn-page-header btn-sm p-0 pr-2 pl-2 "
-                  href="https://proceedings.mlr.press/v100/park20a.html"
+                  href="{{ site.data.research_papers.cbn.url }}"
                   target="_blank" rel="noopener">
                   <i class="ion-ios-document mr-2"></i><span>Paper</span>
                </a>

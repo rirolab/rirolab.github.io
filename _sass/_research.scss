@@ -1,0 +1,140 @@
+// Research overview, scoped to /research/topics.
+.page-content .research-topics {
+    $ink: #12263b;
+    $blue: #175d8b;
+    $rule: 1px solid #dce5ed;
+    color: #34485a;
+    font-size: clamp(16px, 1.12vw, 18px);
+    line-height: 1.65;
+    word-break: normal;
+    overflow-wrap: anywhere;
+
+    header.wrapper {
+        padding: clamp(32px, 4vw, 56px) 0 0;
+        @media (min-width: 768px) { padding-inline: 1.05rem; }
+        h1 {
+            color: $ink;
+            font-size: clamp(32px, 3vw, 48px) !important;
+            border: 0 !important;
+            letter-spacing: -.035em;
+            margin: 0 0 10px;
+        }
+    }
+    .research-vision {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px 36px;
+        margin-bottom: clamp(24px, 3vw, 40px);
+        p { flex: 1 1 26em; }
+    }
+    .research-highlight {
+        a { gap: 10px; font-size: 16px; }
+        small { display: block; margin-top: 8px; color: #475e75; line-height: 1.45; }
+    }
+    .area-index a, .research-area a, summary {
+        color: $blue;
+        font-weight: 600;
+        &:hover { color: $ink; text-decoration: underline; }
+    }
+    a:focus-visible, summary:focus-visible, video:focus-visible {
+        outline: 2px solid $blue;
+        outline-offset: 3px;
+    }
+    .area-index {
+        display: grid;
+        border-block: $rule;
+        a {
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            padding: 14px 0;
+            line-height: 1.35;
+        }
+        span { flex: none; white-space: nowrap; font-size: .85em; }
+    }
+    .research-area {
+        font-size: clamp(16px, 1.1vw, 18px);
+        word-break: normal;
+        p, h3, ul, figure { margin: 0; }
+        ul { list-style: none; padding: 0; }
+        h2 span {
+            font-size: 14px;
+            color: $blue;
+            letter-spacing: .08em;
+            scroll-margin-top: 110px;
+        }
+        .area-question {
+            margin: 24px 0 20px;
+            font-size: clamp(19px, 1.55vw, 25px);
+            font-weight: 600;
+            color: $ink;
+            line-height: 1.4;
+        }
+    }
+    .area-intro, .area-topics {
+        display: grid;
+        gap: 24px clamp(24px, 3vw, 56px);
+    }
+    .area-intro {
+        align-items: center;
+        margin-bottom: clamp(28px, 3vw, 48px);
+        figure { min-width: 0; }
+        video { display: block; width: 100%; height: auto; background: $ink; }
+        figcaption { margin-top: 8px; font-size: .86em; color: #475e75; }
+    }
+    .area-keywords, .topic-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    ul.area-keywords {
+        margin-top: 20px;
+        li {
+            padding: 4px 12px;
+            color: $blue;
+            font-size: .875em;
+            background: #edf5fa;
+            border-radius: 20px;
+        }
+    }
+    .area-topics section {
+        border-top: $rule;
+        padding-top: 22px;
+    }
+    .area-topics h3 {
+        font: 700 clamp(20px, 1.55vw, 26px)/1.25 Montserrat, sans-serif;
+        letter-spacing: -.025em;
+        color: $ink;
+        margin-bottom: 10px;
+    }
+    .area-topics .review-note { font-size: .9em; margin-top: 10px; font-style: italic; }
+    .topic-links {
+        gap: 0 20px;
+        margin-top: 8px;
+        font-size: .92em;
+        a { padding: 7px 0; }
+    }
+    details {
+        margin-top: 24px;
+        border-top: $rule;
+        summary { padding: 14px 0; cursor: pointer; }
+        li {
+            display: grid;
+            gap: 4px 20px;
+            padding: 12px 0;
+            border-top: $rule;
+            line-height: 1.5;
+            span { font-size: .9em; color: #475e75; }
+        }
+    }
+    @media (min-width: 768px) {
+        .area-index { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .area-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        details li { grid-template-columns: 10em 1fr; }
+    }
+    @media (min-width: 960px) {
+        .area-intro { grid-template-columns: minmax(0, 1fr) 52%; }
+    }
+}

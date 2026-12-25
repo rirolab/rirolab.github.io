@@ -20,6 +20,7 @@ $desktop: $b1;
 *       Aditional scss
 */
 @import "_custom.scss";
+@import "research";
 @import "_professor.scss";
 
 /*
@@ -872,6 +873,7 @@ pre code.hljs {
         }
 
         .pub-container{
+            scroll-margin-top: 82px;
             display: grid;
             grid-template-columns: 1fr ;
             gap: 1rem 0rem;

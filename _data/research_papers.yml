@@ -1,0 +1,106 @@
+dispo:
+  title: "DiSPo: Diffusion-SSM based Policy Learning for Coarse-to-Fine Action Discretization"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  year: 2026
+  url: https://arxiv.org/abs/2409.14719
+
+c2f:
+  title: "C2F-SPACE: Coarse-to-Fine Space Grounding for Spatial Instructions using Vision-Language Models"
+  publisher: "Intelligent Service Robotics (ISR)"
+  year: 2026
+  url: https://arxiv.org/abs/2511.15333
+
+ilcl:
+  title: "ILCL: Inverse Logic-Constraint Learning from Temporally Constrained Demonstrations"
+  publisher: "IEEE Robotics and Automation Letters (RA-L)"
+  year: 2025
+  url: https://arxiv.org/abs/2507.11000
+
+tcl:
+  title: "Inverse Constraint Learning and Generalization by Transferable Reward Decomposition"
+  publisher: "IEEE Robotics and Automation Letters (RA-L)"
+  year: 2023
+  url: https://arxiv.org/abs/2306.12357
+
+cbn:
+  title: "Inferring Task Goals and Constraints using Bayesian Nonparametric Inverse Reinforcement Learning"
+  publisher: "Conference on Robot Learning (CoRL)"
+  year: 2019
+  url: https://proceedings.mlr.press/v100/park20a.html
+
+lingo:
+  title: "LINGO-Space: Language-Conditioned Incremental Grounding for Space"
+  publisher: "Association for the Advancement of Artificial Intelligence (AAAI)"
+  year: 2024
+  url: https://arxiv.org/abs/2402.01183
+
+tamp:
+  title: "Reactive Task and Motion Planning under Temporal Logic Specifications"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  year: 2021
+  url: https://ieeexplore.ieee.org/abstract/document/9561807
+  open_url: https://arxiv.org/abs/2103.14464
+
+graphdistnet:
+  title: "GraphDistNet: A Graph-based Collision-distance Estimator for Gradient-based Trajectory Optimization"
+  publisher: "IEEE Robotics and Automation Letters (RA-L)"
+  year: 2022
+  url: https://ieeexplore.ieee.org/abstract/document/9851942
+  open_url: https://arxiv.org/abs/2206.01517
+
+rewiring:
+  title: "Graph-based 3D Collision-distance Estimation Network with Probabilistic Graph Rewiring"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  year: 2024
+  url: https://arxiv.org/abs/2310.04044
+
+surenav:
+  title: "SuReNav: Superpixel Graph-based Constraint Relaxation for Navigation in Over-constrained Environments"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  year: 2026
+  url: https://www.arxiv.org/abs/2602.06807
+
+confidence:
+  title: "Confidence-based Robot Navigation under Sensor Occlusion with Deep Reinforcement Learning"
+  publisher: "IEEE International Conference on Robotics and Automation (ICRA)"
+  year: 2022
+  url: https://ieeexplore.ieee.org/document/9812090
+  open_url: https://sgvr.kaist.ac.kr/~msyoon/papers/CBN-DRL/paper.pdf
+
+sggnet:
+  title: "SGGNet2: Speech-Scene Graph Grounding Network for Speech-guided Navigation"
+  publisher: "IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)"
+  year: 2023
+  url: https://arxiv.org/abs/2307.07468
+
+field:
+  title: "An Intelligence Architecture for Grounded Language Communication with Field Robots"
+  publisher: "Field Robotics, 2(1)"
+  year: 2022
+  url: http://fieldrobotics.net/Field_Robotics/Volume_2_files/Vol2_17.pdf
+  open_url: https://ttic.edu/ripl/assets/publications/howard21.pdf
+
+ijrr:
+  title: "Multi-Modal Estimation and Communication of Latent Semantic Knowledge for Robust Execution of Robot Instructions"
+  publisher: "The International Journal of Robotics Research (IJRR)"
+  year: 2020
+  url: https://journals.sagepub.com/eprint/PSW4Z5AXF4AYTSXRN7AI/full
+  open_url: https://www.ttic.edu/ripl/assets/publications/arkin20.pdf
+
+sling:
+  title: "Sling2Sim2Real: One-Shot Elastic System Identification for Non-Destructive Slingshot Policy Learning"
+  publisher: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  year: 2026
+  url: https://arxiv.org/abs/2607.23268
+
+parco:
+  title: "ParCo-SDF: Learning Prior-Free Partial-to-Complete Signed Distance Fields of Deformable Objects"
+  publisher: "International Conference on Ubiquitous Robots (UR)"
+  year: 2026
+  url: https://arxiv.org/abs/2605.29417
+
+inr:
+  title: "Implicit Neural-Representation Learning for Elastic Deformable-Object Manipulation"
+  publisher: "Robotics: Science and Systems (RSS)"
+  year: 2025
+  url: https://arxiv.org/abs/2505.00500

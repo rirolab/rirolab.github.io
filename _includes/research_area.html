@@ -1,0 +1,46 @@
+<section class="wrapper research-area" id="{{ include.area.id }}" aria-labelledby="{{ include.area.id }}-heading">
+  <h2 id="{{ include.area.id }}-heading"><span{% if include.area.legacy_id %} id="{{ include.area.legacy_id }}"{% endif %}>0{{ include.number }}.</span> {{ include.area.title }}</h2>
+  <p class="area-question">{{ include.area.question }}</p>
+  <div class="area-intro">
+    <div>
+      <p>{{ include.area.overview }}</p>
+      <ul class="area-keywords" aria-label="Research keywords">
+        {% for keyword in include.area.keywords %}<li>{{ keyword }}</li>{% endfor %}
+      </ul>
+    </div>
+    {% assign media = include.area.video | prepend: '/assets/video/' %}
+    <figure>
+      <video controls playsinline muted loop preload="none" width="{{ include.area.size[0] }}" height="{{ include.area.size[1] }}"
+             src="{{ media | append: '.mp4' | relative_url }}" poster="{{ media | append: '.webp' | relative_url }}"
+             aria-labelledby="{{ include.area.id }}-caption"></video>
+      <figcaption id="{{ include.area.id }}-caption">{{ include.area.caption }}</figcaption>
+    </figure>
+  </div>
+  <div class="area-topics">
+    {% for topic in include.area.topics %}
+    <section>
+      <h3>{{ topic.title }}</h3>
+      <p>{{ topic.text }}</p>
+      {% if topic.review %}<p class="review-note">{{ topic.review }} · Manuscript under review</p>{% endif %}
+      {% if topic.links %}
+      <div class="topic-links">
+        {% for link in topic.links %}
+        <a href="{{ link[1] | escape }}">{{ link[0] }} <span aria-hidden="true">↗</span></a>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </section>
+    {% endfor %}
+  </div>
+  <details>
+    <summary>Selected publications ({{ include.area.papers | size }})</summary>
+    <ul>
+      {% for id in include.area.papers %}
+        {% assign paper = site.data.research_papers[id] %}
+        {% assign venue = paper.publisher | split: ', ' | first | split: '(' | last | remove: ')' %}
+        <li><span title="{{ paper.publisher | escape }}">{{ venue }} · {{ paper.year }}</span><a href="{{ paper.open_url | default: paper.url | escape }}">{{ paper.title | escape }}</a></li>
+      {% endfor %}
+    </ul>
+    <a href="{{ '/publication/international' | relative_url }}">All international publications →</a>
+  </details>
+</section>

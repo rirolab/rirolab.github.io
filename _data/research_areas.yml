@@ -1,0 +1,141 @@
+- id: robot-foundation-models
+  legacy_id: foundation-models
+  title: Robot Foundation Models
+  question: How do we teach robots to generalize from instructions and demonstrations?
+  overview: >-
+    We study how robots learn from demonstrations that vary in speed, precision, and context.
+    We connect vision and language to action by identifying where a task should take place,
+    inferring constraints from examples, and choosing how precisely to move. We also study
+    how robots monitor a plan and revise it when a person intervenes or the environment changes.
+  video: dispo
+  size: [426, 240]
+  caption: DiSPo · Learning coarse and fine actions from demonstrations
+  keywords: [Vision-language-action models, Imitation learning, Spatial grounding, Inverse constraint learning]
+  topics:
+    - title: Learning actions at multiple scales
+      text: >-
+        We developed DiSPo to learn coarse and fine movements from demonstrations using diffusion
+        and a state-space model. In FloSPo-VLA, we study how a vision-language-action model
+        learns from demonstrations recorded at different frequencies.
+      review: FloSPo-VLA
+      links:
+        - [DiSPo project, 'https://robo-dispo.github.io/']
+        - [FloSPo-VLA manuscript, '/publication/international#flospo-vla']
+    - title: Inferring goals and constraints
+      text: >-
+        We use inverse reinforcement learning to infer the goals and constraints behind a
+        demonstration. With transferable constraint learning (TCL), we separate task rewards
+        from shared constraints. With inverse logic-constraint learning (ILCL), we infer
+        rules about the order of actions.
+      links:
+        - [TCL project, 'https://sites.google.com/view/transferable-cl/%ED%99%88']
+        - [ILCL project, 'https://minchou.github.io/projects/ilcl.html']
+    - title: Grounding spatial instructions
+      text: >-
+        We study how robots interpret instructions that describe a location relative to
+        several objects. In LINGO-Space, we represent multiple candidate locations with
+        probability distributions. In C2F-SPACE, we use a vision-language model to identify
+        a region and refine the placement.
+      links:
+        - [LINGO-Space project, 'https://lingo-space.github.io']
+        - [C2F-SPACE project, 'https://github.com/rirolab/C2F-Space']
+    - title: Monitoring and revising plans
+      text: >-
+        We study how large language and vision-language models guide task and motion planning during long tasks.
+        We study collision distances and temporal constraints to guide motion. In ForeSight,
+        we examine how a robot checks whether its remaining plan still fits the current scene.
+      review: ForeSight
+      links:
+        - [Reactive planning video, 'https://www.youtube.com/watch?v=lPpMVfBzZH0&t=4s']
+        - [ForeSight manuscript, '/publication/international#foresight']
+  papers: [dispo, c2f, ilcl, tcl, cbn, lingo, tamp, graphdistnet, rewiring]
+
+- id: humanoid-robotics
+  title: Humanoid Robotics
+  question: How do we enable humanoids to navigate and manipulate objects safely and precisely?
+  overview: >-
+    We study how humanoid robots perform everyday tasks that people carry out in real-world
+    environments. We investigate how robots navigate shared spaces while satisfying physical
+    and safety constraints, respecting social norms, and positioning themselves precisely
+    for the task. We also study how robots coordinate bimanual and whole-body manipulation
+    with dexterous hand movements to complete the task safely and accurately.
+  video: humanoid-navigation
+  size: [600, 224]
+  caption: Humanoid navigation · Route selection in a changing environment
+  keywords: [Humanoid navigation, Whole-body control, Behavior trees, Teleoperation]
+  topics:
+    - title: Whole-body manipulation
+      text: >-
+        We investigate how humanoids coordinate whole-body motion and two-handed manipulation
+        during precision tasks. We use behavior trees to organize execution. In related work
+        on SmoothBT, we study how to blend movements as a robot switches between manipulation behaviors.
+      review: SmoothBT
+      links:
+        - [SmoothBT video, 'https://www.youtube.com/watch?v=lpEkldZqSck']
+    - title: Humanoid Navigation under constraints
+      text: >-
+        We developed SuReNav to plan routes that respect hard constraints while limiting
+        travel through less desirable regions. In our ongoing SuReNav-PRO research, we
+        investigate how humanoids account for human preferences when choosing routes indoors and outdoors.
+      links:
+        - [SuReNav project, 'https://sure-nav.github.io/']
+        - [SuReNav-PRO, '/publication/international#human-like-navigation']
+    - title: Language-guided navigation across platforms
+      text: >-
+        We tested language-guided navigation on mobile platforms including the Boston Dynamics
+        Spot quadruped. We use spatial reasoning, semantic maps, and motion demonstrations
+        to interpret ambiguous instructions. These experiments provide a foundation for our
+        work on humanoid navigation.
+      links:
+        - [Language grounding video, 'https://www.youtube.com/watch?v=BfCeYsTvaOw']
+        - [SGGNet2 paper, '/publication/international#sggnet2']
+    - title: Teleoperation and hand kinesthetic teaching
+      text: >-
+        We study how operators guide whole-body movements through teleoperation. In a
+        separate project, Hand Kinesthetic Teaching, we investigate how people use extended
+        reality to guide a robotic hand during manipulation and provide feedback for reinforcement fine-tuning.
+      review: Hand Kinesthetic Teaching
+      links:
+        - [Hand teaching manuscript, '/publication/international#hand-kinesthetic-teaching']
+  papers: [surenav, confidence, sggnet, field, ijrr]
+
+- id: deformable-object-manipulation
+  title: Deformable Object Manipulation
+  question: How do we predict and control the shape of a deformable object?
+  overview: >-
+    We study how robots perceive and manipulate objects that change shape under contact.
+    A robot may see only part of an elastic band, and each grasp changes what it sees next.
+    We investigate how to represent shape from partial observations, estimate material properties
+    through physical interaction, and transfer manipulation policies from simulation to physical robots.
+  video: inr-dom
+  size: [320, 180]
+  caption: INR-DOM · Disentangling an elastic band
+  keywords: [Deformable objects, Implicit representations, System identification, Sim-to-real transfer]
+  topics:
+    - title: Learning through physical interaction
+      text: >-
+        In INR-DOM, we learn implicit neural representations of elastic objects for manipulation. We also
+        study how robots combine vision and touch with physics-informed and interactive
+        reinforcement learning to reposition objects within their grasp. Our longer-term goals include tasks such as binding and taping.
+      links:
+        - [INR-DOM project, 'https://inr-dom.github.io']
+    - title: Transferring policies from simulation
+      text: >-
+        In Sling2Sim2Real, we estimate elastic parameters from a single nondestructive
+        interaction with a slingshot. We use those estimates to model the system in
+        simulation, learn a control policy, and transfer that policy to the physical system.
+      links:
+        - [Sling2Sim2Real video, 'https://youtu.be/UWZQcdkj4E0?si=rE2UxDiWdHdEx39I']
+    - title: Reconstructing shape from partial views
+      text: >-
+        We study how robots estimate the geometry of a flexible object when parts of it
+        remain hidden. With ParCo-SDF, we learn to recover a complete signed distance
+        field from partial observations without assuming a known object shape.
+      links:
+        - [ParCo-SDF paper, '/publication/international#parco-sdf']
+    - title: Agile manipulation of cloth
+      text: >-
+        In our ongoing work on folding cloth in midair, we investigate how differential
+        equations describe the motion of fabric. We study how to coordinate the robot’s
+        movements with the changing shape of the cloth during a fold.
+  papers: [sling, parco, inr]

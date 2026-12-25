@@ -570,3 +570,9 @@
     a:focus-visible { outline: 2px solid white; }
     iframe { display: block; margin-top: 24px; height: 240px; }
 }
+
+// Extend each homepage research link across its image and description.
+.home .lab-areas-grid article {
+    position: relative;
+    a::after { content: ""; position: absolute; inset: 0; }
+}
